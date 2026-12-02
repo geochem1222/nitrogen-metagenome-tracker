@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:00:05.218998+00:00",
+  "updated_at": "2026-12-02T16:51:18.552395+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -1081,9 +1081,80 @@
       "pdf_url": "",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "reference_count": 0,
+      "reference_count": 76,
       "references": [],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "12d4537e9a61dcf5ae57dd9b9360734373fd398e",
+          "title": "Metagenomic insights into nitrogen-sulfur cycle and their coupling mechanisms in the East China Sea sediments.",
+          "year": 2026,
+          "journal": "Marine Pollution Bulletin",
+          "authors": [
+            "Qian-Ru Fu",
+            "Hao Dong",
+            "Yan Li"
+          ],
+          "doi": "10.1016/j.marpolbul.2026.120574",
+          "url": "https://www.semanticscholar.org/paper/12d4537e9a61dcf5ae57dd9b9360734373fd398e",
+          "citation_count": 0
+        },
+        {
+          "id": "82c100b2ebc8c3a017cf836ed43cab60551b20f8",
+          "title": "Seasonal variation in the spatial distribution, community assembly, and associated factors of antibiotic resistance genes in tropical drinking water reservoirs of Hainan, China.",
+          "year": 2026,
+          "journal": "Journal of Hazardous Materials",
+          "authors": [
+            "Lu Huang",
+            "Bo Chen",
+            "Xiao-Jin Liu"
+          ],
+          "doi": "10.1016/j.jhazmat.2026.144123",
+          "url": "https://www.semanticscholar.org/paper/82c100b2ebc8c3a017cf836ed43cab60551b20f8",
+          "citation_count": 0
+        },
+        {
+          "id": "eddd1401bcd384295d4c43ae1d12320a9b0475e1",
+          "title": "Roots through time: dynamics of the rhizosphere microbiome and its nutrient-cycling potential in Zostera marina meadows with implications for microbiome-based restoration.",
+          "year": 2026,
+          "journal": "Marine Environmental Research",
+          "authors": [
+            "Jie Sun",
+            "Xiang Zhao",
+            "Wen-Jie Yan"
+          ],
+          "doi": "10.1016/j.marenvres.2026.108529",
+          "url": "https://www.semanticscholar.org/paper/eddd1401bcd384295d4c43ae1d12320a9b0475e1",
+          "citation_count": 0
+        },
+        {
+          "id": "bd64a50d291c867d4f1edac03e68d5d9006468c5",
+          "title": "Intermittent cyanobacterial accumulation reshapes water column sulfur cycling and favors sulfur-oxidizing denitrifiers in freshwater lake mesocosms.",
+          "year": 2026,
+          "journal": "Ecotoxicology and Environmental Safety",
+          "authors": [
+            "Mo Chen",
+            "Zhuo Chen",
+            "Tian-Ran Ye"
+          ],
+          "doi": "10.1016/j.ecoenv.2026.120894",
+          "url": "https://www.semanticscholar.org/paper/bd64a50d291c867d4f1edac03e68d5d9006468c5",
+          "citation_count": 0
+        },
+        {
+          "id": "e5aad859932f6e53bf080518f802a0898f3395fe",
+          "title": "Microbial-driven cryptic sulfur recycling in volcanic barrier lakes: seasonal dynamics of biogenic sulfide.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Jun-Yu Zou",
+            "Chao Zhang",
+            "Zhang Fang"
+          ],
+          "doi": "10.1016/j.envres.2026.126159",
+          "url": "https://www.semanticscholar.org/paper/e5aad859932f6e53bf080518f802a0898f3395fe",
+          "citation_count": 0
+        }
+      ],
       "fields_of_study": [
         "Medicine"
       ],
@@ -1099,7 +1170,9 @@
         "nitrification",
         "nitrogen",
         "water"
-      ]
+      ],
+      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
+      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
     },
     {
       "id": "94d9db5304ff5a92ba72ce566a8b3cdaaff981ae",
@@ -2346,31 +2419,45 @@
       ],
       "similar_papers": [
         {
-          "id": "9598c83da568f32c40cb598b2289b859be67eb0d",
-          "title": "Straw Returning Strategies and Decomposing Inoculant Addition Shape Microbial Communities and Functional Potential in Black Soil",
+          "id": "66c59425234e01b327f7ed5c4cc9a7b58bfdcb8b",
+          "title": "Mineral fertilization modifies arbuscular mycorrhizal fungal responses to repeated biochar application across maize development",
           "year": 2026,
-          "journal": "Microorganisms",
+          "journal": "Biology and Fertility of Soils",
           "authors": [
-            "Chun-Ting Wang",
-            "Ting-Ting Song",
-            "Zheng-Yuan Fu"
+            "Pei-Yu Luo",
+            "Yi Ding",
+            "Xiaori Han"
           ],
-          "doi": "10.3390/microorganisms14102220",
-          "url": "https://www.semanticscholar.org/paper/9598c83da568f32c40cb598b2289b859be67eb0d",
+          "doi": "10.1007/s00374-026-02076-7",
+          "url": "https://www.semanticscholar.org/paper/66c59425234e01b327f7ed5c4cc9a7b58bfdcb8b",
           "citation_count": 0
         },
         {
-          "id": "0b5dce217de8784d9837068de80d2f0ec932d865",
-          "title": "Biochar application alters soil properties and microbial gene profiles in a continuous cassava cropping system",
+          "id": "84019fd5b4c234cc2c63108b46b7a5447093bb21",
+          "title": "Nitrogen Supply and Host Genotype Shape Root-Zone Soil and Endosphere Bacterial Communities in Maize",
           "year": 2026,
-          "journal": "PeerJ",
+          "journal": "Phyton",
           "authors": [
-            "Yan-Mei Zhu",
-            "Jian-Bing Zhang",
-            "Yun-Dong Wei"
+            "Yuan Ren",
+            "Qi-Jia Tian",
+            "Jin Zhang"
           ],
-          "doi": "10.7717/peerj.21731",
-          "url": "https://www.semanticscholar.org/paper/0b5dce217de8784d9837068de80d2f0ec932d865",
+          "doi": "10.32604/phyton.2026.090808",
+          "url": "https://www.semanticscholar.org/paper/84019fd5b4c234cc2c63108b46b7a5447093bb21",
+          "citation_count": 0
+        },
+        {
+          "id": "1bb5ed4c3e2933953c90692a84dd97df0f2f28fe",
+          "title": "Bacillus subtilis-Amended Bio-Organic Fertilizer Promotes Peanut Growth by Reshaping Soil Microbiome",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Wen-Jing Qin",
+            "Gui-Long Li",
+            "Li Wan"
+          ],
+          "doi": "10.3390/microorganisms14112584",
+          "url": "https://www.semanticscholar.org/paper/1bb5ed4c3e2933953c90692a84dd97df0f2f28fe",
           "citation_count": 0
         },
         {
@@ -2400,20 +2487,6 @@
           "doi": "10.3390/jof12100776",
           "url": "https://www.semanticscholar.org/paper/9402b72e80366dc7574eb3ff638312b2b20e59ac",
           "citation_count": 0
-        },
-        {
-          "id": "dc44f590436a4441d1eeb6a7c52bd9317638e5ea",
-          "title": "Rhizosphere Microbial and Biogeochemical Differences Associated with Root Rot Occurrence in Aucklandia lappa",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Zhen-Huai Fan",
-            "Zheng-Qin Su",
-            "Rong-Chan Li"
-          ],
-          "doi": "10.3390/microorganisms14092049",
-          "url": "https://www.semanticscholar.org/paper/dc44f590436a4441d1eeb6a7c52bd9317638e5ea",
-          "citation_count": 0
         }
       ],
       "fields_of_study": [
@@ -2432,7 +2505,7 @@
         "soil"
       ],
       "detail_enriched_at": "2026-11-30T02:45:33.660728+00:00",
-      "edges_enriched_at": "2026-11-01T00:12:04.252335+00:00"
+      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
     },
     {
       "id": "eb0e7d46d10d265a24eefc08026f4771dfcaad50",
@@ -4194,122 +4267,6 @@
       "edges_enriched_at": "2026-11-03T02:58:48.524452+00:00"
     },
     {
-      "id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "semantic_scholar_id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1111/fwb.70301",
-      "title": "Microbial Communities, Resistome Risk and Nitrogen Metabolism‐Related Genes in Particle‐Attached and Free‐Living Microbial Fractions of Yunnan‐Guizhou Plateau Lakes",
-      "authors": [
-        "Cheng-Zhi Mao",
-        "Jie Huang",
-        "H. Grossart",
-        "R. Logares",
-        "Li Chen",
-        "Qi Li",
-        "Tao Li"
-      ],
-      "journal": "Freshwater Biology",
-      "publication_date": "2026-09-01",
-      "abstract": "\n \n \n \n Plateau freshwater lakes are ecologically sensitive ecosystems that provide valuable opportunities to study relationships among microbial diversity, antibiotic resistance genes (ARGs), and nitrogen metabolism in aquatic environments. In this study, we investigated whether microbial community composition, resistance profiles, and nitrogen transformation functions are associated in freshwater lakes of the Yunnan‐Guizhou Plateau.\n \n \n This study analysed microbial community structure and functional diversity in eight freshwater lakes, with explicit comparisons between particle‐attached (PA) and free‐living (FL) microbial lifestyles. ARG profiles were characterised using metagenomic sequencing and bioinformatics analyses, and co‐occurrence patterns among ARGs, mobile genetic elements (MGEs), and nitrogen metabolism‐related genes were statistically evaluated.\n \n \n Particle‐attached microorganisms exhibited significantly higher community diversity, whereas free‐living fractions showed higher functional gene diversity, indicating clear niche partitioning between microbial lifestyles. Multiresistance genes, macrolide‐lincosamide‐streptogramin (MLS) resistance genes, and tetracycline resistance genes constituted the dominant resistance spectrum across the studied lakes. MGEs were strongly positively correlated with ARG abundance. Dissimilatory nitrate reduction to ammonium (DNRA) was the dominant nitrogen transformation pathway, and DNRA‐related genes were significantly positively correlated with ARGs. Members of Gammaproteobacteria were identified as major taxa associated with both DNRA‐related genes and ARGs.\n \n \n These results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes. In particular, the consistent correlations between ARGs and DNRA‐related genes suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear. Our findings highlight the importance of evaluating antimicrobial resistance risks in freshwater ecosystems within their broader biogeochemical context.\n \n \n",
-      "url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/fwb.70301",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 68,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "4e87d31c27da867c1e14e2b3d2f4e8aa34a71573",
-          "title": "Enriched multifunctional microbes coupling antibiotic resistance risk and nitrogen metabolic potential in eutrophic lakes.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Hao Li",
-            "Jia-Wen Wang",
-            "Ying-Hao Li"
-          ],
-          "doi": "10.1016/j.envres.2026.125764",
-          "url": "https://www.semanticscholar.org/paper/4e87d31c27da867c1e14e2b3d2f4e8aa34a71573",
-          "citation_count": 0
-        },
-        {
-          "id": "4de3424ac22fa432227bbd28867cd0af1c5accd3",
-          "title": "Substantial antibiotic resistance invasion of pristine river biofilms without specific alteration of the dominant community structure.",
-          "year": 2026,
-          "journal": "Environmental Pollution",
-          "authors": [
-            "Nicolas Hamiaux",
-            "F. Changey",
-            "Maï-Lan Tran"
-          ],
-          "doi": "10.1016/j.envpol.2026.129307",
-          "url": "https://www.semanticscholar.org/paper/4de3424ac22fa432227bbd28867cd0af1c5accd3",
-          "citation_count": 0
-        },
-        {
-          "id": "6cea0a944e528ac6df4ac67641b051f514d2d89b",
-          "title": "Plastisphere and Planktonic Communities in Italian Lakes: Distribution of Antibiotic Resistance Genes and Potential Pathogenic Taxa",
-          "year": 2026,
-          "journal": "Microplastics",
-          "authors": [
-            "V. Bocci",
-            "Simona Crognale",
-            "S. Amalfitano"
-          ],
-          "doi": "10.3390/microplastics5040193",
-          "url": "https://www.semanticscholar.org/paper/6cea0a944e528ac6df4ac67641b051f514d2d89b",
-          "citation_count": 0
-        },
-        {
-          "id": "1b4f2ee3ac3c5a2223a3c7db80d4c9f3707bdf49",
-          "title": "Marine particulate matter serves as a hotspot for enriching pathogenic bacteria and disseminating antibiotic resistance genes.",
-          "year": 2026,
-          "journal": "Marine Pollution Bulletin",
-          "authors": [
-            "Chao Wu",
-            "Xiao-Mei Shang",
-            "Zheng-Guo Cui"
-          ],
-          "doi": "10.1016/j.marpolbul.2026.120360",
-          "url": "https://www.semanticscholar.org/paper/1b4f2ee3ac3c5a2223a3c7db80d4c9f3707bdf49",
-          "citation_count": 0
-        },
-        {
-          "id": "7c111ba4f0e12b13a6ac5b8c7b6e7eb99f1843b3",
-          "title": "Antibiotic resistance profiles and associated factors in aquatic ecosystems with contrasting hydrodynamic settings.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Jian-Hao Wang",
-            "Ze-Jun Lin",
-            "Yu-Xin Wang"
-          ],
-          "doi": "10.1016/j.envres.2026.125877",
-          "url": "https://www.semanticscholar.org/paper/7c111ba4f0e12b13a6ac5b8c7b6e7eb99f1843b3",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [],
-      "publication_types": [
-        "JournalArticle"
-      ],
-      "tldr": "Results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes and suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "denitrification",
-        "dnra",
-        "functional_gene",
-        "metagenome",
-        "microbiome",
-        "nitrogen",
-        "water"
-      ],
-      "detail_enriched_at": "2026-11-11T01:16:57.592767+00:00",
-      "edges_enriched_at": "2026-11-11T01:17:18.628825+00:00"
-    },
-    {
       "id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
       "semantic_scholar_id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
       "source": "Semantic Scholar",
@@ -4466,6 +4423,122 @@
       ],
       "detail_enriched_at": "2026-11-18T02:57:14.955654+00:00",
       "edges_enriched_at": "2026-11-18T02:57:15.512999+00:00"
+    },
+    {
+      "id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "semantic_scholar_id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1111/fwb.70301",
+      "title": "Microbial Communities, Resistome Risk and Nitrogen Metabolism‐Related Genes in Particle‐Attached and Free‐Living Microbial Fractions of Yunnan‐Guizhou Plateau Lakes",
+      "authors": [
+        "Cheng-Zhi Mao",
+        "Jie Huang",
+        "H. Grossart",
+        "R. Logares",
+        "Li Chen",
+        "Qi Li",
+        "Tao Li"
+      ],
+      "journal": "Freshwater Biology",
+      "publication_date": "2026-09-01",
+      "abstract": "\n \n \n \n Plateau freshwater lakes are ecologically sensitive ecosystems that provide valuable opportunities to study relationships among microbial diversity, antibiotic resistance genes (ARGs), and nitrogen metabolism in aquatic environments. In this study, we investigated whether microbial community composition, resistance profiles, and nitrogen transformation functions are associated in freshwater lakes of the Yunnan‐Guizhou Plateau.\n \n \n This study analysed microbial community structure and functional diversity in eight freshwater lakes, with explicit comparisons between particle‐attached (PA) and free‐living (FL) microbial lifestyles. ARG profiles were characterised using metagenomic sequencing and bioinformatics analyses, and co‐occurrence patterns among ARGs, mobile genetic elements (MGEs), and nitrogen metabolism‐related genes were statistically evaluated.\n \n \n Particle‐attached microorganisms exhibited significantly higher community diversity, whereas free‐living fractions showed higher functional gene diversity, indicating clear niche partitioning between microbial lifestyles. Multiresistance genes, macrolide‐lincosamide‐streptogramin (MLS) resistance genes, and tetracycline resistance genes constituted the dominant resistance spectrum across the studied lakes. MGEs were strongly positively correlated with ARG abundance. Dissimilatory nitrate reduction to ammonium (DNRA) was the dominant nitrogen transformation pathway, and DNRA‐related genes were significantly positively correlated with ARGs. Members of Gammaproteobacteria were identified as major taxa associated with both DNRA‐related genes and ARGs.\n \n \n These results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes. In particular, the consistent correlations between ARGs and DNRA‐related genes suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear. Our findings highlight the importance of evaluating antimicrobial resistance risks in freshwater ecosystems within their broader biogeochemical context.\n \n \n",
+      "url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/fwb.70301",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 68,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "4e87d31c27da867c1e14e2b3d2f4e8aa34a71573",
+          "title": "Enriched multifunctional microbes coupling antibiotic resistance risk and nitrogen metabolic potential in eutrophic lakes.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Hao Li",
+            "Jia-Wen Wang",
+            "Ying-Hao Li"
+          ],
+          "doi": "10.1016/j.envres.2026.125764",
+          "url": "https://www.semanticscholar.org/paper/4e87d31c27da867c1e14e2b3d2f4e8aa34a71573",
+          "citation_count": 0
+        },
+        {
+          "id": "4de3424ac22fa432227bbd28867cd0af1c5accd3",
+          "title": "Substantial antibiotic resistance invasion of pristine river biofilms without specific alteration of the dominant community structure.",
+          "year": 2026,
+          "journal": "Environmental Pollution",
+          "authors": [
+            "Nicolas Hamiaux",
+            "F. Changey",
+            "Maï-Lan Tran"
+          ],
+          "doi": "10.1016/j.envpol.2026.129307",
+          "url": "https://www.semanticscholar.org/paper/4de3424ac22fa432227bbd28867cd0af1c5accd3",
+          "citation_count": 0
+        },
+        {
+          "id": "6cea0a944e528ac6df4ac67641b051f514d2d89b",
+          "title": "Plastisphere and Planktonic Communities in Italian Lakes: Distribution of Antibiotic Resistance Genes and Potential Pathogenic Taxa",
+          "year": 2026,
+          "journal": "Microplastics",
+          "authors": [
+            "V. Bocci",
+            "Simona Crognale",
+            "S. Amalfitano"
+          ],
+          "doi": "10.3390/microplastics5040193",
+          "url": "https://www.semanticscholar.org/paper/6cea0a944e528ac6df4ac67641b051f514d2d89b",
+          "citation_count": 0
+        },
+        {
+          "id": "1b4f2ee3ac3c5a2223a3c7db80d4c9f3707bdf49",
+          "title": "Marine particulate matter serves as a hotspot for enriching pathogenic bacteria and disseminating antibiotic resistance genes.",
+          "year": 2026,
+          "journal": "Marine Pollution Bulletin",
+          "authors": [
+            "Chao Wu",
+            "Xiao-Mei Shang",
+            "Zheng-Guo Cui"
+          ],
+          "doi": "10.1016/j.marpolbul.2026.120360",
+          "url": "https://www.semanticscholar.org/paper/1b4f2ee3ac3c5a2223a3c7db80d4c9f3707bdf49",
+          "citation_count": 0
+        },
+        {
+          "id": "7c111ba4f0e12b13a6ac5b8c7b6e7eb99f1843b3",
+          "title": "Antibiotic resistance profiles and associated factors in aquatic ecosystems with contrasting hydrodynamic settings.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Jian-Hao Wang",
+            "Ze-Jun Lin",
+            "Yu-Xin Wang"
+          ],
+          "doi": "10.1016/j.envres.2026.125877",
+          "url": "https://www.semanticscholar.org/paper/7c111ba4f0e12b13a6ac5b8c7b6e7eb99f1843b3",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "Results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes and suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "denitrification",
+        "dnra",
+        "functional_gene",
+        "metagenome",
+        "microbiome",
+        "nitrogen",
+        "water"
+      ],
+      "detail_enriched_at": "2026-11-11T01:16:57.592767+00:00",
+      "edges_enriched_at": "2026-11-11T01:17:18.628825+00:00"
     },
     {
       "id": "b40feb38ac7c1140c133ef434cf1423ea8e6cece",
@@ -4667,48 +4740,6 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "eb0e7d46d10d265a24eefc08026f4771dfcaad50",
-          "title": "Warming and Nitrogen Addition Induce Asynchronous Taxonomic and Functional Responses and Reorganize Microbial C, N, P Cycling Potential in an Alpine Wetland on the Qinghai–Tibet Plateau",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Wen-Hua Chang",
-            "Wei-Wei Ma",
-            "Jia-Nan Du"
-          ],
-          "doi": "10.3390/microorganisms14102151",
-          "url": "https://www.semanticscholar.org/paper/eb0e7d46d10d265a24eefc08026f4771dfcaad50",
-          "citation_count": 0
-        },
-        {
-          "id": "d2fd7822dcba2b60936ea1fa221c2afa7af4e7cd",
-          "title": "Metagenomic Insights into Microbial Functional Potential Associated with Soil Carbon, Nitrogen, and Phosphorus Cycling Along an Elevational Gradient in a Warm-Temperate Forest",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Jing-Jing Wang",
-            "Si-Yuan Huangfu",
-            "Ruo-Chen Li"
-          ],
-          "doi": "10.3390/microorganisms14092015",
-          "url": "https://www.semanticscholar.org/paper/d2fd7822dcba2b60936ea1fa221c2afa7af4e7cd",
-          "citation_count": 0
-        },
-        {
-          "id": "fdc231c9d95537de7f28fa54ce83b6516904f619",
-          "title": "Inferring Adaptation at Community Composition Level From the Relationship Between Succession Rate and Global Change Intensity",
-          "year": 2026,
-          "journal": "Environmental Microbiology Reports",
-          "authors": [
-            "Ting-Ting Li",
-            "Rong Mao",
-            "Yang Zhang"
-          ],
-          "doi": "10.1111/1758-2229.70426",
-          "url": "https://www.semanticscholar.org/paper/fdc231c9d95537de7f28fa54ce83b6516904f619",
-          "citation_count": 0
-        },
-        {
           "id": "c5874d54853104fa1589289fb8c5e6f6848f7978",
           "title": "Divergent successional responses and environmental drivers of soil bacterial and fungal communities in subalpine forests of the Eastern Qilian Mountains",
           "year": 2026,
@@ -4723,17 +4754,59 @@
           "citation_count": 0
         },
         {
-          "id": "e91d12de0e05ee58a71a3149fdbee90fde710e98",
-          "title": "Soil fungal alpha diversity is associated with grassland productivity across a natural aridity gradient",
+          "id": "15aa906171a988ba422bbaa80dbf9aae50df190b",
+          "title": "Prescribed burning reorganizes soil microbial nutrient-cycling pathways while maintaining functional diversity in forest soils",
+          "year": 2026,
+          "journal": "Fire Ecology",
+          "authors": [
+            "Yu Han",
+            "Xuan Wang",
+            "K. Köster"
+          ],
+          "doi": "10.1186/s42408-026-00613-1",
+          "url": "https://www.semanticscholar.org/paper/15aa906171a988ba422bbaa80dbf9aae50df190b",
+          "citation_count": 0
+        },
+        {
+          "id": "be78e67c46a50583c92cc960eea15a7c102186e6",
+          "title": "Short-Term Simulated NH4+/NO3− Inputs Reorganize Soil Microbial Communities and Modify N-Cycling Functional Potential in Temperate Forests",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Yun-Zhe Hu",
+            "Shu-Lan Cheng",
+            "Hua-Jun Fang"
+          ],
+          "doi": "10.3390/microorganisms14102323",
+          "url": "https://www.semanticscholar.org/paper/be78e67c46a50583c92cc960eea15a7c102186e6",
+          "citation_count": 0
+        },
+        {
+          "id": "a9b1eaa5d46d1d268d049555ef1914ef768e8550",
+          "title": "Rotation system reshapes soil profile environmental gradients to reorganize bacterial communities and decouple potential nitrogen cycling functions",
           "year": 2026,
           "journal": "Frontiers in Microbiology",
           "authors": [
-            "Ming-Yi Shi",
-            "Cheng-Hang Du",
-            "Yong-Bin Li"
+            "Wen-Ping Zhang",
+            "Qin-Yue Chen",
+            "Yun-Guo Li"
           ],
-          "doi": "10.3389/fmicb.2026.1888112",
-          "url": "https://www.semanticscholar.org/paper/e91d12de0e05ee58a71a3149fdbee90fde710e98",
+          "doi": "10.3389/fmicb.2026.1979930",
+          "url": "https://www.semanticscholar.org/paper/a9b1eaa5d46d1d268d049555ef1914ef768e8550",
+          "citation_count": 0
+        },
+        {
+          "id": "13763b3bdf0551f69181c9d47e3cfffec2a135f4",
+          "title": "Biological soil crusts and slope gradient synergistically regulate the community structure and functional differentiation of nitrogen-cycling microorganisms in alpine meadow soils",
+          "year": 2026,
+          "journal": "Research Square",
+          "authors": [
+            "Qian Liu",
+            "Chi Lu",
+            "Wen-Quan Yang"
+          ],
+          "doi": "10.21203/rs.3.rs-10601870/v1",
+          "url": "https://www.semanticscholar.org/paper/13763b3bdf0551f69181c9d47e3cfffec2a135f4",
           "citation_count": 0
         }
       ],
@@ -4752,8 +4825,8 @@
         "nitrogen",
         "soil"
       ],
-      "detail_enriched_at": "2026-11-02T00:48:20.461386+00:00",
-      "edges_enriched_at": "2026-11-02T00:48:21.336585+00:00"
+      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
+      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
     },
     {
       "id": "a8b752533a76c660f83af7f9fadd44e5dbf6b7bb",
@@ -4871,7 +4944,7 @@
         "urban",
         "water"
       ],
-      "detail_enriched_at": "2026-11-02T00:48:20.461386+00:00",
+      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
       "edges_enriched_at": "2026-11-03T02:58:48.524452+00:00"
     },
     {
@@ -4951,6 +5024,20 @@
       ],
       "similar_papers": [
         {
+          "id": "7f92dbf4f80f948213df1db9150b0945c755567b",
+          "title": "Three‐Phase Mobilization of Organic Phosphorus Sustains Phosphorus Bioavailability Under Long‐Term Nitrogen Addition in a Subtropical Plantation",
+          "year": 2026,
+          "journal": "Global Change Biology",
+          "authors": [
+            "Quan-Xin Zeng",
+            "Yue-Xin Fan",
+            "Benjamin L. Turner"
+          ],
+          "doi": "10.1111/gcb.71201",
+          "url": "https://www.semanticscholar.org/paper/7f92dbf4f80f948213df1db9150b0945c755567b",
+          "citation_count": 0
+        },
+        {
           "id": "28944f9ea9c4e8c6911d51eaa5be56fb3ca140b5",
           "title": "A 5-YEAR CONTINUOUS NUTRIENT ENRICHMENT RESHAPES ECOENZYMATIC STOICHIOMETRY AND MICROBIAL METABOLIC STRATEGIES IN AN ALPINE GRASSLAND",
           "year": 2026,
@@ -4979,45 +5066,31 @@
           "citation_count": 0
         },
         {
-          "id": "eb0e7d46d10d265a24eefc08026f4771dfcaad50",
-          "title": "Warming and Nitrogen Addition Induce Asynchronous Taxonomic and Functional Responses and Reorganize Microbial C, N, P Cycling Potential in an Alpine Wetland on the Qinghai–Tibet Plateau",
+          "id": "15aa906171a988ba422bbaa80dbf9aae50df190b",
+          "title": "Prescribed burning reorganizes soil microbial nutrient-cycling pathways while maintaining functional diversity in forest soils",
           "year": 2026,
-          "journal": "Microorganisms",
+          "journal": "Fire Ecology",
           "authors": [
-            "Wen-Hua Chang",
-            "Wei-Wei Ma",
-            "Jia-Nan Du"
+            "Yu Han",
+            "Xuan Wang",
+            "K. Köster"
           ],
-          "doi": "10.3390/microorganisms14102151",
-          "url": "https://www.semanticscholar.org/paper/eb0e7d46d10d265a24eefc08026f4771dfcaad50",
+          "doi": "10.1186/s42408-026-00613-1",
+          "url": "https://www.semanticscholar.org/paper/15aa906171a988ba422bbaa80dbf9aae50df190b",
           "citation_count": 0
         },
         {
-          "id": "ae1eff2360954099360e59350a9d36189b902feb",
-          "title": "Long-Term Manure Application Alters phoC- and phoD-Harboring Bacterial Communities and Soil Phosphatase Activities in Acidic Soil",
+          "id": "a84a914c63d5e9b185d32c94a423ed6ed09eafff",
+          "title": "Differential responses of gcd‑, phoD‑ and phoR‑harboring bacterial communities to P addition in the soil of Pinus massoniana plantations",
           "year": 2026,
-          "journal": "Microorganisms",
+          "journal": "Frontiers in Forests and Global Change",
           "authors": [
-            "Man-Man Zheng",
-            "Long Guo",
-            "Ze-Jiang Cai"
+            "Zhong-Xuan Huang",
+            "Jing-Wen Peng",
+            "Cheng Huang"
           ],
-          "doi": "10.3390/microorganisms14092107",
-          "url": "https://www.semanticscholar.org/paper/ae1eff2360954099360e59350a9d36189b902feb",
-          "citation_count": 0
-        },
-        {
-          "id": "76bd2d1a8be1aa9044f50b908634ef47a1e7027c",
-          "title": "Manure substitution counteracts mineral nitrogen-driven erosion of the phoD guild and supports phosphorus mobilization in acidified paddy soil",
-          "year": 2026,
-          "journal": "ISME Communications",
-          "authors": [
-            "Ji-Tao Huang",
-            "Bang-Xiao Zheng",
-            "Yu-Xuan Mo"
-          ],
-          "doi": "10.1093/ismeco/ycag261",
-          "url": "https://www.semanticscholar.org/paper/76bd2d1a8be1aa9044f50b908634ef47a1e7027c",
+          "doi": "10.3389/ffgc.2026.1985000",
+          "url": "https://www.semanticscholar.org/paper/a84a914c63d5e9b185d32c94a423ed6ed09eafff",
           "citation_count": 0
         }
       ],
@@ -5035,8 +5108,8 @@
         "soil",
         "urban"
       ],
-      "detail_enriched_at": "2026-11-02T00:48:20.461386+00:00",
-      "edges_enriched_at": "2026-11-02T00:48:21.336585+00:00"
+      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
+      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
     },
     {
       "id": "b3e714ac652b6324cd2a89a372764cd3623fa3d9",
@@ -7862,7 +7935,7 @@
         "nitrogen_fixation",
         "soil"
       ],
-      "detail_enriched_at": "2026-11-02T00:48:20.461386+00:00",
+      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
       "edges_enriched_at": "2026-11-04T01:25:31.056644+00:00"
     },
     {
@@ -9543,7 +9616,7 @@
       "url": "https://www.semanticscholar.org/paper/4679e093c107e511ec911f870639472981e2fa21",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4679e093c107e511ec911f870639472981e2fa21",
       "pdf_url": "",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "reference_count": 52,
       "references": [],
@@ -11550,7 +11623,7 @@
       "url": "https://www.semanticscholar.org/paper/4bbd649a12be452587cf46bdfb489a984d04747f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4bbd649a12be452587cf46bdfb489a984d04747f",
       "pdf_url": "",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "reference_count": 65,
       "references": [],
@@ -12289,8 +12362,8 @@
         "Rui Xie",
         "Yu-Chen Cheng",
         "Xu-Ting Zhang",
-        "Hailong Zhang",
-        "Fengcheng Sun",
+        "Hai-Long Zhang",
+        "Feng-Cheng Sun",
         "Zhan-Yuan Lu"
       ],
       "journal": "Agriculture",
@@ -12999,7 +13072,7 @@
       "url": "https://www.semanticscholar.org/paper/0c3a92a62e51132e6aeb07f1205858f3c0d287b9",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0c3a92a62e51132e6aeb07f1205858f3c0d287b9",
       "pdf_url": "https://www.nature.com/articles/s41564-025-02213-2.pdf",
-      "citation_count": 15,
+      "citation_count": 16,
       "influential_citation_count": 0,
       "reference_count": 97,
       "references": [
@@ -14364,7 +14437,7 @@
       "url": "https://www.semanticscholar.org/paper/5aad2840a42b7cea1db2ba06500704bb40cfe4b4",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5aad2840a42b7cea1db2ba06500704bb40cfe4b4",
       "pdf_url": "https://doi.org/10.1016/j.ecoenv.2025.119613",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "reference_count": 61,
       "references": [
@@ -15181,7 +15254,7 @@
       "url": "https://www.semanticscholar.org/paper/06704d77044c3cb4332bbf52ad2032161b3811bc",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/06704d77044c3cb4332bbf52ad2032161b3811bc",
       "pdf_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1717707/pdf",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "reference_count": 98,
       "references": [
@@ -15803,7 +15876,7 @@
       "url": "https://www.semanticscholar.org/paper/798d71d391b0b235415a0c1f7d55db0cf3e7fec9",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/798d71d391b0b235415a0c1f7d55db0cf3e7fec9",
       "pdf_url": "https://link.springer.com/content/pdf/10.1186/s40793-025-00813-3.pdf",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "reference_count": 101,
       "references": [
@@ -18016,7 +18089,7 @@
       "url": "https://www.semanticscholar.org/paper/00327c88d5ddfee7ed479194a25fc6b064200af4",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/00327c88d5ddfee7ed479194a25fc6b064200af4",
       "pdf_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1657149/pdf",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citation_count": 0,
       "reference_count": 65,
       "references": [
@@ -18468,7 +18541,7 @@
       "url": "https://www.semanticscholar.org/paper/3df85a706266c93735615187a7bf06c51a4273a4",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3df85a706266c93735615187a7bf06c51a4273a4",
       "pdf_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1663261/pdf",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "reference_count": 53,
       "references": [
@@ -19821,7 +19894,7 @@
         "Ming-Wei Zhou",
         "Ning-Ning Ma",
         "Guang-Hua Yin",
-        "Shijun Sun"
+        "Shi-Jun Sun"
       ],
       "journal": "Microorganisms",
       "publication_date": "2025-08-01",
@@ -19994,7 +20067,7 @@
       "url": "https://www.semanticscholar.org/paper/ff4d05baec8d7b495746d70662a0a8f34a2b66e5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ff4d05baec8d7b495746d70662a0a8f34a2b66e5",
       "pdf_url": "https://public-pages-files-2025.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1615520/pdf",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "reference_count": 44,
       "references": [
@@ -20981,7 +21054,7 @@
       "url": "https://www.semanticscholar.org/paper/9b94c1d1e8e0f827705d10baaba4429af67fc206",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9b94c1d1e8e0f827705d10baaba4429af67fc206",
       "pdf_url": "https://dspace.lib.cranfield.ac.uk/handle/1826/24074",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citation_count": 0,
       "reference_count": 50,
       "references": [
@@ -21320,7 +21393,7 @@
       "url": "https://www.semanticscholar.org/paper/0e95e944d7e6ba1fda387b04c967201929b91cf5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0e95e944d7e6ba1fda387b04c967201929b91cf5",
       "pdf_url": "",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "reference_count": 109,
       "references": [],
@@ -21548,7 +21621,7 @@
       "url": "https://www.semanticscholar.org/paper/a4eb3db91676bb9f577fe8944ebb7d9afaafe4ed",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a4eb3db91676bb9f577fe8944ebb7d9afaafe4ed",
       "pdf_url": "https://doi.org/10.1016/j.wasman.2025.114893",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "reference_count": 54,
       "references": [],
@@ -22831,7 +22904,7 @@
       "url": "https://www.semanticscholar.org/paper/40b8936e5a23c2a2fb1a813d050dfd7a86c7c0de",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/40b8936e5a23c2a2fb1a813d050dfd7a86c7c0de",
       "pdf_url": "https://doi.org/10.1016/j.biotechadv.2025.108580",
-      "citation_count": 53,
+      "citation_count": 54,
       "influential_citation_count": 1,
       "reference_count": 372,
       "references": [],
@@ -24710,7 +24783,7 @@
       "url": "https://www.semanticscholar.org/paper/1dae57ceb0a024356d15b491bfd556e2c97c409f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1dae57ceb0a024356d15b491bfd556e2c97c409f",
       "pdf_url": "",
-      "citation_count": 36,
+      "citation_count": 37,
       "influential_citation_count": 2,
       "reference_count": 63,
       "references": [],
@@ -28506,7 +28579,7 @@
       "url": "https://www.semanticscholar.org/paper/4c1a1cc8f6cded71d10519932fd4ace4c3883ff7",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4c1a1cc8f6cded71d10519932fd4ace4c3883ff7",
       "pdf_url": "",
-      "citation_count": 65,
+      "citation_count": 66,
       "influential_citation_count": 1,
       "reference_count": 61,
       "references": [],
@@ -28982,7 +29055,7 @@
       "url": "https://www.semanticscholar.org/paper/2da9e1201edcb181d9a7509da754a47a5862ac6c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2da9e1201edcb181d9a7509da754a47a5862ac6c",
       "pdf_url": "",
-      "citation_count": 27,
+      "citation_count": 28,
       "influential_citation_count": 0,
       "reference_count": 78,
       "references": [],
@@ -30365,7 +30438,7 @@
       "url": "https://www.semanticscholar.org/paper/b7f04fbcf711c06f2e7b66c039239bdd41d3e503",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b7f04fbcf711c06f2e7b66c039239bdd41d3e503",
       "pdf_url": "https://doi.org/10.1128/spectrum.03490-23",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "reference_count": 72,
       "references": [
@@ -33432,7 +33505,7 @@
       "url": "https://www.semanticscholar.org/paper/a9dfeb4d0271a09ae1faf56d90604ae8eb56874c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a9dfeb4d0271a09ae1faf56d90604ae8eb56874c",
       "pdf_url": "",
-      "citation_count": 66,
+      "citation_count": 67,
       "influential_citation_count": 3,
       "reference_count": 84,
       "references": [],
@@ -34170,7 +34243,7 @@
       "url": "https://www.semanticscholar.org/paper/41d9ab3370491484113b59adb228ba201f7e1ad3",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/41d9ab3370491484113b59adb228ba201f7e1ad3",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpls.2023.1259853/pdf?isPublishedV2=False",
-      "citation_count": 51,
+      "citation_count": 52,
       "influential_citation_count": 2,
       "reference_count": 87,
       "references": [
@@ -34733,7 +34806,7 @@
       "url": "https://www.semanticscholar.org/paper/681c7e75f7001f54a48ffa202e998c291961afe8",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/681c7e75f7001f54a48ffa202e998c291961afe8",
       "pdf_url": "http://hdl.handle.net/10072/426903",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "reference_count": 52,
       "references": [],
@@ -35549,7 +35622,7 @@
       "url": "https://www.semanticscholar.org/paper/c1c071ef077160d94743714ce231aa6517c3f69a",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c1c071ef077160d94743714ce231aa6517c3f69a",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1462-2920.16467",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "reference_count": 16,
       "references": [],
@@ -37184,7 +37257,7 @@
       "url": "https://www.semanticscholar.org/paper/cb2e91a7873e96775ed95bdc37d1246e1b108a30",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cb2e91a7873e96775ed95bdc37d1246e1b108a30",
       "pdf_url": "",
-      "citation_count": 89,
+      "citation_count": 90,
       "influential_citation_count": 2,
       "reference_count": 108,
       "references": [],
@@ -38336,7 +38409,7 @@
       "url": "https://www.semanticscholar.org/paper/8efd6941e50af76a73b74d88d87ae56de4a2170c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8efd6941e50af76a73b74d88d87ae56de4a2170c",
       "pdf_url": "",
-      "citation_count": 203,
+      "citation_count": 204,
       "influential_citation_count": 2,
       "reference_count": 68,
       "references": [],
@@ -38619,7 +38692,7 @@
       "url": "https://www.semanticscholar.org/paper/a6bcb99d329101ac0e713f91af8450ab61d17a56",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a6bcb99d329101ac0e713f91af8450ab61d17a56",
       "pdf_url": "https://doi.org/10.1093/femsec/fiad009",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citation_count": 0,
       "reference_count": 115,
       "references": [
@@ -38950,7 +39023,7 @@
       "url": "https://www.semanticscholar.org/paper/86686e6266e3413aed5b1268ad632ad08b37f9f4",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/86686e6266e3413aed5b1268ad632ad08b37f9f4",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2022.1019010/pdf",
-      "citation_count": 37,
+      "citation_count": 38,
       "influential_citation_count": 0,
       "reference_count": 69,
       "references": [
@@ -39512,7 +39585,7 @@
       "url": "https://www.semanticscholar.org/paper/37907bbc76af19b7766903716fa62501d8a6dac9",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/37907bbc76af19b7766903716fa62501d8a6dac9",
       "pdf_url": "https://doi.org/10.1128/spectrum.01785-22",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 0,
       "reference_count": 59,
       "references": [
@@ -40518,7 +40591,7 @@
       "url": "https://www.semanticscholar.org/paper/6243311c6c10e69ae4292a3519a5ddd127f9eb81",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/6243311c6c10e69ae4292a3519a5ddd127f9eb81",
       "pdf_url": "https://www.jstage.jst.go.jp/article/jsme2/37/3/37_ME22035/_pdf",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "reference_count": 0,
       "references": [],
@@ -41390,14 +41463,14 @@
       "title": "Soil microbial nitrogen-cycling gene abundances in response to crop diversification: A meta-analysis.",
       "authors": [
         "Jiaqi Hao",
-        "Yongzhong Feng",
+        "Yong-Zhong Feng",
         "Xing Wang",
         "Qi Yu",
         "Fuliang Zhang",
         "Gaihe Yang",
         "Guangxin Ren",
         "Xin-Hui Han",
-        "Xiaojiao Wang",
+        "Xiao-Jiao Wang",
         "Cheng-Jie Ren"
       ],
       "journal": "Science of the Total Environment",
@@ -42640,7 +42713,7 @@
       "url": "https://www.semanticscholar.org/paper/9b9d0123d3ef8678d54eacecbcaf070842adb168",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9b9d0123d3ef8678d54eacecbcaf070842adb168",
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0167880921003923",
-      "citation_count": 35,
+      "citation_count": 36,
       "influential_citation_count": 1,
       "reference_count": 107,
       "references": [],
@@ -54804,7 +54877,7 @@
       "url": "https://www.semanticscholar.org/paper/10a8645a0154dbcbc26d40cd4b6ff2207cbde16f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/10a8645a0154dbcbc26d40cd4b6ff2207cbde16f",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2012.00210/pdf",
-      "citation_count": 170,
+      "citation_count": 171,
       "influential_citation_count": 11,
       "reference_count": 127,
       "references": [
