@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:32:24.628441+00:00",
+  "updated_at": "2026-12-19T23:55:52.181727+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -359,6 +359,340 @@
       "edges_enriched_at": "2026-12-18T00:38:54.293111+00:00"
     },
     {
+      "id": "c9a4f0c850d807f779f0d5e91336d99658b6e856",
+      "semantic_scholar_id": "c9a4f0c850d807f779f0d5e91336d99658b6e856",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.3390/agronomy16242538",
+      "title": "Metagenomic Analysis of the Effects of Exogenous Additives on the Abundance of Carbon-, Nitrogen-, and Phosphorus-Cycling Genes in Watermelon Rhizosphere Soil",
+      "authors": [
+        "Wen Pan",
+        "Li Gao",
+        "Yan-Jun Xu",
+        "Hong-Mei Guo",
+        "Ainiwar Abdulla",
+        "Alim Abdurim",
+        "Xiang-Yun Liu",
+        "Xing Gao",
+        "Hai-Bo Wu"
+      ],
+      "journal": "Agronomy",
+      "publication_date": "2026-12-15",
+      "abstract": "Continuous cropping of watermelon degrades rhizosphere nutrient-cycling functions. Whether exogenous additives change the abundance of the genes involved is less clear. We ran a field experiment with shotgun metagenomics to compare eight fertilization regimes: no fertilizer, NPK alone, and NPK combined with sheep manure or one of five small-molecule additives (glucose, oxalic acid, amino acids, citric acid or acetic acid). We annotated 39 C-, 31 N- and 38 P-cycling genes. In a variance-partitioning analysis, fertilizer regime accounted for 42.8% of the variation in gene profiles, while soil properties accounted for 9.3%; the soil-property RDA model was not significant. Relative to the unfertilized control, NPK raised the abundance of rTCA (aclA/aclB), DNRA (nrfA/nrfH) and inorganic-phosphate-solubilization (pqqC) markers. The additives produced smaller, treatment-specific changes on that NPK background. Relative to NPK, sheep manure increased some phosphonate-degradation markers, while amino- and organic-acid amendments did not further increase nrfA and citric acid did not change pqqC. In the co-occurrence network, phoR was a highly connected node linking C- and N-cycle genes, though those correlations do not establish direct regulation. Additive identity was associated with modest, treatment-specific shifts in nutrient-acquisition gene abundance; we found no uniform move toward DNRA or inorganic-P solubilization across the additives.",
+      "url": "https://www.semanticscholar.org/paper/c9a4f0c850d807f779f0d5e91336d99658b6e856",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/c9a4f0c850d807f779f0d5e91336d99658b6e856",
+      "pdf_url": "https://www.mdpi.com/2073-4395/16/24/2538/pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 74,
+      "references": [
+        {
+          "title": "Water–Nutrient Co‐Limitation Shapes Soil Phosphorus Availability and Microbial Functional Traits in Semi‐Arid Grasslands",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/b050e0fe89e8a87fbebdee516ba0ca9fc7eb793e",
+          "doi": "10.1002/ldr.70644"
+        },
+        {
+          "title": "Organic–Inorganic Fertilization Enhances Soil Carbon but Weakens Its Stability via Reduced Microbial Necromass in Reclaimed Mining Land",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/ecd680e4fe51c0b39ecbb0f62ad8ad1c893d9a10",
+          "doi": "10.1002/ldr.70586"
+        },
+        {
+          "title": "Comparative Effects of Exogenous Organic Amendments on Rhizosphere Microbial Communities and Soil Properties in Continuous Cropping Watermelon",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/18a679cd72d5eb13ae85ecaf7b95b63a4173a29f",
+          "doi": "10.3390/microorganisms14040837"
+        },
+        {
+          "title": "Chloroflexota in agricultural soils: current knowledge and future research directions",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/644e92455699e9e1c64a04228a1ea07b3e901c8d",
+          "doi": "10.3389/fmicb.2026.1705889"
+        },
+        {
+          "title": "Effects of Organic Amendments with Different C/N Ratios and Application Rates on N Mineralization–Immobilization in Calcareous Cropland Soil",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/3368d36ab5e8cf9eee50fd7265b971e0d2a7c4c4",
+          "doi": "10.3390/agronomy15122795"
+        },
+        {
+          "title": "Effects of different land use on functional genes of soil microbial carbon and phosphorus cycles in the desert steppe zone of the Loess Plateau",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/5f05747edde16bf34950c31cb46288aade2dab99",
+          "doi": "10.1186/s12866-025-04305-9"
+        },
+        {
+          "title": "Reactive oxygen species-mediated conversion of organic matter into humus: A meta-analysis on mechanisms and environmental implications.",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/17b083a6d8abbc8941b599eb8a7009b915b74af3",
+          "doi": "10.1016/j.jes.2025.07.012"
+        },
+        {
+          "title": "Carbon components in organic amendments drive nitrogen metabolism in one-year-long anaerobic soil microcosms",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/f3b15d8b4dabbb8f34bc057772bcd322c0e45812",
+          "doi": "10.3389/fmicb.2025.1588169"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "3c96f24b9979bbfd6296803992a072f4c0fa4b92",
+          "title": "Variation in rhizosphere microbial communities and nitrogen- and phosphorus-cycling functional genes among rubber plantations in Yunnan, China",
+          "year": 2026,
+          "journal": "Frontiers in Microbiology",
+          "authors": [
+            "Shun-Jun Geng",
+            "Ji-Fen Yang",
+            "Xiao-Ling Shi"
+          ],
+          "doi": "10.3389/fmicb.2026.1977925",
+          "url": "https://www.semanticscholar.org/paper/3c96f24b9979bbfd6296803992a072f4c0fa4b92",
+          "citation_count": 0
+        },
+        {
+          "id": "3b1f3f1f2fc8a0d988b96a789084533dde413f68",
+          "title": "Protein-Based Liquid Fertilizers Improve Soil Fertility and Stabilize the Soil Microbiome in Water-Saving and Drought-Resistance Rice Paddies",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Xian-Xian Zhang",
+            "Jun-Guo Bi",
+            "Hui-Feng Sun"
+          ],
+          "doi": "10.3390/microorganisms14112635",
+          "url": "https://www.semanticscholar.org/paper/3b1f3f1f2fc8a0d988b96a789084533dde413f68",
+          "citation_count": 0
+        },
+        {
+          "id": "3cca75117119e75895947b4bad23fd0714fa1624",
+          "title": "Faba bean preceding-crop rotation reshapes soil microbial communities and nutrient-cycling potential and promotes flue-cured tobacco growth",
+          "year": 2026,
+          "journal": "Frontiers in Microbiology",
+          "authors": [
+            "Yong-Qin Liao",
+            "Te Pu",
+            "Zhu-Feng Shi"
+          ],
+          "doi": "10.3389/fmicb.2026.1966588",
+          "url": "https://www.semanticscholar.org/paper/3cca75117119e75895947b4bad23fd0714fa1624",
+          "citation_count": 0
+        },
+        {
+          "id": "da915e96b92a7a00ce77b2c9c6a63dda4cb2f80e",
+          "title": "Metagenomic insights into carbon and nitrogen cycling functions in an integrated rice-crayfish farming system with straw return",
+          "year": 2026,
+          "journal": "Frontiers in Microbiology",
+          "authors": [
+            "Fen Wang",
+            "Zhu Chen",
+            "Xiang Zhou"
+          ],
+          "doi": "10.3389/fmicb.2026.1940285",
+          "url": "https://www.semanticscholar.org/paper/da915e96b92a7a00ce77b2c9c6a63dda4cb2f80e",
+          "citation_count": 0
+        },
+        {
+          "id": "a2f0f9ef01b9b8e08776ac75019323fbebd5213e",
+          "title": "Combined Straw Return and Manure Application Shape Antibiotic Resistance Gene Profiles and Microbial Communities in Black Soil",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Jia-Ying Guo",
+            "Shi-Xiong Song",
+            "Teng-Da Yang"
+          ],
+          "doi": "10.3390/microorganisms14122958",
+          "url": "https://www.semanticscholar.org/paper/a2f0f9ef01b9b8e08776ac75019323fbebd5213e",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "Additive identity was associated with modest, treatment-specific shifts in nutrient-acquisition gene abundance; there was no uniform move toward DNRA or inorganic-P solubilization across the additives.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "agriculture",
+        "dnra",
+        "functional_gene",
+        "metagenome",
+        "nitrogen",
+        "soil",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-19T23:54:47.560932+00:00",
+      "edges_enriched_at": "2026-12-19T23:54:56.796029+00:00"
+    },
+    {
+      "id": "9138abe1e832356ef2185a66ccbb8544ee572b79",
+      "semantic_scholar_id": "9138abe1e832356ef2185a66ccbb8544ee572b79",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.3389/fmicb.2026.2012748",
+      "title": "Elevational variation in soil microbial traits and functional genes involved in carbon, nitrogen, and phosphorus cycling in montane Betula platyphylla forests",
+      "authors": [
+        "Xue-Ting Wu",
+        "Long-Fei Hao",
+        "Ting Liu",
+        "Na Li",
+        "Yu-Zhi Wang",
+        "Yu-Hang Wu",
+        "Xiao-Nian Xue",
+        "Yong-Jie Yue"
+      ],
+      "journal": "Frontiers in Microbiology",
+      "publication_date": "2026-12-15",
+      "abstract": "\n \n Elevational patterns in nutrient cycling gene abundance and their associations with microbial communities and resource limitation can inform assessments of how nutrient cycling in semiarid montane forests responds to climate change.\n \n \n \n \n We sampled\n Betula platyphylla\n forest soils at low (1,225 ± 50 m), middle (1,375 ± 50 m), and high (1,525 ± 50 m) elevations in Han Mountain National Nature Reserve, Inner Mongolia. We combined metagenomic sequencing, ecoenzymatic stoichiometry, and multivariate analyses to compare carbon (C), nitrogen (N), and phosphorus (P) cycling gene abundances across elevations and examine their associations with microbial community composition and indicators of resource limitation.\n \n \n \n \n \n Soil pH and soil water content (SWC) decreased with elevation, whereas total soil P (TP) increased. Soil variables explained more variation in bacterial than fungal community composition (adjusted\n R\n 2\n = 0.41 vs. 0.19). With increasing elevation, vector angle (VA) decreased (54.28° to 47.96°) and vector length (VL) increased (0.26 to 0.39), consistent with weaker relative microbial P limitation and stronger relative C limitation. At mid-elevation, microbial C use efficiency (CUE) was highest (0.50), N use efficiency (NUE) was lowest (0.11), and most nutrient-cycling genes were least abundant. The C-cycling gene\n tktA\n increased in abundance with elevation. The N-cycling gene\n nrfA\n and P-cycling gene\n ugpC\n were most abundant at low and high elevations, respectively. In Mantel tests, CUE, VA, and NUE each correlated with genes from every cycle, whereas microbial biomass P (MBP) correlated primarily with P-cycling genes. Only bacterial community composition showed significant negative direct associations with gene abundance across all three path models (Benjamini–Hochberg [BH]-adjusted\n P\n < 0.001). Its standardized total effects for C (−0.89), N (−0.83), and P (−0.94) were largest in magnitude. Significant co-occurrence network associations increased in number with elevation. Associations of Verrucomicrobiota and Acidobacteriota with functional genes were predominantly negative. At high elevation, all significant Pseudomonadota–gene associations were positive (BH-adjusted\n P\n < 0.05).\n \n \n \n \n Higher TP coincided with weaker relative microbial P limitation at higher elevations. The three gene groups showed distinct elevational patterns, and all were associated with bacterial community composition. Microbial community composition and resource demand can inform assessments of nutrient cycling under climate change.\n",
+      "url": "https://www.semanticscholar.org/paper/9138abe1e832356ef2185a66ccbb8544ee572b79",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/9138abe1e832356ef2185a66ccbb8544ee572b79",
+      "pdf_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2012748/pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 98,
+      "references": [
+        {
+          "title": "From 16S rDNA-seq count data to microbial interactions: A comprehensive benchmark of co-occurrence network inference methods",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/bfd5adc05f8169dfd0cc0362ccc0a4f899c669b2",
+          "doi": "10.1371/journal.pcbi.1014898"
+        },
+        {
+          "title": "Metagenomic Insights into Microbial Functional Potential Associated with Soil Carbon, Nitrogen, and Phosphorus Cycling Along an Elevational Gradient in a Warm-Temperate Forest",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/d2fd7822dcba2b60936ea1fa221c2afa7af4e7cd",
+          "doi": "10.3390/microorganisms14092015"
+        },
+        {
+          "title": "Dynamic and distinct physiological responses by a soil bacterium promote survival along a desiccation continuum",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/4cfbd838f61ec817729be9aa02f43061ca43febb",
+          "doi": "10.1128/mbio.01903-26"
+        },
+        {
+          "title": "Soil microbial growth rate, trophic strategy, and the oligotroph–copiotroph continuum",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/85941d6fd0c47fe23041dfd344ff17265f8711a6",
+          "doi": "10.1128/aem.01324-26"
+        },
+        {
+          "title": "Soil Bacterial and Fungal Community Structure and Its Driving Factors Under Small-Scale Altitude Gradient on the Southern Slope of the Qilian Mountains",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/a83345fbed9091c03a7d12e9507b6387f42ec49f",
+          "doi": "10.3390/microorganisms14040928"
+        },
+        {
+          "title": "Effects of soil management intensity and soil type on the community assembly and functional potential of soil phosphorus cycling microbes",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/2b0728b81ca604c3ab7b5a8849461f017883f484",
+          "doi": "10.1016/j.agee.2026.110236"
+        },
+        {
+          "title": "Global patterns and drivers of soil microbial nitrogen and phosphorus use efficiency",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/dea1ec4152fb05c23e2498738b1aeeca25ce439c",
+          "doi": "10.1038/s41467-026-70602-0"
+        },
+        {
+          "title": "Rhizosphere microbial functions drive ecological stoichiometry in soils across an elevational gradient of a temperate mountain ecosystem",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/1373c1213b99ba952958b8427c6df35d5cb67470",
+          "doi": "10.1038/s42003-026-09553-7"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "3c96f24b9979bbfd6296803992a072f4c0fa4b92",
+          "title": "Variation in rhizosphere microbial communities and nitrogen- and phosphorus-cycling functional genes among rubber plantations in Yunnan, China",
+          "year": 2026,
+          "journal": "Frontiers in Microbiology",
+          "authors": [
+            "Shun-Jun Geng",
+            "Ji-Fen Yang",
+            "Xiao-Ling Shi"
+          ],
+          "doi": "10.3389/fmicb.2026.1977925",
+          "url": "https://www.semanticscholar.org/paper/3c96f24b9979bbfd6296803992a072f4c0fa4b92",
+          "citation_count": 0
+        },
+        {
+          "id": "7dd484fdb2dd305bb8c32db64e7675d7958ce0fb",
+          "title": "Soil depth modifies the elevational pattern of microbial carbon and phosphorus limitation in a subtropical forest",
+          "year": 2026,
+          "journal": "Journal of Soils and Sediments",
+          "authors": [
+            "Zi-Shuo Wang",
+            "Xiao-Gang Wu",
+            "Zhirong Ha"
+          ],
+          "doi": "10.1007/s11368-026-04657-3",
+          "url": "https://www.semanticscholar.org/paper/7dd484fdb2dd305bb8c32db64e7675d7958ce0fb",
+          "citation_count": 0
+        },
+        {
+          "id": "f7d21f384a159a6ecd01aa3397215334090f7558",
+          "title": "Soil microbial communities and metagenomic C, N, P and S cycling potential across contrasting mixed forest stands in southern Jiangsu, China",
+          "year": 2026,
+          "journal": "Journal of Soils and Sediments",
+          "authors": [
+            "Cong Xu",
+            "R. Zhou",
+            "Yi-Han Feng"
+          ],
+          "doi": "10.1007/s11368-026-04604-2",
+          "url": "https://www.semanticscholar.org/paper/f7d21f384a159a6ecd01aa3397215334090f7558",
+          "citation_count": 0
+        },
+        {
+          "id": "ab36c17b271b0fc91f346b8e113dab2b1f932996",
+          "title": "Vegetation type-associated variations in soil enzyme stoichiometry, bacterial composition and functional potential in an arid mining ecosystem of Xinjiang, China",
+          "year": 2026,
+          "journal": "Frontiers in Microbiology",
+          "authors": [
+            "Lin-Fei Xiao",
+            "Yin-Li Bi",
+            "Jian-Ying Zhang"
+          ],
+          "doi": "10.3389/fmicb.2026.1995477",
+          "url": "https://www.semanticscholar.org/paper/ab36c17b271b0fc91f346b8e113dab2b1f932996",
+          "citation_count": 0
+        },
+        {
+          "id": "c42aebf45089e1a6141e8308bee1e786d55a8868",
+          "title": "Environmental Heterogeneity Shapes Contrasting Responses of Root Endophytic Fungi and Bacteria in Populus davidiana Forests",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Xiao-Juan Deng",
+            "Zhong-Yang He",
+            "Zhao-Jun Wei"
+          ],
+          "doi": "10.3390/microorganisms14122965",
+          "url": "https://www.semanticscholar.org/paper/c42aebf45089e1a6141e8308bee1e786d55a8868",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "dnra",
+        "forest",
+        "functional_gene",
+        "metagenome",
+        "microbiome",
+        "nitrogen",
+        "soil",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-19T23:54:47.560932+00:00",
+      "edges_enriched_at": "2026-12-19T23:54:56.796029+00:00"
+    },
+    {
       "id": "5b98e1f4535cc489d675ce28791fdcae42a4fb02",
       "semantic_scholar_id": "5b98e1f4535cc489d675ce28791fdcae42a4fb02",
       "source": "Semantic Scholar",
@@ -374,7 +708,7 @@
       ],
       "journal": "New Phytologist",
       "publication_date": "2026-12-14",
-      "abstract": "",
+      "abstract": "Microbially driven nitrogen (N) cycling regulates ecosystem productivity by controlling soil ammonium and nitrate availability. The rhizosphere, a soil-plant interface, harbors diverse N-cycling microorganisms. However, whether rhizosphere processes consistently regulate the structure and function of these microbiomes world-wide remains unresolved. We synthesize 10 199 observations from 227 studies to examine rhizosphere effects on N-cycling microbiomes and their drivers, complemented by a pot experiment linking rhizosphere metabolites with bacterial community structure and function. Results show stronger rhizosphere effects on microbial community composition and gene abundance but weaker effects on alpha and beta diversity, indicating decoupling between diversity and other structural attributes. The rhizosphere consistently emerges as a functional hotspot for most N-cycling processes except nitrification. Soil organic carbon, total N, and pH govern rhizosphere-driven shifts in microbial community structure, whereas gene abundance mediates structural-functional linkages. The pot experiment shows rhizosphere metabolites are associated with shifts in bacterial communities and higher predicted abundances of N-metabolism pathways and functional genes. These results reveal a global mismatch between microbiome structure and function and identify gene abundance as a mechanistic bridge linking the two. Our findings provide a framework for rhizosphere regulation of N-cycling microbiomes and inform N management under environmental change.",
       "url": "https://www.semanticscholar.org/paper/5b98e1f4535cc489d675ce28791fdcae42a4fb02",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5b98e1f4535cc489d675ce28791fdcae42a4fb02",
       "pdf_url": "",
@@ -465,8 +799,10 @@
       "tags": [
         "functional_gene",
         "microbiome",
+        "nitrification",
         "nitrogen",
-        "soil"
+        "soil",
+        "water"
       ],
       "detail_enriched_at": "2026-12-16T09:31:57.830780+00:00",
       "edges_enriched_at": "2026-12-16T09:31:58.399344+00:00"
@@ -2114,7 +2450,7 @@
         "nitrogen",
         "water"
       ],
-      "detail_enriched_at": "2026-11-19T02:37:54.771465+00:00",
+      "detail_enriched_at": "2026-12-19T23:54:47.560932+00:00",
       "edges_enriched_at": "2026-11-19T02:37:55.339279+00:00"
     },
     {
@@ -3405,6 +3741,99 @@
       "edges_enriched_at": "2026-12-15T15:28:46.334793+00:00"
     },
     {
+      "id": "48657f0b7b049b395d4da3e377c4d682c96d4144",
+      "semantic_scholar_id": "48657f0b7b049b395d4da3e377c4d682c96d4144",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1007/s00248-026-02865-5",
+      "title": "Legacy Metal Contamination Alters Floodplain Soil Microbiomes and Reorganizes Nitrogen-Cycling Genetic Potential",
+      "authors": [
+        "M. Kolton",
+        "Christian N. Chukwujindu",
+        "Wout Yi Moe Oo",
+        "A. Pathak",
+        "Katherine Fincher",
+        "Xiao-Yu Xu",
+        "Ashvini Chauhan"
+      ],
+      "journal": "Microbial Ecology",
+      "publication_date": "2026-09-29",
+      "abstract": "Long-term metal contamination can impose persistent environmental impacts on soil microbial communities, yet its effects on microbial ecological strategies and nitrogen-cycling genetic potential in floodplain soils remain insufficiently resolved. We examined reference and legacy coal-ash-contaminated floodplain soils at the Savannah River Site, USA, across five seasonal sampling periods to determine how chronic multi-metal exposure shapes prokaryotic diversity, community ecological strategies, predicted functional profiles, and nitrogen-cycling genes. We combined 16 S rRNA gene amplicon sequencing, PICRUSt2-based functional prediction, and digital PCR quantification of 16 S rRNA genes and nitrogen-cycling markers, including archaeal and bacterial ammonia monooxygenase genes, nitrite reductase genes, and dissimilatory nitrite reductase. Metal contamination reduced taxonomic and phylogenetic diversity but did not consistently reduce total 16 S rRNA gene abundance, indicating community restructuring rather than a collapse in prokaryotic DNA abundance. Contaminated soils were enriched in generalist taxa and depleted in specialists, consistent with environmental selection and biotic homogenization. Community composition and predicted functional profiles differed between reference and contaminated soils across seasons, with the strongest divergence during late-summer peak conditions. Although PICRUSt2 predicted reduced nitrification potential, digital PCR revealed increased abundance of ammonia-oxidation genes, driven primarily by archaeal ammonia oxidizers. Gene ratio analyses further indicated a shift toward ammonia oxidation and denitrifying nitrite reduction relative to dissimilatory nitrate/nitrite reduction to ammonium (DNRA)-associated nrfA. These findings show that legacy metal contamination alters floodplain soil microbiomes and reorganizes nitrogen-cycling genetic potential, potentially influencing nitrogen retention in contaminated ecosystems.",
+      "url": "https://www.semanticscholar.org/paper/48657f0b7b049b395d4da3e377c4d682c96d4144",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/48657f0b7b049b395d4da3e377c4d682c96d4144",
+      "pdf_url": "https://doi.org/10.1007/s00248-026-02865-5",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 74,
+      "references": [
+        {
+          "title": "Microbial community structure and functional potential in a long-term uranium–nickel contaminated ecosystem",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/b631b21b538fb46fa524dd600f1f1a5471e6c6ac",
+          "doi": "10.3389/fmicb.2026.1741152"
+        },
+        {
+          "title": "Heterotrophic diazotrophy along a river–lake continuum: Lifestyle and contribution to dinitrogen fixation",
+          "year": 2026,
+          "url": "https://www.semanticscholar.org/paper/20cf9cb105eedd0e6d8a6934a37fa7910a03122f",
+          "doi": "10.1002/lno.70308"
+        },
+        {
+          "title": "A survey of bacterial and fungal community structure and functions in two long-term metalliferous soil habitats",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/ad1c12a5925fd3f0add5223d7bd945618f6af1e9",
+          "doi": "10.1038/s41598-025-25944-y"
+        },
+        {
+          "title": "Functional Characteristics and Cellulose Degradation Genes of the Microbial Community in Soils with Different Initial pH Values",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/1125a7f1adcc4b772884b1b94deb7a7e6a6ae5d1",
+          "doi": "10.3390/agriculture15101068"
+        },
+        {
+          "title": "Nitrogen cycle induced by plant growth-promoting rhizobacteria drives “microbial partners” to enhance cadmium phytoremediation",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/264ea3295c19c4e4a511d165952f378833631378",
+          "doi": "10.1186/s40168-025-02113-x"
+        },
+        {
+          "title": "Global soil pollution by toxic metals threatens agriculture and human health.",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/b22f104f938f9f6fa6b3a756edb19b485fcab1a2",
+          "doi": "10.1126/science.adr5214"
+        },
+        {
+          "title": "Diazotrophic community difference between specialists and generalists in response to arsenic and antimony contaminations.",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/ab7cd3886810db27125d0fad0a9ef8b70c7cb17b",
+          "doi": "10.1016/j.envres.2025.121676"
+        },
+        {
+          "title": "Cadmium toxicity on communities of ammonia-oxidizing microorganisms",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/f9a21189184124ba5c64f4ab2d74ffd55e90c116",
+          "doi": "10.7717/peerj.18829"
+        }
+      ],
+      "similar_papers": [],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "dnra",
+        "functional_gene",
+        "microbiome",
+        "nitrification",
+        "nitrogen",
+        "soil",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-19T23:54:47.560932+00:00"
+    },
+    {
       "id": "f68232bf4abbb1eafb9b29da7a1408df05eaa494",
       "semantic_scholar_id": "f68232bf4abbb1eafb9b29da7a1408df05eaa494",
       "source": "Semantic Scholar",
@@ -4387,7 +4816,7 @@
       "url": "https://www.semanticscholar.org/paper/d2fd7822dcba2b60936ea1fa221c2afa7af4e7cd",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d2fd7822dcba2b60936ea1fa221c2afa7af4e7cd",
       "pdf_url": "https://doi.org/10.3390/microorganisms14092015",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "reference_count": 69,
       "references": [
@@ -6400,7 +6829,7 @@
         "soil",
         "water"
       ],
-      "detail_enriched_at": "2026-11-19T02:37:54.771465+00:00",
+      "detail_enriched_at": "2026-12-19T23:54:47.560932+00:00",
       "edges_enriched_at": "2026-11-20T02:22:46.778453+00:00"
     },
     {
@@ -7702,59 +8131,59 @@
           "citation_count": 0
         },
         {
-          "id": "fb27eb61b4addd2ca74072ac66c14507d6b5cd4f",
-          "title": "Methanotroph-Derived Reactive Oxygen Species Facilitate Arsenic Oxidation in Paddy Soils.",
+          "id": "1353b028deeb31be3283ff09a53fb2b8db9ffac0",
+          "title": "The Trade-Off Between Methane and Nitrous Oxide Emissions from a Paddy Soil Triggered by the Interactive Effects of Acetate and Nitrate",
           "year": 2026,
-          "journal": "Environmental Science and Technology",
+          "journal": "Agronomy",
           "authors": [
-            "Wei-Xiao Yang",
-            "Wen-Kang Lu",
-            "Chun-Yu Lai"
+            "Xiao-Qing Liu",
+            "Bian-Xia Wang",
+            "Peng Xu"
           ],
-          "doi": "10.1021/acs.est.6c08439",
-          "url": "https://www.semanticscholar.org/paper/fb27eb61b4addd2ca74072ac66c14507d6b5cd4f",
+          "doi": "10.3390/agronomy16232478",
+          "url": "https://www.semanticscholar.org/paper/1353b028deeb31be3283ff09a53fb2b8db9ffac0",
           "citation_count": 0
         },
         {
-          "id": "36578780ac90f8103d01b355e44dd1e5472af724",
-          "title": "Long-Term Fertilisation Shapes the Distribution and N2O Reduction Potential of Clade I and Clade II N2O Reducers Along the Soil Profile in Rice Paddies.",
+          "id": "be0781a2ce787af9a3330508163e31ecc0911e41",
+          "title": "Pre-associated fulvic acid enhances arsenate retention by ferrihydrite but weakens arsenic immobilization in flooded paddy soil.",
           "year": 2026,
-          "journal": "Environmental Microbiology",
+          "journal": "Journal of Hazardous Materials",
           "authors": [
-            "Hong-Ling Qin",
-            "Wei-Yi Wang",
-            "Er-Jie Chen"
+            "Si-Tong Du",
+            "Yong-Qiang Jiao",
+            "Wen-Hao Wang"
           ],
-          "doi": "10.1111/1462-2920.70452",
-          "url": "https://www.semanticscholar.org/paper/36578780ac90f8103d01b355e44dd1e5472af724",
+          "doi": "10.1016/j.jhazmat.2026.144399",
+          "url": "https://www.semanticscholar.org/paper/be0781a2ce787af9a3330508163e31ecc0911e41",
           "citation_count": 0
         },
         {
-          "id": "6e73d592922fd78f19a77f0d8d0544b5318cc3eb",
-          "title": "Low-crystallinity iron oxide minerals generated from iron powder applied to rice paddy enhanced microbial nitrogen fixation in soil",
-          "year": 2026,
-          "journal": "Paddy and Water Environment",
+          "id": "e7fe21a0b0e123dd3790067183dbfbe2c4e2e2dd",
+          "title": "Responses of bacteria and genes to arsenite under nitrate-reducing conditions in a non-contaminated paddy soil",
+          "year": 2024,
+          "journal": "CRC Press eBooks",
           "authors": [
-            "Sakura Sato",
-            "Y. Masuda",
-            "T. Kogure"
+            "Xin-Gang Li",
+            "Shuang Li",
+            "J. Qiao"
           ],
-          "doi": "10.1007/s10333-026-01103-5",
-          "url": "https://www.semanticscholar.org/paper/6e73d592922fd78f19a77f0d8d0544b5318cc3eb",
+          "doi": "10.1201/9781003317395-27",
+          "url": "https://www.semanticscholar.org/paper/e7fe21a0b0e123dd3790067183dbfbe2c4e2e2dd",
           "citation_count": 0
         },
         {
-          "id": "cd36bd1d38f4a1632a65c39c3c2c9796c89cca55",
-          "title": "Unignorable Role of Iron Redox and Microbial Adaptation in Mediating Arsenic-Induced Suppression of Carbon Emissions in Paddy Soils.",
+          "id": "fc1cf35108403e357d641cd85bcddddcc602c596",
+          "title": "Nitrous Oxide (N2O) Competes with Nitrate for Electron Flow in Bradyrhizobium ottawaense.",
           "year": 2026,
-          "journal": "Environmental Science and Technology",
+          "journal": "Microbes and Environments",
           "authors": [
-            "Wan Yang",
-            "Qi Li",
-            "Cheng-Yu Ding"
+            "D. Luong",
+            "Manabu Itakura",
+            "Satoshi Ohkubo"
           ],
-          "doi": "10.1021/acs.est.6c11059",
-          "url": "https://www.semanticscholar.org/paper/cd36bd1d38f4a1632a65c39c3c2c9796c89cca55",
+          "doi": "10.1264/jsme2.ME26056",
+          "url": "https://www.semanticscholar.org/paper/fc1cf35108403e357d641cd85bcddddcc602c596",
           "citation_count": 0
         }
       ],
@@ -7775,8 +8204,8 @@
         "soil",
         "water"
       ],
-      "detail_enriched_at": "2026-11-19T02:37:54.771465+00:00",
-      "edges_enriched_at": "2026-11-19T02:37:55.339279+00:00"
+      "detail_enriched_at": "2026-12-19T23:54:47.560932+00:00",
+      "edges_enriched_at": "2026-12-19T23:54:56.796029+00:00"
     },
     {
       "id": "2e3ed89f2c0d177e6b1c6aa5fd9c53621b311b75",
@@ -7786,7 +8215,7 @@
       "doi": "10.1128/aem.00993-26",
       "title": "Sulfur-cycling diazotrophs dominate nitrogen fixation in seagrass sediments",
       "authors": [
-        "Lixia Deng",
+        "Li-Xia Deng",
         "Zhi-Cheng Ju",
         "Jia-Wei Chen",
         "Yuxuan Lin",
@@ -15195,7 +15624,7 @@
       "url": "https://www.semanticscholar.org/paper/e15bc04d7276dca231ca3472b4ac12a2b1144696",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e15bc04d7276dca231ca3472b4ac12a2b1144696",
       "pdf_url": "",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "reference_count": 88,
       "references": [],
@@ -16903,7 +17332,7 @@
         "Yuan-Li Zhu",
         "Zhen-Hao Sun",
         "Bin Wang",
-        "Jianfang Chen",
+        "Jian-Fang Chen",
         "Feng Zhou",
         "Jiang-Ning Zeng",
         "Meng Li",
@@ -17234,7 +17663,7 @@
       "authors": [
         "Hongyan Cheng",
         "Minshu Yuan",
-        "Cheng-Jie Ren",
+        "C. Ren",
         "Fa-Zhu Zhao",
         "Jun Wang"
       ],
@@ -19124,7 +19553,7 @@
       "url": "https://www.semanticscholar.org/paper/7962299c924f25cf70091c07400d02a254257cf3",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/7962299c924f25cf70091c07400d02a254257cf3",
       "pdf_url": "https://www.nature.com/articles/s41467-025-63601-0.pdf",
-      "citation_count": 36,
+      "citation_count": 37,
       "influential_citation_count": 0,
       "reference_count": 88,
       "references": [
@@ -19913,7 +20342,7 @@
       "url": "https://www.semanticscholar.org/paper/af59cdcabc0e9b9fa8eb4c58862b21c3d1e6db23",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/af59cdcabc0e9b9fa8eb4c58862b21c3d1e6db23",
       "pdf_url": "",
-      "citation_count": 18,
+      "citation_count": 19,
       "influential_citation_count": 0,
       "reference_count": 93,
       "references": [],
@@ -20194,7 +20623,7 @@
         "Feng Huang",
         "Chan Yu",
         "Ji-Bin Zhang",
-        "Minmin Cai"
+        "Min-Min Cai"
       ],
       "journal": "Environmental Research",
       "publication_date": "2025-09-01",
@@ -20774,7 +21203,7 @@
       "url": "https://www.semanticscholar.org/paper/844dcf207157beddc1fc6f1992b9225373ef6335",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/844dcf207157beddc1fc6f1992b9225373ef6335",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11104-025-07758-z.pdf",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "reference_count": 70,
       "references": [
@@ -22927,7 +23356,7 @@
         "Xianwei Yin",
         "Yan-Lin Sun",
         "Dong-Jin Jang",
-        "Soon-Kwan Hong"
+        "S. Hong"
       ],
       "journal": "Scientific Reports",
       "publication_date": "2025-05-14",
@@ -23915,7 +24344,7 @@
       "title": "Potential Roles of Soil Viruses in Karst Forest Soil Carbon and Nitrogen Cycles",
       "authors": [
         "Han-Qing Wu",
-        "Nan-Hao Wu",
+        "Nan Wu",
         "Qiu-Mei Ling",
         "Tian-Gang Tang",
         "Pei-Lei Hu",
@@ -24101,7 +24530,7 @@
       "url": "https://www.semanticscholar.org/paper/40b8936e5a23c2a2fb1a813d050dfd7a86c7c0de",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/40b8936e5a23c2a2fb1a813d050dfd7a86c7c0de",
       "pdf_url": "https://doi.org/10.1016/j.biotechadv.2025.108580",
-      "citation_count": 58,
+      "citation_count": 59,
       "influential_citation_count": 1,
       "reference_count": 372,
       "references": [],
@@ -24500,7 +24929,7 @@
         "Nina Yang",
         "Shi-Kun Cheng",
         "Zi-Fu Li",
-        "Jia-Ne Zuo"
+        "Jiane Zuo"
       ],
       "journal": "Molecules",
       "publication_date": "2025-03-26",
@@ -25511,7 +25940,7 @@
       "authors": [
         "Xiao-Jing Hu",
         "Jun-Jie Liu",
-        "Ai-Zhen Liang",
+        "A. Liang",
         "Hai-Dong Gu",
         "Zhu-Xiu Liu",
         "Jian Jin",
@@ -25523,7 +25952,7 @@
       "url": "https://www.semanticscholar.org/paper/cabe386806f906693fdabb7951513cbf91557348",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cabe386806f906693fdabb7951513cbf91557348",
       "pdf_url": "",
-      "citation_count": 79,
+      "citation_count": 80,
       "influential_citation_count": 2,
       "reference_count": 63,
       "references": [],
@@ -28111,7 +28540,7 @@
       "url": "https://www.semanticscholar.org/paper/0fbc85824864b4107d519ebc56bbc7b00238503c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0fbc85824864b4107d519ebc56bbc7b00238503c",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.14431",
-      "citation_count": 44,
+      "citation_count": 45,
       "influential_citation_count": 0,
       "reference_count": 105,
       "references": [],
@@ -29825,7 +30254,7 @@
       "url": "https://www.semanticscholar.org/paper/1c87092cbe18e68dcb1c897e6816e09de73a9ccd",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1c87092cbe18e68dcb1c897e6816e09de73a9ccd",
       "pdf_url": "",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 0,
       "reference_count": 123,
       "references": [],
@@ -30654,7 +31083,7 @@
       "url": "https://www.semanticscholar.org/paper/68e78ea43f816b69b37aaf1068985b38032cae7b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/68e78ea43f816b69b37aaf1068985b38032cae7b",
       "pdf_url": "",
-      "citation_count": 45,
+      "citation_count": 46,
       "influential_citation_count": 1,
       "reference_count": 98,
       "references": [],
@@ -30775,7 +31204,7 @@
       "url": "https://www.semanticscholar.org/paper/08a6ed21c87e7f16762d7c23471a8f31674f3f32",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/08a6ed21c87e7f16762d7c23471a8f31674f3f32",
       "pdf_url": "https://doi.org/10.1186/s40168-024-01812-1",
-      "citation_count": 68,
+      "citation_count": 70,
       "influential_citation_count": 1,
       "reference_count": 126,
       "references": [
@@ -31553,8 +31982,8 @@
         "Yi-Cheng He",
         "Ji Chen",
         "Yufei Wang",
-        "Li-Na Shi",
-        "Zhenrong Lin",
+        "Lina Shi",
+        "Zhen-Rong Lin",
         "Lu Yu",
         "Xiao-Ting Wei",
         "Wantong Zhang",
@@ -33395,7 +33824,7 @@
       "url": "https://www.semanticscholar.org/paper/cde1284db46ea79eedab8e6419fec163ea202571",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cde1284db46ea79eedab8e6419fec163ea202571",
       "pdf_url": "",
-      "citation_count": 46,
+      "citation_count": 47,
       "influential_citation_count": 2,
       "reference_count": 73,
       "references": [],
@@ -33513,7 +33942,7 @@
       "url": "https://www.semanticscholar.org/paper/03f6509c440fcf943638f3b89833bf82c609be99",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/03f6509c440fcf943638f3b89833bf82c609be99",
       "pdf_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1363775/pdf",
-      "citation_count": 22,
+      "citation_count": 23,
       "influential_citation_count": 1,
       "reference_count": 38,
       "references": [
@@ -34410,7 +34839,7 @@
       "url": "https://www.semanticscholar.org/paper/c195ff6be2b6f4a4657953374b0dda2218d0cb35",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c195ff6be2b6f4a4657953374b0dda2218d0cb35",
       "pdf_url": "https://academic.oup.com/ismecommun/article-pdf/4/1/ycae110/59757812/ycae110.pdf",
-      "citation_count": 19,
+      "citation_count": 20,
       "influential_citation_count": 0,
       "reference_count": 69,
       "references": [
@@ -34853,11 +35282,11 @@
         "Guo-Peng Zhou",
         "Kun-Kun Fan",
         "Song-Juan Gao",
-        "D. Chang",
+        "Danna Chang",
         "Gui-Long Li",
         "Ting Liang",
         "Hai Liang",
-        "Shunuo Li",
+        "Shu-Nuo Li",
         "Jiu-Dong Zhang",
         "Zong-Xian Che",
         "Wei-Dong Cao"
@@ -34974,7 +35403,7 @@
         "Xiao-Dong Chen",
         "Bin Guo",
         "Jun-Li Liu",
-        "Gao-Yang Qiu",
+        "G. Qiu",
         "Hua Li"
       ],
       "journal": "Environmental Research",
@@ -36736,7 +37165,7 @@
         "Wei-Lan Tan",
         "Shu-Ting Tang",
         "Q. Ling",
-        "Chi-Fung Tang",
+        "Chi-Jian Tang",
         "Peiqing Qin",
         "Shi-Yu Luo",
         "Yin-Jun Zhao",
@@ -37104,7 +37533,7 @@
       "url": "https://www.semanticscholar.org/paper/c0d6ce8b07743b6a43d04cc046e5617a77960b45",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c0d6ce8b07743b6a43d04cc046e5617a77960b45",
       "pdf_url": "",
-      "citation_count": 63,
+      "citation_count": 64,
       "influential_citation_count": 3,
       "reference_count": 87,
       "references": [],
@@ -37249,7 +37678,7 @@
         "Meng-Meng Wen",
         "Cai-di Yang",
         "Fa-Zhu Zhao",
-        "Cheng-Jie Ren",
+        "C. Ren",
         "N. Zhang",
         "Yinyan Liang",
         "Jun Wang"
@@ -38603,7 +39032,7 @@
       "title": "Fertilizing-induced alterations of microbial functional profiles in soil nitrogen cycling closely associate with crop yield.",
       "authors": [
         "Ruochen Li",
-        "Chengyao Ren",
+        "Cheng-Yao Ren",
         "Li-Kun Wu",
         "Xin-Xin Zhang",
         "Xinyi Mao",
@@ -39087,7 +39516,7 @@
         "Lori Phillips",
         "A. Longmore",
         "H. Hayden",
-        "Cai-Xian Tang",
+        "C. Tang",
         "K. Heidelberg",
         "P. Mele"
       ],
@@ -39772,7 +40201,7 @@
       "url": "https://www.semanticscholar.org/paper/8efd6941e50af76a73b74d88d87ae56de4a2170c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8efd6941e50af76a73b74d88d87ae56de4a2170c",
       "pdf_url": "",
-      "citation_count": 207,
+      "citation_count": 208,
       "influential_citation_count": 3,
       "reference_count": 68,
       "references": [],
@@ -40891,7 +41320,7 @@
       "url": "https://www.semanticscholar.org/paper/5f8d93f61935409efbd3a4e987beba8d3f2e3139",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5f8d93f61935409efbd3a4e987beba8d3f2e3139",
       "pdf_url": "https://doi.org/10.2139/ssrn.4197659",
-      "citation_count": 154,
+      "citation_count": 156,
       "influential_citation_count": 4,
       "reference_count": 85,
       "references": [],
@@ -41286,7 +41715,7 @@
       "url": "https://www.semanticscholar.org/paper/ffed90623773082064f225b4988a8448759e222b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ffed90623773082064f225b4988a8448759e222b",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.998178/pdf",
-      "citation_count": 49,
+      "citation_count": 50,
       "influential_citation_count": 1,
       "reference_count": 59,
       "references": [
@@ -41741,7 +42170,7 @@
       "url": "https://www.semanticscholar.org/paper/b2560735afb2d8bec106de66fb4ff5acf6050e57",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b2560735afb2d8bec106de66fb4ff5acf6050e57",
       "pdf_url": "",
-      "citation_count": 62,
+      "citation_count": 63,
       "influential_citation_count": 0,
       "reference_count": 72,
       "references": [],
@@ -41967,7 +42396,7 @@
       "url": "https://www.semanticscholar.org/paper/f9aea5f2cc0eca41978f7c71ca49b86d9e3957a1",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f9aea5f2cc0eca41978f7c71ca49b86d9e3957a1",
       "pdf_url": "https://www.mdpi.com/2076-2607/10/9/1740/pdf?version=1661771434",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 0,
       "reference_count": 56,
       "references": [
@@ -42717,9 +43146,9 @@
         "Jie-Ying Wang",
         "Liyuan He",
         "Xiao-Feng Xu",
-        "Cheng-Jie Ren",
+        "C. Ren",
         "Jun Wang",
-        "Yaoxin Guo",
+        "Yao-Xin Guo",
         "Fa-Zhu Zhao"
       ],
       "journal": "European Journal of Soil Science",
@@ -42728,7 +43157,7 @@
       "url": "https://www.semanticscholar.org/paper/f1fcf5b37222febefb7218adda55363e6c9f8bae",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f1fcf5b37222febefb7218adda55363e6c9f8bae",
       "pdf_url": "",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 0,
       "reference_count": 74,
       "references": [],
@@ -43004,7 +43433,7 @@
         "Guang-Xin Ren",
         "Xin-Hui Han",
         "Xiao-Jiao Wang",
-        "Cheng-Jie Ren"
+        "C. Ren"
       ],
       "journal": "Science of the Total Environment",
       "publication_date": "2022-06-01",
@@ -43415,7 +43844,7 @@
       "url": "https://www.semanticscholar.org/paper/e049d26e092164b4cb88057fa4bf3b6bbea1caa6",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e049d26e092164b4cb88057fa4bf3b6bbea1caa6",
       "pdf_url": "https://doi.org/10.1128/msphere.01013-21",
-      "citation_count": 42,
+      "citation_count": 43,
       "influential_citation_count": 1,
       "reference_count": 95,
       "references": [
@@ -43734,7 +44163,7 @@
       "authors": [
         "Shang-Hua Wu",
         "T. Bohu",
-        "Yuzhu Dong",
+        "Yu-Zhu Dong",
         "Shi-Jie Wang",
         "Shi-Jie Zhao",
         "Haonan Fan",
@@ -44951,7 +45380,7 @@
       "url": "https://www.semanticscholar.org/paper/560b4e9bcfc43b1a662d0b9e7505ebacd6afd1f2",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/560b4e9bcfc43b1a662d0b9e7505ebacd6afd1f2",
       "pdf_url": "",
-      "citation_count": 227,
+      "citation_count": 228,
       "influential_citation_count": 1,
       "reference_count": 57,
       "references": [],
@@ -45232,7 +45661,7 @@
       "url": "https://www.semanticscholar.org/paper/ad79c7d42cee4f4ad346e223f835aa6364980c8b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ad79c7d42cee4f4ad346e223f835aa6364980c8b",
       "pdf_url": "",
-      "citation_count": 64,
+      "citation_count": 65,
       "influential_citation_count": 1,
       "reference_count": 71,
       "references": [],
@@ -46085,7 +46514,7 @@
         "L. T. Kishi",
         "C. Fernandes",
         "Victoria Romancini Toledo",
-        "Rita de Cassia Félix Alvarez",
+        "Rita de Cássia Félix Alvarez",
         "Elisângela de Souza Loureiro",
         "L. Lemos",
         "S. Tsai",
@@ -46535,7 +46964,7 @@
         "Xiao-Xu Sun",
         "Fu-Qing Xu",
         "Pin Gao",
-        "Tianle Kong",
+        "Tian-Le Kong",
         "En-Zong Xiao",
         "Nie Yang",
         "Wei-Min Sun"
@@ -46546,7 +46975,7 @@
       "url": "https://www.semanticscholar.org/paper/f2f427209626c1db1d7d10974228714b0e54d19f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f2f427209626c1db1d7d10974228714b0e54d19f",
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0160412021001471/pdf",
-      "citation_count": 206,
+      "citation_count": 207,
       "influential_citation_count": 6,
       "reference_count": 64,
       "references": [
@@ -46822,7 +47251,7 @@
       "url": "https://www.semanticscholar.org/paper/4556195dded0e69e4f8d4b19a9731bffc649f195",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4556195dded0e69e4f8d4b19a9731bffc649f195",
       "pdf_url": "https://doi.org/10.1128/msystems.00161-21",
-      "citation_count": 57,
+      "citation_count": 58,
       "influential_citation_count": 0,
       "reference_count": 98,
       "references": [
@@ -47772,9 +48201,9 @@
       "doi": "10.1007/s11104-021-05143-0",
       "title": "Variations in soil properties rather than functional gene abundances dominate soil phosphorus dynamics under short-term nitrogen input",
       "authors": [
-        "Bingyang Han",
+        "Bing Han",
         "Jingjing Li",
-        "Ke-Si Liu",
+        "Kesi Liu",
         "Hui Zhang",
         "Xiao-Ting Wei",
         "X. Shao"
@@ -48097,7 +48526,7 @@
         "Yi-Ting Yang",
         "Yu-Dong Chen",
         "P. Jeyakumar",
-        "Qian Shao",
+        "Qi Shao",
         "Youfeng Zhou",
         "Meng-Si Ma",
         "Ru-Long Zhu",
@@ -48798,7 +49227,7 @@
       "url": "https://www.semanticscholar.org/paper/41de3dda2ecb930696d6bcadf195872e481c3d66",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/41de3dda2ecb930696d6bcadf195872e481c3d66",
       "pdf_url": "",
-      "citation_count": 62,
+      "citation_count": 63,
       "influential_citation_count": 1,
       "reference_count": 62,
       "references": [],
@@ -49255,7 +49684,7 @@
       "url": "https://www.semanticscholar.org/paper/da105134328325f911f362c9db411eab412dc33d",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/da105134328325f911f362c9db411eab412dc33d",
       "pdf_url": "",
-      "citation_count": 156,
+      "citation_count": 157,
       "influential_citation_count": 4,
       "reference_count": 70,
       "references": [],
@@ -49537,7 +49966,7 @@
       "url": "https://www.semanticscholar.org/paper/9f72f1e620cdcc3d77bd7462bc4b6701103d3c70",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9f72f1e620cdcc3d77bd7462bc4b6701103d3c70",
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0160412020319449/pdf",
-      "citation_count": 159,
+      "citation_count": 160,
       "influential_citation_count": 4,
       "reference_count": 68,
       "references": [
@@ -50266,7 +50695,7 @@
       "url": "https://www.semanticscholar.org/paper/642f895806b75531e1e5264ce00487bb3a84f591",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/642f895806b75531e1e5264ce00487bb3a84f591",
       "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0038071721000985",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "reference_count": 72,
       "references": [],
@@ -54327,7 +54756,7 @@
       "url": "https://www.semanticscholar.org/paper/e9c240a13f974b6001f2c9cc09d0e31b504d4801",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e9c240a13f974b6001f2c9cc09d0e31b504d4801",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2018.00431/pdf",
-      "citation_count": 136,
+      "citation_count": 137,
       "influential_citation_count": 5,
       "reference_count": 72,
       "references": [
@@ -54652,7 +55081,7 @@
       "url": "https://www.semanticscholar.org/paper/514612bd1093cceb16e08e0fd014c34b4b6f0f12",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/514612bd1093cceb16e08e0fd014c34b4b6f0f12",
       "pdf_url": "http://microbiology.publish.csiro.au/?act=view_file&file_id=MA18007",
-      "citation_count": 18,
+      "citation_count": 19,
       "influential_citation_count": 0,
       "reference_count": 23,
       "references": [],
@@ -55168,7 +55597,7 @@
       "url": "https://www.semanticscholar.org/paper/bde99b21816e09167f79cb7cc7f6ea61e148a5a7",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/bde99b21816e09167f79cb7cc7f6ea61e148a5a7",
       "pdf_url": "https://www.nature.com/articles/srep12102.pdf",
-      "citation_count": 39,
+      "citation_count": 40,
       "influential_citation_count": 0,
       "reference_count": 31,
       "references": [
@@ -56222,7 +56651,7 @@
       "url": "https://www.semanticscholar.org/paper/9d2c211e4d2a84c7953bfa7ecee4ec1e10777003",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9d2c211e4d2a84c7953bfa7ecee4ec1e10777003",
       "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3930306/pdf/ismej2013160a.pdf",
-      "citation_count": 652,
+      "citation_count": 653,
       "influential_citation_count": 25,
       "reference_count": 90,
       "references": [],
@@ -56886,7 +57315,7 @@
       "url": "https://www.semanticscholar.org/paper/8641bab7d81b5517404ff2e17a33db592ff3bf5c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8641bab7d81b5517404ff2e17a33db592ff3bf5c",
       "pdf_url": "",
-      "citation_count": 121,
+      "citation_count": 122,
       "influential_citation_count": 7,
       "reference_count": 19,
       "references": [],
