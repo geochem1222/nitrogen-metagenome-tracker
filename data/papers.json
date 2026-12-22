@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:26:28.192840+00:00",
+  "updated_at": "2026-12-22T02:44:19.101010+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -2243,17 +2243,55 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "05a4f7627bbdffcb04340066abd34a62bc52ff3c",
-          "title": "Functional Differentiation and Metabolic Interactions of Microbial Communities Associated with Submerged and Emergent Aquatic Macrophytes",
+          "id": "544b7cfc52c360acf607a809b098b99f40d41eff",
+          "title": "DYNAMIC ANALYSIS OF NITROGEN TRANSFORMATION DRIVEN BY RHIZOSPHERE MICROORGANISMS",
+          "year": 2026,
+          "journal": "The Journal of Animal and Plant Sciences",
+          "authors": [
+            "Peng-Rui Cai"
+          ],
+          "doi": "10.36899/japs.2027.2.0026",
+          "url": "https://www.semanticscholar.org/paper/544b7cfc52c360acf607a809b098b99f40d41eff",
+          "citation_count": 0
+        },
+        {
+          "id": "24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "title": "Multiple Techniques Reveal the Processes Controlling Nitrous Oxide Concentrations and Emissions in the Forested Jinshui River",
+          "year": 2026,
+          "journal": "ACS ES&amp;T Water",
+          "authors": [
+            "Li Li",
+            "Ke Pan",
+            "Yu-Hong Li"
+          ],
+          "doi": "10.1021/acsestwater.6c01190",
+          "url": "https://www.semanticscholar.org/paper/24286b193f30e2def83f49da1d18bcdc4b2efc22",
+          "citation_count": 0
+        },
+        {
+          "id": "356796f68f8a4dcef38a20c3894c4ed09b8af34f",
+          "title": "Geographic Environment Outweighs Halophyte Identity in Shaping Nitrogen-Cycling Microbial Communities in Coastal Saline Soils",
           "year": 2026,
           "journal": "Microorganisms",
           "authors": [
-            "Zi-Yi Zhao",
-            "Xiu-Jun Wang",
-            "Hao Wu"
+            "Yan-Jing Song",
+            "Xiang-Yu Wang",
+            "Jien Wang"
           ],
-          "doi": "10.3390/microorganisms14112498",
-          "url": "https://www.semanticscholar.org/paper/05a4f7627bbdffcb04340066abd34a62bc52ff3c",
+          "doi": "10.3390/microorganisms14112537",
+          "url": "https://www.semanticscholar.org/paper/356796f68f8a4dcef38a20c3894c4ed09b8af34f",
+          "citation_count": 0
+        },
+        {
+          "id": "bcc9b2e9d23c6f4f110b4aefa021ef63af2d4c4e",
+          "title": "Soil Nitrogen in Water-Level Fluctuation Zones: Processes, Controls, and Eco-Environmental Implication",
+          "year": 2026,
+          "journal": "International Journal of Natural Resources and Environmental Studies",
+          "authors": [
+            "Yue-Feng Ma"
+          ],
+          "doi": "10.62051/ijnres.v8n11.04",
+          "url": "https://www.semanticscholar.org/paper/bcc9b2e9d23c6f4f110b4aefa021ef63af2d4c4e",
           "citation_count": 0
         },
         {
@@ -2268,48 +2306,6 @@
           ],
           "doi": "10.1111/1365-2745.70477",
           "url": "https://www.semanticscholar.org/paper/4d8c1be9b6da8545e844151d3b3235822b0b6738",
-          "citation_count": 0
-        },
-        {
-          "id": "2ec55f6bf901d105626ec00634b38ca72ed303a0",
-          "title": "Biochar amendments in a California salt marsh restoration reduced denitrification and supported distinct microbial community functions.",
-          "year": 2026,
-          "journal": "Journal of Environmental Management",
-          "authors": [
-            "Brittany P. Wilburn",
-            "R. Ikeh",
-            "M. Potapova"
-          ],
-          "doi": "10.1016/j.jenvman.2026.131078",
-          "url": "https://www.semanticscholar.org/paper/2ec55f6bf901d105626ec00634b38ca72ed303a0",
-          "citation_count": 0
-        },
-        {
-          "id": "cbc0a234ab7846a1daae6242afb25da9af19e1f5",
-          "title": "Long-Term Fertilization Differentially Reshapes Bacterial CNPS Cycling Potential in Bulk and Rhizosphere Soils",
-          "year": 2026,
-          "journal": "Agronomy",
-          "authors": [
-            "Hao Chen",
-            "Lu-Yao Li",
-            "Wan-Ning Zheng"
-          ],
-          "doi": "10.3390/agronomy16191902",
-          "url": "https://www.semanticscholar.org/paper/cbc0a234ab7846a1daae6242afb25da9af19e1f5",
-          "citation_count": 0
-        },
-        {
-          "id": "eb0e7d46d10d265a24eefc08026f4771dfcaad50",
-          "title": "Warming and Nitrogen Addition Induce Asynchronous Taxonomic and Functional Responses and Reorganize Microbial C, N, P Cycling Potential in an Alpine Wetland on the Qinghai–Tibet Plateau",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Wen-Hua Chang",
-            "Wei-Wei Ma",
-            "Jia-Nan Du"
-          ],
-          "doi": "10.3390/microorganisms14102151",
-          "url": "https://www.semanticscholar.org/paper/eb0e7d46d10d265a24eefc08026f4771dfcaad50",
           "citation_count": 0
         }
       ],
@@ -2331,8 +2327,8 @@
         "soil",
         "water"
       ],
-      "detail_enriched_at": "2026-11-21T02:19:25.769435+00:00",
-      "edges_enriched_at": "2026-11-21T02:19:26.310415+00:00"
+      "detail_enriched_at": "2026-12-22T02:43:30.292976+00:00",
+      "edges_enriched_at": "2026-12-22T02:43:30.945930+00:00"
     },
     {
       "id": "f4ce852d0df07bb8feaada8a9904bf3ccc151d90",
@@ -2723,73 +2719,73 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "5860c868108531159343b9c9c3dd01604baf56bf",
-          "title": "Dual drivers of groundwater ammonium enrichment in marine organic-rich riparian zones: Exogenous nitrate reduction and geological organic nitrogen mineralization.",
+          "id": "0440009aac92717c00b66ce0cfa517f44294ede9",
+          "title": "Microbially mediated groundwater ammonium dynamics across redox zonation: Hydrogeochemical and metabolic constraints.",
           "year": 2026,
           "journal": "Water Research",
           "authors": [
-            "Lin-Na Jia",
-            "Jia Xin",
-            "Wen-Lin Ren"
+            "Shuai Shen",
+            "Yi-Lin Zhao",
+            "Ying-Xue Ma"
           ],
-          "doi": "10.1016/j.watres.2026.127251",
-          "url": "https://www.semanticscholar.org/paper/5860c868108531159343b9c9c3dd01604baf56bf",
+          "doi": "10.1016/j.watres.2026.127398",
+          "url": "https://www.semanticscholar.org/paper/0440009aac92717c00b66ce0cfa517f44294ede9",
           "citation_count": 0
         },
         {
-          "id": "3abe4dbb972553fc2720bc42c5ec34e9273e915a",
-          "title": "Nitrogen cycling regulates arsenic mobilization in alluvial-lacustrine aquifer systems: DOM molecular signatures and thermodynamic constraints.",
+          "id": "e57c87dd0d62dca59938a7a5781ae044c53faaca",
+          "title": "Active sediment nitrogen pools as candidate risk-screening indicators of agricultural nitrogen retention, internal recycling, and downstream export risks in a freshwater-brackish estuary.",
           "year": 2026,
           "journal": "Journal of Hazardous Materials",
           "authors": [
-            "Qing-Feng Chen",
-            "Yi-Jun Yang",
-            "Chen-Hao Dong"
+            "Yang Xiang",
+            "Yu-Yu Liu",
+            "Yi-Xiong Gao"
           ],
-          "doi": "10.1016/j.jhazmat.2026.143803",
-          "url": "https://www.semanticscholar.org/paper/3abe4dbb972553fc2720bc42c5ec34e9273e915a",
+          "doi": "10.1016/j.jhazmat.2026.144472",
+          "url": "https://www.semanticscholar.org/paper/e57c87dd0d62dca59938a7a5781ae044c53faaca",
           "citation_count": 0
         },
         {
-          "id": "bc46f48946715a07536c5cbebac448b9e2d0c5d9",
-          "title": "Hydrodynamic forcing controls denitrification-DNRA competition and groundwater-derived nitrate contaminant attenuation.",
+          "id": "befb91f1fdcaacad4e5d84f839bf11035b8abbbd",
+          "title": "Composite source inputs and subsurface biochemical processes driving elevated ammonium in groundwater.",
           "year": 2026,
           "journal": "Journal of Hazardous Materials",
           "authors": [
-            "P. Xue",
-            "Yong-Hui Zhu",
-            "Xian Yang"
+            "Fang-Yuan Cheng",
+            "Jing-Shuang Cui",
+            "Lin-Yi Fan"
           ],
-          "doi": "10.1016/j.jhazmat.2026.143796",
-          "url": "https://www.semanticscholar.org/paper/bc46f48946715a07536c5cbebac448b9e2d0c5d9",
+          "doi": "10.1016/j.jhazmat.2026.144301",
+          "url": "https://www.semanticscholar.org/paper/befb91f1fdcaacad4e5d84f839bf11035b8abbbd",
           "citation_count": 0
         },
         {
-          "id": "f4ce852d0df07bb8feaada8a9904bf3ccc151d90",
-          "title": "Damming-altered dissolved organic matter (DOM) molecular reactivity influences nitrogen metabolism potential in super-deep reservoirs.",
+          "id": "f8e9034b29a2ee01b9f649ad77cc556599545da1",
+          "title": "Functional-unit-based hydrogeochemical assessment of coastal groundwater degradation under seawater intrusion and agricultural and livestock pressures.",
           "year": 2026,
-          "journal": "Journal of Hazardous Materials",
+          "journal": "Marine Pollution Bulletin",
           "authors": [
-            "Nan-Ping Wu",
-            "Yu-Fei Bao",
-            "Yu-Chun Wang"
+            "Ming-Qian Li",
+            "He Wang",
+            "Zhi-Hui Qu"
           ],
-          "doi": "10.1016/j.jhazmat.2026.144187",
-          "url": "https://www.semanticscholar.org/paper/f4ce852d0df07bb8feaada8a9904bf3ccc151d90",
+          "doi": "10.1016/j.marpolbul.2026.120733",
+          "url": "https://www.semanticscholar.org/paper/f8e9034b29a2ee01b9f649ad77cc556599545da1",
           "citation_count": 0
         },
         {
-          "id": "20896506118aaef8530d8b4f3d2e7d1ed1604b8d",
-          "title": "The Reductive Shield: Elucidating ammonium persistence in industrially contaminated aquifers via isotopic fingerprinting and quantitative redox modeling.",
+          "id": "92f6dae615a9f571b20d835ec865b9b547b60314",
+          "title": "Mobilization of Geogenic Contaminants Induced by Seawater Intrusion in Coastal Aquifers Globally.",
           "year": 2026,
-          "journal": "Water Research",
+          "journal": "Environmental Science and Technology",
           "authors": [
-            "Bing Wen",
-            "Shang Gao",
-            "Yuan-Zheng Zhang"
+            "Cheng-Peng Yuan",
+            "Xiao-Yun Xu",
+            "Zhe-Fan Ren"
           ],
-          "doi": "10.1016/j.watres.2026.127207",
-          "url": "https://www.semanticscholar.org/paper/20896506118aaef8530d8b4f3d2e7d1ed1604b8d",
+          "doi": "10.1021/acs.est.6c10478",
+          "url": "https://www.semanticscholar.org/paper/92f6dae615a9f571b20d835ec865b9b547b60314",
           "citation_count": 0
         }
       ],
@@ -2807,8 +2803,8 @@
         "nitrogen",
         "water"
       ],
-      "detail_enriched_at": "2026-11-21T02:19:25.769435+00:00",
-      "edges_enriched_at": "2026-11-21T02:19:26.310415+00:00"
+      "detail_enriched_at": "2026-12-22T02:43:30.292976+00:00",
+      "edges_enriched_at": "2026-12-22T02:43:30.945930+00:00"
     },
     {
       "id": "abfddeebe7f10be81c9b2aebbc30614338ed376d",
@@ -5225,73 +5221,73 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "ba7f6b7465f71d71fad2e440563979630561e2d0",
-          "title": "[Effects of Straw Combined with Lime Application on Bacterial Communities and Carbon Cycle Functional Genes in Acidic Paddy Soil].",
+          "id": "7ab0b29bbb59563a3403181e178fb79f33697d88",
+          "title": "[Differential Impact of Amendments on the Microbial Community of Saline Soil in the Tumochuan Plain].",
           "year": 2026,
           "journal": "Huan jing ke xue= Huanjing kexue",
           "authors": [
-            "Qiao-Yi Huang",
-            "Zhao-Hua Zeng",
-            "Ping Li"
+            "Hai-Sen Wang",
+            "Qiang Li",
+            "Lan-Ying Zhang"
           ],
-          "doi": "10.13227/j.hjkx.202508125",
-          "url": "https://www.semanticscholar.org/paper/ba7f6b7465f71d71fad2e440563979630561e2d0",
+          "doi": "10.13227/j.hjkx.202509120",
+          "url": "https://www.semanticscholar.org/paper/7ab0b29bbb59563a3403181e178fb79f33697d88",
           "citation_count": 0
         },
         {
-          "id": "cbc0a234ab7846a1daae6242afb25da9af19e1f5",
-          "title": "Long-Term Fertilization Differentially Reshapes Bacterial CNPS Cycling Potential in Bulk and Rhizosphere Soils",
+          "id": "1fa4fbfaae506209cb31df1d5cf96dc1badd354d",
+          "title": "Effects of Long-Term Straw Return Practices on Microbial Communities in Different Soil Layers of Black Soil",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Lin Liu",
+            "Zi-Xuan Wang",
+            "Jiu-Ming Zhang"
+          ],
+          "doi": "10.3390/microorganisms14122832",
+          "url": "https://www.semanticscholar.org/paper/1fa4fbfaae506209cb31df1d5cf96dc1badd354d",
+          "citation_count": 0
+        },
+        {
+          "id": "7ef1601486217e235e58091d8b9dd71ce2a9d154",
+          "title": "Biochar Combined with EDTA-Modified Zeolite Synergistically Enhances Carbon Sequestration, Reshapes Microbial Functions, and Reduces Methane Emissions in Paddy Ecosystems",
+          "year": 2026,
+          "journal": "Biology",
+          "authors": [
+            "Hong-Yan Chang",
+            "Mei-Xi Guo",
+            "Yu-Xin Liu"
+          ],
+          "doi": "10.3390/biology15242324",
+          "url": "https://www.semanticscholar.org/paper/7ef1601486217e235e58091d8b9dd71ce2a9d154",
+          "citation_count": 0
+        },
+        {
+          "id": "7125130e09c166afd625f71834b91440af2e0be1",
+          "title": "Soil Fertility Enhancement by Organic Amendments in a Semiarid Calciustoll: Insights from Physicochemical, Enzymatic, and Microbial Responses",
           "year": 2026,
           "journal": "Agronomy",
           "authors": [
-            "Hao Chen",
-            "Lu-Yao Li",
-            "Wan-Ning Zheng"
+            "Zhi-Cheng Bao",
+            "Cheng-Long Guan",
+            "Ying-Ying Hao"
           ],
-          "doi": "10.3390/agronomy16191902",
-          "url": "https://www.semanticscholar.org/paper/cbc0a234ab7846a1daae6242afb25da9af19e1f5",
+          "doi": "10.3390/agronomy16222326",
+          "url": "https://www.semanticscholar.org/paper/7125130e09c166afd625f71834b91440af2e0be1",
           "citation_count": 0
         },
         {
-          "id": "0b5dce217de8784d9837068de80d2f0ec932d865",
-          "title": "Biochar application alters soil properties and microbial gene profiles in a continuous cassava cropping system",
+          "id": "800fc1faeed0d5267ea097bbab15cf137806cb30",
+          "title": "Biochar–Dolomite Co-Application Alleviates Soil Functional Decline Under Continuous Ganoderma lingzhi Cropping and Promotes Quality Formation",
           "year": 2026,
-          "journal": "PeerJ",
+          "journal": "Agriculture",
           "authors": [
-            "Yan-Mei Zhu",
-            "Jian-Bing Zhang",
-            "Yun-Dong Wei"
+            "Ming Long",
+            "Yu-Yan Zheng",
+            "Ya-Nan Wang"
           ],
-          "doi": "10.7717/peerj.21731",
-          "url": "https://www.semanticscholar.org/paper/0b5dce217de8784d9837068de80d2f0ec932d865",
-          "citation_count": 0
-        },
-        {
-          "id": "a242ea8e833e81dfccff46841359f90b816cfd0f",
-          "title": "Nitrogen-transforming bio-organic fertilizer mitigates soil nitrogen leaching and improves nitrogen utilization efficiency in tomato production.",
-          "year": 2026,
-          "journal": "Journal of Environmental Management",
-          "authors": [
-            "Rui-Ding Li",
-            "Yu-Di Hou",
-            "Wen-Dong Liu"
-          ],
-          "doi": "10.1016/j.jenvman.2026.131092",
-          "url": "https://www.semanticscholar.org/paper/a242ea8e833e81dfccff46841359f90b816cfd0f",
-          "citation_count": 0
-        },
-        {
-          "id": "72de171f91f638d13018d1dbf08abc6cb622504c",
-          "title": "Irrigation regime modulates the effects of organic amendments on soil quality and microbial carbon-degrading gene composition in saline-alkali soils.",
-          "year": 2026,
-          "journal": "Journal of Environmental Management",
-          "authors": [
-            "Hao-Nan Qiu",
-            "Shi-Hong Yang",
-            "Guang-Mei Wang"
-          ],
-          "doi": "10.1016/j.jenvman.2026.131204",
-          "url": "https://www.semanticscholar.org/paper/72de171f91f638d13018d1dbf08abc6cb622504c",
+          "doi": "10.3390/agriculture16222462",
+          "url": "https://www.semanticscholar.org/paper/800fc1faeed0d5267ea097bbab15cf137806cb30",
           "citation_count": 0
         }
       ],
@@ -5309,8 +5305,8 @@
         "nitrogen",
         "soil"
       ],
-      "detail_enriched_at": "2026-11-22T01:22:35.442637+00:00",
-      "edges_enriched_at": "2026-11-22T01:22:36.125301+00:00"
+      "detail_enriched_at": "2026-12-22T02:43:30.292976+00:00",
+      "edges_enriched_at": "2026-12-22T02:43:30.945930+00:00"
     },
     {
       "id": "8bef00f7b95de1965abf724f2ca9fe2c91aaa983",
@@ -5337,6 +5333,19 @@
       "references": [],
       "similar_papers": [
         {
+          "id": "1ffbba0ddd055494d5f26296fed2f4b0211e2c6c",
+          "title": "Structural Characteristics of Soil Microbial Communities in the Wetlands around Qinghai Lake",
+          "year": 2026,
+          "journal": "International Journal of Biology and Life Sciences",
+          "authors": [
+            "Bit Han",
+            "Hong-Lin Li"
+          ],
+          "doi": "10.54097/h6q8gz58",
+          "url": "https://www.semanticscholar.org/paper/1ffbba0ddd055494d5f26296fed2f4b0211e2c6c",
+          "citation_count": 0
+        },
+        {
           "id": "82c100b2ebc8c3a017cf836ed43cab60551b20f8",
           "title": "Seasonal variation in the spatial distribution, community assembly, and associated factors of antibiotic resistance genes in tropical drinking water reservoirs of Hainan, China.",
           "year": 2026,
@@ -5351,59 +5360,45 @@
           "citation_count": 0
         },
         {
-          "id": "3b2402dd274f7221ad35397d7a798d638588f0e1",
-          "title": "Study on phyllosphere microbial community diversity of poplar",
+          "id": "019a2a0da7ff67ab8157945690f01b6cc1bb657b",
+          "title": "Linking Microbial Community Structure to Environmental Parameters in a Freshwater Ecosystem: An eDNA-Based Study of Lake Razim, Romania",
           "year": 2026,
-          "journal": "Frontiers in Ecology and Evolution",
+          "journal": "Microbial Ecology",
           "authors": [
-            "Shuang Li",
-            "Wei-Xi Zhang",
-            "Hui-Yu Shu"
+            "Denisa Igescu",
+            "Elena-Alina Olaru",
+            "A. Burada"
           ],
-          "doi": "10.3389/fevo.2026.1963202",
-          "url": "https://www.semanticscholar.org/paper/3b2402dd274f7221ad35397d7a798d638588f0e1",
+          "doi": "10.1007/s00248-026-02956-3",
+          "url": "https://www.semanticscholar.org/paper/019a2a0da7ff67ab8157945690f01b6cc1bb657b",
           "citation_count": 0
         },
         {
-          "id": "be16df947fc07581670bf9490708130f22b02c5f",
-          "title": "Salinity as the major driving factor in macroinvertebrate communities under lake freshening across the Qinghai-Tibet Plateau.",
-          "year": 2026,
-          "journal": "Journal of Environmental Management",
+          "id": "0c0522590699f9f517bbc39c85a78990b57e4a55",
+          "title": "Seasonality and vertical structure of microbial communities in the alpine wetland",
+          "year": 2023,
+          "journal": "Research Square",
           "authors": [
-            "Bao-Qiang Wang",
-            "Cheng-Zong Tian",
-            "Xiong Xiong"
+            "Hui-Yuan Wang",
+            "Yue Li",
+            "Xiao-Qin Yang"
           ],
-          "doi": "10.1016/j.jenvman.2026.131351",
-          "url": "https://www.semanticscholar.org/paper/be16df947fc07581670bf9490708130f22b02c5f",
+          "doi": "10.21203/rs.3.rs-3435035/v1",
+          "url": "https://www.semanticscholar.org/paper/0c0522590699f9f517bbc39c85a78990b57e4a55",
           "citation_count": 0
         },
         {
-          "id": "b2961d9beea66b0639b7037ec84d6f5f1b7e97c6",
-          "title": "Microbial Dynamics of a Composite Floating Bed in a Coastal Lake Affected by Seawater Intrusion",
-          "year": 2026,
-          "journal": "International Journal of Environmental Research",
+          "id": "58480c3e2b89b71fafa6486a5b8257506cd0cd16",
+          "title": "Insight into the coupling process of antibiotic resistance gene dissemination and nitrogen retention across various fractions in Plateau lakes",
+          "year": 2024,
+          "journal": "",
           "authors": [
-            "Jian-Kang Shao",
-            "Ze-Liang Zhang",
-            "Gui-Yang Wu"
+            "Cheng-Zhi Mao",
+            "Jie Huang",
+            "R. Logares"
           ],
-          "doi": "10.1007/s41742-026-01272-5",
-          "url": "https://www.semanticscholar.org/paper/b2961d9beea66b0639b7037ec84d6f5f1b7e97c6",
-          "citation_count": 0
-        },
-        {
-          "id": "de2e6ce50fc97effd99c90b7ac59d2a921a630ce",
-          "title": "Geographic gradients reshape dissolved organic matter activity to regulate microbial metabolic strategies and greenhouse gas production across alpine aquatic systems",
-          "year": 2026,
-          "journal": "Limnology and Oceanography",
-          "authors": [
-            "Yao Yu",
-            "Xiao-Guang Xu",
-            "Wei-Zhen Xie"
-          ],
-          "doi": "10.1002/lno.70534",
-          "url": "https://www.semanticscholar.org/paper/de2e6ce50fc97effd99c90b7ac59d2a921a630ce",
+          "doi": "10.22541/au.172983625.50349848/v1",
+          "url": "https://www.semanticscholar.org/paper/58480c3e2b89b71fafa6486a5b8257506cd0cd16",
           "citation_count": 0
         }
       ],
@@ -5421,8 +5416,8 @@
         "nitrogen",
         "water"
       ],
-      "detail_enriched_at": "2026-11-22T01:22:35.442637+00:00",
-      "edges_enriched_at": "2026-11-22T01:22:36.125301+00:00"
+      "detail_enriched_at": "2026-12-22T02:43:30.292976+00:00",
+      "edges_enriched_at": "2026-12-22T02:43:30.945930+00:00"
     },
     {
       "id": "d22082272372570d78aa6fdd9b3332c576ea6fe1",
@@ -5829,122 +5824,6 @@
       "edges_enriched_at": "2026-12-04T10:43:02.971937+00:00"
     },
     {
-      "id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "semantic_scholar_id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1111/fwb.70301",
-      "title": "Microbial Communities, Resistome Risk and Nitrogen Metabolism‐Related Genes in Particle‐Attached and Free‐Living Microbial Fractions of Yunnan‐Guizhou Plateau Lakes",
-      "authors": [
-        "Cheng-Zhi Mao",
-        "Jie Huang",
-        "H. Grossart",
-        "R. Logares",
-        "Li Chen",
-        "Qi Li",
-        "Tao Li"
-      ],
-      "journal": "Freshwater Biology",
-      "publication_date": "2026-09-01",
-      "abstract": "\n \n \n \n Plateau freshwater lakes are ecologically sensitive ecosystems that provide valuable opportunities to study relationships among microbial diversity, antibiotic resistance genes (ARGs), and nitrogen metabolism in aquatic environments. In this study, we investigated whether microbial community composition, resistance profiles, and nitrogen transformation functions are associated in freshwater lakes of the Yunnan‐Guizhou Plateau.\n \n \n This study analysed microbial community structure and functional diversity in eight freshwater lakes, with explicit comparisons between particle‐attached (PA) and free‐living (FL) microbial lifestyles. ARG profiles were characterised using metagenomic sequencing and bioinformatics analyses, and co‐occurrence patterns among ARGs, mobile genetic elements (MGEs), and nitrogen metabolism‐related genes were statistically evaluated.\n \n \n Particle‐attached microorganisms exhibited significantly higher community diversity, whereas free‐living fractions showed higher functional gene diversity, indicating clear niche partitioning between microbial lifestyles. Multiresistance genes, macrolide‐lincosamide‐streptogramin (MLS) resistance genes, and tetracycline resistance genes constituted the dominant resistance spectrum across the studied lakes. MGEs were strongly positively correlated with ARG abundance. Dissimilatory nitrate reduction to ammonium (DNRA) was the dominant nitrogen transformation pathway, and DNRA‐related genes were significantly positively correlated with ARGs. Members of Gammaproteobacteria were identified as major taxa associated with both DNRA‐related genes and ARGs.\n \n \n These results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes. In particular, the consistent correlations between ARGs and DNRA‐related genes suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear. Our findings highlight the importance of evaluating antimicrobial resistance risks in freshwater ecosystems within their broader biogeochemical context.\n \n \n",
-      "url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
-      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/fwb.70301",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 68,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "e836f5242dd256748d8155224ea70574634935fd",
-          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
-          "year": 2026,
-          "journal": "Viruses",
-          "authors": [
-            "Xiao-Yue Guo",
-            "Jin-Kai Sui",
-            "Xiao-Yuan Cheng"
-          ],
-          "doi": "10.3390/v18121318",
-          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
-          "citation_count": 0
-        },
-        {
-          "id": "c288724025d50546c9df067716fa390aba9d79f3",
-          "title": "Oxygen availability shapes microbial community composition and function to determine antibiotic resistance genes and expression during composting: A pilot-scale study.",
-          "year": 2026,
-          "journal": "Environmental Pollution",
-          "authors": [
-            "Yan Yang",
-            "Wen-Jie Chen",
-            "Jia-Ni Wang"
-          ],
-          "doi": "10.1016/j.envpol.2026.129287",
-          "url": "https://www.semanticscholar.org/paper/c288724025d50546c9df067716fa390aba9d79f3",
-          "citation_count": 0
-        },
-        {
-          "id": "a406adb6f918b4b6a2f96231e09ff1d2925e8875",
-          "title": "Antioxidant-producing extremophile regulates gut microbiota of black soldier fly larvae to inhibit conjugative transfer mediated by plasmids in municipal sludge.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Bo Deng",
-            "Zi-He Ren",
-            "Chong-Yang Ren"
-          ],
-          "doi": "10.1016/j.watres.2026.127133",
-          "url": "https://www.semanticscholar.org/paper/a406adb6f918b4b6a2f96231e09ff1d2925e8875",
-          "citation_count": 0
-        },
-        {
-          "id": "9322cda3f398c212eff8fe40720dea5b7e2bba27",
-          "title": "Linking microbial community reassembly to multi-element metabolic potential across community and genome scales in rivers impacted by ion-adsorption rare earth mining.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Wang Shu",
-            "Peng Wang",
-            "J. Yang"
-          ],
-          "doi": "10.1016/j.watres.2026.127131",
-          "url": "https://www.semanticscholar.org/paper/9322cda3f398c212eff8fe40720dea5b7e2bba27",
-          "citation_count": 0
-        },
-        {
-          "id": "8d8ca18e06bce92c8b9731781f2fc80fc53d5c67",
-          "title": "Vegetation cover shapes community structure and metabolic genetic potential of high-alpine soil microbiomes",
-          "year": 2026,
-          "journal": "Environmental Microbiome",
-          "authors": [
-            "Laureen S. Ahlers",
-            "Massimo Bourquin",
-            "Eduard Vico-Oton"
-          ],
-          "doi": "10.1186/s40793-026-00987-4",
-          "url": "https://www.semanticscholar.org/paper/8d8ca18e06bce92c8b9731781f2fc80fc53d5c67",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [],
-      "publication_types": [
-        "JournalArticle"
-      ],
-      "tldr": "Results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes and suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear.",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "denitrification",
-        "dnra",
-        "functional_gene",
-        "metagenome",
-        "microbiome",
-        "nitrogen",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-11T10:58:33.189510+00:00",
-      "edges_enriched_at": "2026-12-11T10:58:54.505246+00:00"
-    },
-    {
       "id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
       "semantic_scholar_id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
       "source": "Semantic Scholar",
@@ -6099,6 +5978,122 @@
       ],
       "detail_enriched_at": "2026-12-19T00:32:19.940859+00:00",
       "edges_enriched_at": "2026-12-19T00:32:20.567186+00:00"
+    },
+    {
+      "id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "semantic_scholar_id": "a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1111/fwb.70301",
+      "title": "Microbial Communities, Resistome Risk and Nitrogen Metabolism‐Related Genes in Particle‐Attached and Free‐Living Microbial Fractions of Yunnan‐Guizhou Plateau Lakes",
+      "authors": [
+        "Cheng-Zhi Mao",
+        "Jie Huang",
+        "H. Grossart",
+        "R. Logares",
+        "Li Chen",
+        "Qi Li",
+        "Tao Li"
+      ],
+      "journal": "Freshwater Biology",
+      "publication_date": "2026-09-01",
+      "abstract": "\n \n \n \n Plateau freshwater lakes are ecologically sensitive ecosystems that provide valuable opportunities to study relationships among microbial diversity, antibiotic resistance genes (ARGs), and nitrogen metabolism in aquatic environments. In this study, we investigated whether microbial community composition, resistance profiles, and nitrogen transformation functions are associated in freshwater lakes of the Yunnan‐Guizhou Plateau.\n \n \n This study analysed microbial community structure and functional diversity in eight freshwater lakes, with explicit comparisons between particle‐attached (PA) and free‐living (FL) microbial lifestyles. ARG profiles were characterised using metagenomic sequencing and bioinformatics analyses, and co‐occurrence patterns among ARGs, mobile genetic elements (MGEs), and nitrogen metabolism‐related genes were statistically evaluated.\n \n \n Particle‐attached microorganisms exhibited significantly higher community diversity, whereas free‐living fractions showed higher functional gene diversity, indicating clear niche partitioning between microbial lifestyles. Multiresistance genes, macrolide‐lincosamide‐streptogramin (MLS) resistance genes, and tetracycline resistance genes constituted the dominant resistance spectrum across the studied lakes. MGEs were strongly positively correlated with ARG abundance. Dissimilatory nitrate reduction to ammonium (DNRA) was the dominant nitrogen transformation pathway, and DNRA‐related genes were significantly positively correlated with ARGs. Members of Gammaproteobacteria were identified as major taxa associated with both DNRA‐related genes and ARGs.\n \n \n These results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes. In particular, the consistent correlations between ARGs and DNRA‐related genes suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear. Our findings highlight the importance of evaluating antimicrobial resistance risks in freshwater ecosystems within their broader biogeochemical context.\n \n \n",
+      "url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/a97cbe0aa18e720c16bd3695d9ce0b4b8c89d65d",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/fwb.70301",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 68,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "e836f5242dd256748d8155224ea70574634935fd",
+          "title": "Unexplored Viral Diversity and Ecological Potentials in Baiyangdian Lake Sediments Under Anthropogenic Stress",
+          "year": 2026,
+          "journal": "Viruses",
+          "authors": [
+            "Xiao-Yue Guo",
+            "Jin-Kai Sui",
+            "Xiao-Yuan Cheng"
+          ],
+          "doi": "10.3390/v18121318",
+          "url": "https://www.semanticscholar.org/paper/e836f5242dd256748d8155224ea70574634935fd",
+          "citation_count": 0
+        },
+        {
+          "id": "c288724025d50546c9df067716fa390aba9d79f3",
+          "title": "Oxygen availability shapes microbial community composition and function to determine antibiotic resistance genes and expression during composting: A pilot-scale study.",
+          "year": 2026,
+          "journal": "Environmental Pollution",
+          "authors": [
+            "Yan Yang",
+            "Wen-Jie Chen",
+            "Jia-Ni Wang"
+          ],
+          "doi": "10.1016/j.envpol.2026.129287",
+          "url": "https://www.semanticscholar.org/paper/c288724025d50546c9df067716fa390aba9d79f3",
+          "citation_count": 0
+        },
+        {
+          "id": "a406adb6f918b4b6a2f96231e09ff1d2925e8875",
+          "title": "Antioxidant-producing extremophile regulates gut microbiota of black soldier fly larvae to inhibit conjugative transfer mediated by plasmids in municipal sludge.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Bo Deng",
+            "Zi-He Ren",
+            "Chong-Yang Ren"
+          ],
+          "doi": "10.1016/j.watres.2026.127133",
+          "url": "https://www.semanticscholar.org/paper/a406adb6f918b4b6a2f96231e09ff1d2925e8875",
+          "citation_count": 0
+        },
+        {
+          "id": "9322cda3f398c212eff8fe40720dea5b7e2bba27",
+          "title": "Linking microbial community reassembly to multi-element metabolic potential across community and genome scales in rivers impacted by ion-adsorption rare earth mining.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Wang Shu",
+            "Peng Wang",
+            "J. Yang"
+          ],
+          "doi": "10.1016/j.watres.2026.127131",
+          "url": "https://www.semanticscholar.org/paper/9322cda3f398c212eff8fe40720dea5b7e2bba27",
+          "citation_count": 0
+        },
+        {
+          "id": "8d8ca18e06bce92c8b9731781f2fc80fc53d5c67",
+          "title": "Vegetation cover shapes community structure and metabolic genetic potential of high-alpine soil microbiomes",
+          "year": 2026,
+          "journal": "Environmental Microbiome",
+          "authors": [
+            "Laureen S. Ahlers",
+            "Massimo Bourquin",
+            "Eduard Vico-Oton"
+          ],
+          "doi": "10.1186/s40793-026-00987-4",
+          "url": "https://www.semanticscholar.org/paper/8d8ca18e06bce92c8b9731781f2fc80fc53d5c67",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "Results demonstrate previously underappreciated associations between antibiotic resistance and nitrogen‐cycling functions in Plateau freshwater lakes and suggest a potential ecological linkage between these functions, although the underlying mechanisms remain unclear.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "denitrification",
+        "dnra",
+        "functional_gene",
+        "metagenome",
+        "microbiome",
+        "nitrogen",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-11T10:58:33.189510+00:00",
+      "edges_enriched_at": "2026-12-11T10:58:54.505246+00:00"
     },
     {
       "id": "b40feb38ac7c1140c133ef434cf1423ea8e6cece",
@@ -32589,7 +32584,7 @@
       "url": "https://www.semanticscholar.org/paper/e06d026d57036f524731265ec1e3f18cd18bfe00",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e06d026d57036f524731265ec1e3f18cd18bfe00",
       "pdf_url": "https://doi.org/10.1016/j.agee.2026.110301",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "reference_count": 70,
       "references": [
@@ -32873,7 +32868,7 @@
       "url": "https://www.semanticscholar.org/paper/d58cbfe08393b9a5fffe3fd1ef92aa572e6da783",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d58cbfe08393b9a5fffe3fd1ef92aa572e6da783",
       "pdf_url": "https://www.mdpi.com/2071-1050/16/8/3349/pdf?version=1713335167",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "reference_count": 64,
       "references": [
@@ -40703,6 +40698,171 @@
       "edges_enriched_at": "2026-12-05T02:58:22.305916+00:00"
     },
     {
+      "id": "84c5156282a4ba3b660ce8e3d8ed32f7b5f007fd",
+      "semantic_scholar_id": "84c5156282a4ba3b660ce8e3d8ed32f7b5f007fd",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.21203/rs.3.rs-3393674/v1",
+      "title": "Effects of Astragalus smicus growth together with nitrogen fertilization on N-cycling genes in Cd-contaminated soil",
+      "authors": [
+        "Bo Wang",
+        "Ming-Hui Sun",
+        "Yue-Kai Wang",
+        "Liang Shi",
+        "You-Bao Wang"
+      ],
+      "journal": "Research Square",
+      "publication_date": "2023-01-01",
+      "abstract": "Abstract Heavy metal contamination in soil is a severe environmental problem that has caused negative effects on plant growth as well as element cycling, microbiome and diversity in cropland ecosystem. Nitrogen cycling is an extremely important element cycling process in the ecosystem, including three primary processes, nitrogen (N) fixation, nitrification and denitrification. The process of nitrification and denitrification can also cause nitrogen loss and emission of a greenhouse gas N2O. Nitrogen cycling is driven mainly by soil microorganisms. Plant growth and artificial nitrogen fertilization both can improve soil physiochemical properties and affect soil nitrogen cycling as well as nitrogen turnover to a certain degree. In the present study, Astragalus smicus growth and nitrogen fertilization are used to test their effects on soil physiochemical properties in Cd-contaminated soil by using pot experiments. qPCR and 16S-rDNA high throughput sequencing are employed to examine their effects on microbial community structure and abundance of N-cycling related genes. Results show that A.smicus growth can significantly reduce soil pH, but markedly increase the contents of soil organic matter and available N compared to the control. A. smicus growth and N fertilization markedly reduce soil pH, and significantly increase soil total N, organic matter, available N, NO3-N, contents of urease and alkaline proteinase as well as abundance of N-cycling related genes, nifH, AOA amoA, and AOB-amoA compare to the control. A. smicus growth and N fertilization profoundly increase soil total N, available N, NO3-N, contents of urease and alkaline proteinase and abundance of AOB-amoA compare to the control group and the A. smicus growth group. Hyphomicrobium, Nitrospira and Nitrosospira are the primary drivers for N fixation, nitrification and denitrification.",
+      "url": "https://www.semanticscholar.org/paper/84c5156282a4ba3b660ce8e3d8ed32f7b5f007fd",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/84c5156282a4ba3b660ce8e3d8ed32f7b5f007fd",
+      "pdf_url": "https://www.researchsquare.com/article/rs-3393674/latest.pdf",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 22,
+      "references": [
+        {
+          "title": "Long-term nitrogen addition increases denitrification potential and functional gene abundance and changes denitrifying communities in acidic tea plantation soil.",
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/1a4a74a8477c1cc96a9525ee5ee138df86e99471",
+          "doi": "10.1016/j.envres.2022.114679"
+        },
+        {
+          "title": "Green manuring inhibits nitrification in a typical paddy soil by changing the contributions of ammonia-oxidizing archaea and bacteria",
+          "year": 2020,
+          "url": "https://www.semanticscholar.org/paper/b26d4a97554ea11d0e28a7c6ea317a0666333685",
+          "doi": "10.1016/j.apsoil.2020.103698"
+        },
+        {
+          "title": "Dietary cadmium intake from rice and vegetables and potential health risk: A case study in Xiangtan, southern China.",
+          "year": 2018,
+          "url": "https://www.semanticscholar.org/paper/f6e6ccf833cf647bec37af0be969249cbbd8d46d",
+          "doi": "10.1016/j.scitotenv.2018.05.050"
+        },
+        {
+          "title": "Composition and functional genes analysis of bacterial communities from urban parks of Shanghai, China and their role in ecosystem functionality",
+          "year": 2018,
+          "url": "https://www.semanticscholar.org/paper/aa17dcc1c9aae3364428eb0aaee39a4c70dc7985",
+          "doi": "10.1016/J.LANDURBPLAN.2018.05.003"
+        },
+        {
+          "title": "NCycDB: a curated integrative database for fast and accurate metagenomic profiling of nitrogen cycling genes",
+          "year": 2018,
+          "url": "https://www.semanticscholar.org/paper/aeccda1f1e20a253138806d3c949682df3e14b24",
+          "doi": "10.1093/bioinformatics/bty741"
+        },
+        {
+          "title": "Soil threshold values for cadmium based on paired soil-vegetable content analyses of greenhouse vegetable production systems in China: Implications for safe food production.",
+          "year": 2018,
+          "url": "https://www.semanticscholar.org/paper/8a4f801054d3bbe637976a72d07de0570a2f4582",
+          "doi": "10.1016/j.envpol.2018.06.034"
+        },
+        {
+          "title": "Cover Crops Could Offset Crop Residue Removal Effects on Soil Carbon and Other Properties: A Review",
+          "year": 2017,
+          "url": "https://www.semanticscholar.org/paper/5f391f9d32d9b6e5fce33d510f2d895a42c282e4",
+          "doi": "10.2134/AGRONJ2016.12.0735"
+        },
+        {
+          "title": "Chinese Milk Vetch Improves Plant Growth, Development and 15N Recovery in the Rice-Based Rotation System of South China",
+          "year": 2017,
+          "url": "https://www.semanticscholar.org/paper/2cadd7b241d1ebd391cb48ac8a9d77b35db0ae57",
+          "doi": "10.1038/s41598-017-03919-y"
+        }
+      ],
+      "similar_papers": [
+        {
+          "id": "e17adef678b3e58b383092c47b51a61d9408f413",
+          "title": "Liming promotes soil nitrite accumulation but reduces subsequent abiotic nitrous oxide emissions",
+          "year": 2023,
+          "journal": "Research Square",
+          "authors": [
+            "Su-Yun Li",
+            "Dan-Ni Cai",
+            "M. Shaaban"
+          ],
+          "doi": "10.21203/rs.3.rs-3569042/v1",
+          "url": "https://www.semanticscholar.org/paper/e17adef678b3e58b383092c47b51a61d9408f413",
+          "citation_count": 1
+        },
+        {
+          "id": "5b6569297e77eaa54508532a16e1fda871635e6b",
+          "title": "Keystone phylotypes determine soil functions and nutrient cycling processes in a 33-year field fertilization experiment",
+          "year": 2022,
+          "journal": "Research Square",
+          "authors": [
+            "Guo-Peng Zhou",
+            "Song-Juan Gao",
+            "Danna Chang"
+          ],
+          "doi": "10.21203/rs.3.rs-1692729/v1",
+          "url": "https://www.semanticscholar.org/paper/5b6569297e77eaa54508532a16e1fda871635e6b",
+          "citation_count": 1
+        },
+        {
+          "id": "b80f70471a9df6456f7dba2a3f97e09416e31433",
+          "title": "Effects of Adding Compound Inoculants on physicochemical properties and microbial community of Black Soil During Soybean Growth",
+          "year": 2023,
+          "journal": "Research Square",
+          "authors": [
+            "Ting-Ting Hou",
+            "De-Shui Yu",
+            "Ye Zhang"
+          ],
+          "doi": "10.21203/rs.3.rs-3608818/v1",
+          "url": "https://www.semanticscholar.org/paper/b80f70471a9df6456f7dba2a3f97e09416e31433",
+          "citation_count": 0
+        },
+        {
+          "id": "aadd5fba2d3966b432a64791544502b279bf1b11",
+          "title": "Combined application of organic material and inorganic compound fertilizer impacting on the structure and function of soil bacterial community",
+          "year": 2023,
+          "journal": "Research Square",
+          "authors": [
+            "Kai Yang",
+            "Yan-Feng Li",
+            "Yan-Quan Du"
+          ],
+          "doi": "10.21203/rs.3.rs-3630787/v1",
+          "url": "https://www.semanticscholar.org/paper/aadd5fba2d3966b432a64791544502b279bf1b11",
+          "citation_count": 0
+        },
+        {
+          "id": "e7f2a79fc0e356d65e5aaea2b1896aa4841821a1",
+          "title": "Effect of agricultural management approaches on soil microbial diversity and crop production: A meta-analysis",
+          "year": 2022,
+          "journal": "Research Square",
+          "authors": [
+            "Jing-Yi Huang",
+            "Jun-Liang Zou",
+            "Lei Xing"
+          ],
+          "doi": "10.21203/rs.3.rs-2303140/v1",
+          "url": "https://www.semanticscholar.org/paper/e7f2a79fc0e356d65e5aaea2b1896aa4841821a1",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [],
+      "publication_types": [
+        "Study"
+      ],
+      "tldr": "Results show that A.smicus growth can significantly reduce soil pH, but markedly increase the contents of soil organic matter and available N compared to the control, and A.smicus growth and N fertilization profoundly increase soil total N, available N, NO3-N, contents of urease and alkaline proteinase and abundance of AOB-amoA compare to the control group and the A. smicus growth group.",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "agriculture",
+        "denitrification",
+        "functional_gene",
+        "microbiome",
+        "nitrification",
+        "nitrogen",
+        "nitrogen_fixation",
+        "soil",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-22T02:43:30.292976+00:00",
+      "edges_enriched_at": "2026-12-22T02:43:30.945930+00:00"
+    },
+    {
       "id": "eb09d468631f1ae5851426bea6074b8a4e84ba6a",
       "semantic_scholar_id": "eb09d468631f1ae5851426bea6074b8a4e84ba6a",
       "source": "Semantic Scholar",
@@ -45112,7 +45272,7 @@
       "url": "https://www.semanticscholar.org/paper/f71841c5bcdd3423364983e80d705ee0fd433742",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f71841c5bcdd3423364983e80d705ee0fd433742",
       "pdf_url": "https://www.nature.com/articles/s43705-021-00073-5.pdf",
-      "citation_count": 102,
+      "citation_count": 103,
       "influential_citation_count": 1,
       "reference_count": 64,
       "references": [
@@ -52186,116 +52346,6 @@
       "edges_enriched_at": "2026-12-06T02:23:05.745870+00:00"
     },
     {
-      "id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "semantic_scholar_id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1002/lno.11243",
-      "title": "Non‐cyanobacterial diazotrophs dominate nitrogen‐fixing communities in permafrost thaw ponds",
-      "authors": [
-        "Leyden Fernández",
-        "S. Bertilsson",
-        "S. Peura"
-      ],
-      "journal": "Limnology and Oceanography",
-      "publication_date": "2020-01-01",
-      "abstract": "There is a growing concern about the implications of accelerated thawing of permafrost for regional biogeochemical cycling of carbon and other bioreactive elements. One such element of concern is nitrogen, and in this study, we investigated the diversity and biogeography of potential diazotrophs within a series of thaw ponds representing different ontogenetic stages in pond development. Using metagenomic sequence data from subarctic thaw ponds, we identified an array of nitrogenase genes across the ponds. The iron‐only nitrogenase gene (anfH) was positively correlated with sulfate, while there was no correlation with methane despite previous findings that organisms carrying anfH can simultaneously participate in nitrogen fixation and methanogenesis. Sulfate is known to inhibit microbial uptake of molybdate, an element essential for the activity of the nifH (molybdenum‐iron) nitrogenase and this may explain the high potential for nitrogen fixation utilizing anfH in sulfate‐rich ponds. NifH was particularly abundant in the hypolimnion of the deeper and older ponds, with Deltaproteobacteria and Chlorobi as the putative dominant diazotrophs. In the epilimnetic waters, nifH composition was more variable, with various Gammaproteobacteria as abundant representatives, while cyanobacterial diazotrophs were scarce. Interestingly, nifH gene abundance was significantly positively correlated with in situ methane concentration. Based on genome‐resolved metagenomics, we hypothesize that diazotrophs and methanogens engage in syntrophic interactions in anoxic waters, possibly via propionate oxidation or (in Geobacter) by interspecies electron transfer. Our results also suggest that nitrogen fixers may supply bioreactive nitrogen compounds to the thaw pond communities, thereby enhancing growth and activity of methanogens.",
-      "url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "pdf_url": "https://aslopubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lno.11243",
-      "citation_count": 22,
-      "influential_citation_count": 1,
-      "reference_count": 75,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "dfe2e4229830798764bd0269ab87999debad78c2",
-          "title": "Northern palsa and peat ecosystem microbiomes are potentially supported by hydrogen and carbon monoxide metabolism",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "Nea Tuomela",
-            "David N. Thomas",
-            "H. Kaartokallio"
-          ],
-          "doi": "10.64898/2026.11.09.765253",
-          "url": "https://www.semanticscholar.org/paper/dfe2e4229830798764bd0269ab87999debad78c2",
-          "citation_count": 1
-        },
-        {
-          "id": "4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
-          "title": "A specialized microbiome enriched in nitrification and halogen cycling potential resolved from multi-omics investigation of a Caribbean suboxic and acidic marine sinkhole",
-          "year": 2026,
-          "journal": "Microbiome",
-          "authors": [
-            "M. Boer",
-            "Pilleriin Peets",
-            "A. L. van Eijnatten"
-          ],
-          "doi": "10.1186/s40168-026-02564-w",
-          "url": "https://www.semanticscholar.org/paper/4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
-          "citation_count": 0
-        },
-        {
-          "id": "05a4f7627bbdffcb04340066abd34a62bc52ff3c",
-          "title": "Functional Differentiation and Metabolic Interactions of Microbial Communities Associated with Submerged and Emergent Aquatic Macrophytes",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Zi-Yi Zhao",
-            "Xiu-Jun Wang",
-            "Hao Wu"
-          ],
-          "doi": "10.3390/microorganisms14112498",
-          "url": "https://www.semanticscholar.org/paper/05a4f7627bbdffcb04340066abd34a62bc52ff3c",
-          "citation_count": 0
-        },
-        {
-          "id": "30253fea045d4e5b64c3c39b7a8501022e521311",
-          "title": "Wetland microbiomes: diversity, biogeochemical functions, climate feedbacks, and emerging frontiers",
-          "year": 2026,
-          "journal": "World Journal of Microbiology & Biotechnology",
-          "authors": [
-            "Qi-Qi Cai",
-            "Hu-Ying Li",
-            "Zheng-Yuan Shen"
-          ],
-          "doi": "10.1007/s11274-026-05401-2",
-          "url": "https://www.semanticscholar.org/paper/30253fea045d4e5b64c3c39b7a8501022e521311",
-          "citation_count": 0
-        },
-        {
-          "id": "002e7a64bb26031b57c6343b74f707346459a53f",
-          "title": "Divergent methane production and microbial community responses to carbon enrichment in freshwater wetland sediments",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "Julia Ghantous",
-            "Hassan Azaizah",
-            "Elad Levintal"
-          ],
-          "doi": "10.64898/2026.11.10.765651",
-          "url": "https://www.semanticscholar.org/paper/002e7a64bb26031b57c6343b74f707346459a53f",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Environmental Science"
-      ],
-      "publication_types": [],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "functional_gene",
-        "metagenome",
-        "nitrogen",
-        "nitrogen_fixation",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-05T02:58:09.258943+00:00",
-      "edges_enriched_at": "2026-12-07T02:36:45.780007+00:00"
-    },
-    {
       "id": "f12b7564d448ec8d25fec68f23c7121fa3327cb1",
       "semantic_scholar_id": "f12b7564d448ec8d25fec68f23c7121fa3327cb1",
       "source": "Semantic Scholar",
@@ -52462,6 +52512,116 @@
         "water"
       ],
       "detail_enriched_at": "2026-12-03T21:03:46.260104+00:00",
+      "edges_enriched_at": "2026-12-07T02:36:45.780007+00:00"
+    },
+    {
+      "id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "semantic_scholar_id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1002/lno.11243",
+      "title": "Non‐cyanobacterial diazotrophs dominate nitrogen‐fixing communities in permafrost thaw ponds",
+      "authors": [
+        "Leyden Fernández",
+        "S. Bertilsson",
+        "S. Peura"
+      ],
+      "journal": "Limnology and Oceanography",
+      "publication_date": "2020-01-01",
+      "abstract": "There is a growing concern about the implications of accelerated thawing of permafrost for regional biogeochemical cycling of carbon and other bioreactive elements. One such element of concern is nitrogen, and in this study, we investigated the diversity and biogeography of potential diazotrophs within a series of thaw ponds representing different ontogenetic stages in pond development. Using metagenomic sequence data from subarctic thaw ponds, we identified an array of nitrogenase genes across the ponds. The iron‐only nitrogenase gene (anfH) was positively correlated with sulfate, while there was no correlation with methane despite previous findings that organisms carrying anfH can simultaneously participate in nitrogen fixation and methanogenesis. Sulfate is known to inhibit microbial uptake of molybdate, an element essential for the activity of the nifH (molybdenum‐iron) nitrogenase and this may explain the high potential for nitrogen fixation utilizing anfH in sulfate‐rich ponds. NifH was particularly abundant in the hypolimnion of the deeper and older ponds, with Deltaproteobacteria and Chlorobi as the putative dominant diazotrophs. In the epilimnetic waters, nifH composition was more variable, with various Gammaproteobacteria as abundant representatives, while cyanobacterial diazotrophs were scarce. Interestingly, nifH gene abundance was significantly positively correlated with in situ methane concentration. Based on genome‐resolved metagenomics, we hypothesize that diazotrophs and methanogens engage in syntrophic interactions in anoxic waters, possibly via propionate oxidation or (in Geobacter) by interspecies electron transfer. Our results also suggest that nitrogen fixers may supply bioreactive nitrogen compounds to the thaw pond communities, thereby enhancing growth and activity of methanogens.",
+      "url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "pdf_url": "https://aslopubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lno.11243",
+      "citation_count": 22,
+      "influential_citation_count": 1,
+      "reference_count": 75,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "dfe2e4229830798764bd0269ab87999debad78c2",
+          "title": "Northern palsa and peat ecosystem microbiomes are potentially supported by hydrogen and carbon monoxide metabolism",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "Nea Tuomela",
+            "David N. Thomas",
+            "H. Kaartokallio"
+          ],
+          "doi": "10.64898/2026.11.09.765253",
+          "url": "https://www.semanticscholar.org/paper/dfe2e4229830798764bd0269ab87999debad78c2",
+          "citation_count": 1
+        },
+        {
+          "id": "4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
+          "title": "A specialized microbiome enriched in nitrification and halogen cycling potential resolved from multi-omics investigation of a Caribbean suboxic and acidic marine sinkhole",
+          "year": 2026,
+          "journal": "Microbiome",
+          "authors": [
+            "M. Boer",
+            "Pilleriin Peets",
+            "A. L. van Eijnatten"
+          ],
+          "doi": "10.1186/s40168-026-02564-w",
+          "url": "https://www.semanticscholar.org/paper/4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
+          "citation_count": 0
+        },
+        {
+          "id": "05a4f7627bbdffcb04340066abd34a62bc52ff3c",
+          "title": "Functional Differentiation and Metabolic Interactions of Microbial Communities Associated with Submerged and Emergent Aquatic Macrophytes",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Zi-Yi Zhao",
+            "Xiu-Jun Wang",
+            "Hao Wu"
+          ],
+          "doi": "10.3390/microorganisms14112498",
+          "url": "https://www.semanticscholar.org/paper/05a4f7627bbdffcb04340066abd34a62bc52ff3c",
+          "citation_count": 0
+        },
+        {
+          "id": "30253fea045d4e5b64c3c39b7a8501022e521311",
+          "title": "Wetland microbiomes: diversity, biogeochemical functions, climate feedbacks, and emerging frontiers",
+          "year": 2026,
+          "journal": "World Journal of Microbiology & Biotechnology",
+          "authors": [
+            "Qi-Qi Cai",
+            "Hu-Ying Li",
+            "Zheng-Yuan Shen"
+          ],
+          "doi": "10.1007/s11274-026-05401-2",
+          "url": "https://www.semanticscholar.org/paper/30253fea045d4e5b64c3c39b7a8501022e521311",
+          "citation_count": 0
+        },
+        {
+          "id": "002e7a64bb26031b57c6343b74f707346459a53f",
+          "title": "Divergent methane production and microbial community responses to carbon enrichment in freshwater wetland sediments",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "Julia Ghantous",
+            "Hassan Azaizah",
+            "Elad Levintal"
+          ],
+          "doi": "10.64898/2026.11.10.765651",
+          "url": "https://www.semanticscholar.org/paper/002e7a64bb26031b57c6343b74f707346459a53f",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Environmental Science"
+      ],
+      "publication_types": [],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "functional_gene",
+        "metagenome",
+        "nitrogen",
+        "nitrogen_fixation",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-05T02:58:09.258943+00:00",
       "edges_enriched_at": "2026-12-07T02:36:45.780007+00:00"
     },
     {
