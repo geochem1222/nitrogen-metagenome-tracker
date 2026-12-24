@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:28:11.123133+00:00",
+  "updated_at": "2026-12-24T01:31:22.058722+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -385,7 +385,78 @@
       "influential_citation_count": 0,
       "reference_count": 56,
       "references": [],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "65f9946d1b8a835012a4ca69ec2842ce300760c5",
+          "title": "Endogenous Phosphorus Release Regimes at the Sediment–Water Interface of Two Urban Shallow Lakes of the Taihu Basin (China)",
+          "year": 2026,
+          "journal": "Water",
+          "authors": [
+            "Wen-Jie Liu",
+            "Yang Liu",
+            "Jia-Xing Weng"
+          ],
+          "doi": "10.3390/w18222862",
+          "url": "https://www.semanticscholar.org/paper/65f9946d1b8a835012a4ca69ec2842ce300760c5",
+          "citation_count": 0
+        },
+        {
+          "id": "114e22ffff46db668fc9a413a149abafceb7f13a",
+          "title": "Asynchronous functional recovery and structural reconfiguration of water-sediment networks in an actively restored lake.",
+          "year": 2026,
+          "journal": "Environmental Research",
+          "authors": [
+            "Wen-Jun Shi",
+            "Zhi-Chao Zhou",
+            "Jun Wei"
+          ],
+          "doi": "10.1016/j.envres.2026.126061",
+          "url": "https://www.semanticscholar.org/paper/114e22ffff46db668fc9a413a149abafceb7f13a",
+          "citation_count": 0
+        },
+        {
+          "id": "abfddeebe7f10be81c9b2aebbc30614338ed376d",
+          "title": "Dissolved organic nitrogen and ammonium trigger distinct pathways of geogenic Mn mobilization in groundwater.",
+          "year": 2026,
+          "journal": "Journal of Hazardous Materials",
+          "authors": [
+            "Yu Liu",
+            "Bao-Cai Tong",
+            "Hong Lu"
+          ],
+          "doi": "10.1016/j.jhazmat.2026.144167",
+          "url": "https://www.semanticscholar.org/paper/abfddeebe7f10be81c9b2aebbc30614338ed376d",
+          "citation_count": 0
+        },
+        {
+          "id": "10c4776d61e7014627312f122be3081ac79636d7",
+          "title": "Regime Shifts and Restoration Challenges in Shallow Lakes Under Strong Anthropogenic Pressures: Drivers and Mechanisms of Ecological Change in Lake Honghu, China",
+          "year": 2026,
+          "journal": "Environments",
+          "authors": [
+            "Yu-Han Wang",
+            "Zhen-Hua Wang",
+            "Meng Long"
+          ],
+          "doi": "10.3390/environments13110638",
+          "url": "https://www.semanticscholar.org/paper/10c4776d61e7014627312f122be3081ac79636d7",
+          "citation_count": 0
+        },
+        {
+          "id": "5ac941114a0a2e6a29c8fafa87d50526809d9f5d",
+          "title": "Contrasting Nitrogen and Phosphorus Fraction Responses in Mining-affected Sediment Following Sequential Micro–nano Aeration–pH Adjustment–microbial Treatment",
+          "year": 2026,
+          "journal": "Bulletin of Environmental Contamination and Toxicology",
+          "authors": [
+            "Kai-Xin Liu",
+            "Guo-Liang Chen",
+            "Zhi-Hui Qu"
+          ],
+          "doi": "10.1007/s00128-026-04391-z",
+          "url": "https://www.semanticscholar.org/paper/5ac941114a0a2e6a29c8fafa87d50526809d9f5d",
+          "citation_count": 0
+        }
+      ],
       "fields_of_study": [
         "Medicine"
       ],
@@ -404,7 +475,8 @@
         "urban",
         "water"
       ],
-      "detail_enriched_at": "2026-12-23T01:27:49.867258+00:00"
+      "detail_enriched_at": "2026-12-23T01:27:49.867258+00:00",
+      "edges_enriched_at": "2026-12-24T01:30:59.717579+00:00"
     },
     {
       "id": "c9a4f0c850d807f779f0d5e91336d99658b6e856",
@@ -1298,6 +1370,103 @@
       ],
       "detail_enriched_at": "2026-12-14T09:33:08.352588+00:00",
       "edges_enriched_at": "2026-12-13T09:11:05.425358+00:00"
+    },
+    {
+      "id": "dfd588fea68d87b4bf5a6735154bd14b76c59047",
+      "semantic_scholar_id": "dfd588fea68d87b4bf5a6735154bd14b76c59047",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1002/lno.70588",
+      "title": "Potentially enhanced chemolithotrophic denitrification and dissimilatory nitrate reduction to ammonium, but suppressed anammox, in cold‐seep sediments",
+      "authors": [
+        "Jian-Rong Fu",
+        "M. Luo",
+        "A. Dale",
+        "Long-Hui Deng",
+        "Shang-Gui Gong",
+        "Xu-Dong Wang",
+        "Duo-Fu Chen",
+        "M. F. Lehmann",
+        "Dong Feng"
+      ],
+      "journal": "Limnology and Oceanography",
+      "publication_date": "2026-12-01",
+      "abstract": "\n \n While nitrogen (N) cycling has been extensively investigated in many marine environments, it remains poorly constrained in cold‐seep sediments enriched in methane and hydrogen sulfide (H\n 2\n S). In this study, we combined porewater and sediment geochemistry, metagenomics, and reaction‐transport modeling to quantitatively examine diagenetic N cycling processes in sediments from the Haima Seeps and an adjacent hemipelagic reference site. Although the model yields higher organotrophic denitrification rates in the reference core than in the seep core, the seep sediments exhibit greater abundances of denitrification genes that are positively correlated with sulfide‐oxidation genes. This apparent discrepancy suggests that the enhanced fixed N loss from cold‐seep sediments is largely driven by chemolithotrophic, likely sulfide‐dependent, denitrification. The model‐derived rate of dissimilatory nitrate reduction to ammonium (DNRA) was approximately twofold higher in the seep core than in the reference core, consistent with the enrichment of DNRA‐related genes and sulfur‐oxidizing bacteria (e.g.,\n Beggiatoa and Thioploca\n ) in the seep cores. In contrast, anammox rates and associated functional genes were reduced in seep sediments, likely reflecting inhibition by elevated concentrations of H\n 2\n S. Together, our results indicate that cold‐seep sediments potentially promote enhanced DNRA and intensified chemolithotrophic denitrification, while suppressing anammox, thereby substantially reshaping the partitioning of oxidized‐N (, ) reduction pathways and the magnitude of fixed‐N loss.\n",
+      "url": "https://www.semanticscholar.org/paper/dfd588fea68d87b4bf5a6735154bd14b76c59047",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/dfd588fea68d87b4bf5a6735154bd14b76c59047",
+      "pdf_url": "https://doi.org/10.1002/lno.70588",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 56,
+      "references": [
+        {
+          "title": "Cold seeps are potential hotspots of deep-sea nitrogen loss driven by microorganisms across 21 phyla",
+          "year": 2025,
+          "url": "https://www.semanticscholar.org/paper/db112ea7f66acb8a91807845474c2b4fbaafcfa9",
+          "doi": "10.1038/s41467-025-56774-1"
+        },
+        {
+          "title": "Potential coupling of microbial methane, nitrogen, and sulphur cycling in the Okinawa Trough cold seep sediments",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/b7f04fbcf711c06f2e7b66c039239bdd41d3e503",
+          "doi": "10.1128/spectrum.03490-23"
+        },
+        {
+          "title": "Metagenomic and -transcriptomic analyses of microbial nitrogen transformation potential, and gene expression in Swiss lake sediments",
+          "year": 2024,
+          "url": "https://www.semanticscholar.org/paper/c195ff6be2b6f4a4657953374b0dda2218d0cb35",
+          "doi": "10.1093/ismeco/ycae110"
+        },
+        {
+          "title": "Nitrogen and sulfur cycling driven by Campylobacterota in the sediment–water interface of deep-sea cold seep: a case in the South China Sea",
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/24dbcc05b6758528fa419c58641701702f440a9b",
+          "doi": "10.1128/mbio.00117-23"
+        },
+        {
+          "title": "The effects, mechanisms, and applications of sulfide as both an inhibitor and electron donor in novel biological nitrogen removal process.",
+          "year": 2023,
+          "url": "https://www.semanticscholar.org/paper/d197ec9e8ae2cf328bd7bbd5b6c1c168a32d2738",
+          "doi": "10.1016/j.scitotenv.2023.164784"
+        },
+        {
+          "title": "Biosynthetic potential of the global ocean microbiome",
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/9d6de304715c63e299cc2765b3bd10773dd85eb6",
+          "doi": "10.1038/s41586-022-04862-3"
+        },
+        {
+          "title": "Anaerobic microbial manganese oxidation and reduction: A critical review.",
+          "year": 2022,
+          "url": "https://www.semanticscholar.org/paper/60d53133de26fd619ec9c67cb0450eac47553ae6",
+          "doi": "10.1016/j.scitotenv.2022.153513"
+        },
+        {
+          "title": "Anammox bacteria drive fixed nitrogen loss in hadal trench sediments",
+          "year": 2021,
+          "url": "https://www.semanticscholar.org/paper/f64965efdaea57c9c24e65ab291fff7aa0651742",
+          "doi": "10.1073/pnas.2104529118"
+        }
+      ],
+      "similar_papers": [],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "anammox",
+        "denitrification",
+        "dnra",
+        "functional_gene",
+        "metagenome",
+        "nitrification",
+        "nitrogen",
+        "sediment",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-24T01:30:59.087984+00:00"
     },
     {
       "id": "ad9b696c44c484a5bc31f52f1c5588f5600e55f1",
@@ -7169,7 +7338,7 @@
         "nitrogen",
         "soil"
       ],
-      "detail_enriched_at": "2026-11-23T01:47:38.659962+00:00",
+      "detail_enriched_at": "2026-12-24T01:30:59.087984+00:00",
       "edges_enriched_at": "2026-11-25T04:16:31.953847+00:00"
     },
     {
@@ -10660,7 +10829,7 @@
       "authors": [
         "Guo-Cheng Liao",
         "Jian-Cai Xiao",
-        "Boyu Zhang",
+        "Bo-Yu Zhang",
         "Sheng Wang",
         "Xiu-fu Wan",
         "Cheng-Cai Zhang",
@@ -11208,7 +11377,7 @@
       "url": "https://www.semanticscholar.org/paper/4679e093c107e511ec911f870639472981e2fa21",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/4679e093c107e511ec911f870639472981e2fa21",
       "pdf_url": "",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "reference_count": 52,
       "references": [],
@@ -15139,7 +15308,7 @@
         "soil",
         "urban"
       ],
-      "detail_enriched_at": "2026-11-23T01:47:38.659962+00:00",
+      "detail_enriched_at": "2026-12-24T01:30:59.087984+00:00",
       "edges_enriched_at": "2026-11-25T04:16:31.953847+00:00"
     },
     {
@@ -20571,7 +20740,7 @@
       "url": "https://www.semanticscholar.org/paper/1a4393a950a398492b3845a6bc1dac0de63228b3",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1a4393a950a398492b3845a6bc1dac0de63228b3",
       "pdf_url": "https://doi.org/10.3389/fmicb.2025.1656706",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citation_count": 0,
       "reference_count": 72,
       "references": [
@@ -21148,7 +21317,7 @@
       "url": "https://www.semanticscholar.org/paper/f9b343d95d3232e8cb633640e21c419ae11ec768",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f9b343d95d3232e8cb633640e21c419ae11ec768",
       "pdf_url": "https://doi.org/10.1128/spectrum.00542-25",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "reference_count": 95,
       "references": [
@@ -22559,7 +22728,7 @@
       "url": "https://www.semanticscholar.org/paper/54b3e5bb26dfc4025cb78abb1056c2a9476e9ca4",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/54b3e5bb26dfc4025cb78abb1056c2a9476e9ca4",
       "pdf_url": "",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "reference_count": 41,
       "references": [],
@@ -25551,7 +25720,7 @@
       "url": "https://www.semanticscholar.org/paper/a5821505595e6a27076b8fea056f715e5fbcec7a",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a5821505595e6a27076b8fea056f715e5fbcec7a",
       "pdf_url": "",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "reference_count": 90,
       "references": [],
@@ -26686,7 +26855,7 @@
       "url": "https://www.semanticscholar.org/paper/1dae57ceb0a024356d15b491bfd556e2c97c409f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1dae57ceb0a024356d15b491bfd556e2c97c409f",
       "pdf_url": "",
-      "citation_count": 37,
+      "citation_count": 38,
       "influential_citation_count": 2,
       "reference_count": 63,
       "references": [],
@@ -28766,7 +28935,7 @@
       "url": "https://www.semanticscholar.org/paper/cf8cbeba54266d06212effc81008910631bd413c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cf8cbeba54266d06212effc81008910631bd413c",
       "pdf_url": "https://curis.ku.dk/ws/files/536156561/Manuscript_fulvic_acid_clean_version.pdf",
-      "citation_count": 50,
+      "citation_count": 51,
       "influential_citation_count": 0,
       "reference_count": 57,
       "references": [],
@@ -31195,7 +31364,7 @@
       "url": "https://www.semanticscholar.org/paper/68e78ea43f816b69b37aaf1068985b38032cae7b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/68e78ea43f816b69b37aaf1068985b38032cae7b",
       "pdf_url": "",
-      "citation_count": 46,
+      "citation_count": 47,
       "influential_citation_count": 1,
       "reference_count": 98,
       "references": [],
@@ -32463,7 +32632,7 @@
       "url": "https://www.semanticscholar.org/paper/b7f04fbcf711c06f2e7b66c039239bdd41d3e503",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/b7f04fbcf711c06f2e7b66c039239bdd41d3e503",
       "pdf_url": "https://doi.org/10.1128/spectrum.03490-23",
-      "citation_count": 12,
+      "citation_count": 13,
       "influential_citation_count": 0,
       "reference_count": 72,
       "references": [
@@ -34951,7 +35120,7 @@
       "url": "https://www.semanticscholar.org/paper/c195ff6be2b6f4a4657953374b0dda2218d0cb35",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c195ff6be2b6f4a4657953374b0dda2218d0cb35",
       "pdf_url": "https://academic.oup.com/ismecommun/article-pdf/4/1/ycae110/59757812/ycae110.pdf",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 0,
       "reference_count": 69,
       "references": [
@@ -36315,7 +36484,7 @@
       "url": "https://www.semanticscholar.org/paper/e38c8f107e46eef1fb8cf10c668ec6e296fd24e5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e38c8f107e46eef1fb8cf10c668ec6e296fd24e5",
       "pdf_url": "",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 0,
       "reference_count": 17,
       "references": [],
@@ -36952,7 +37121,7 @@
       "url": "https://www.semanticscholar.org/paper/c0b741884a1ad0ce8f4217ccf0e1d689c3404208",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c0b741884a1ad0ce8f4217ccf0e1d689c3404208",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nph.19252",
-      "citation_count": 40,
+      "citation_count": 41,
       "influential_citation_count": 0,
       "reference_count": 82,
       "references": [
@@ -41429,7 +41598,7 @@
       "url": "https://www.semanticscholar.org/paper/0bbcb1fd9c6e97eec79758c1b62519b50192e88b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0bbcb1fd9c6e97eec79758c1b62519b50192e88b",
       "pdf_url": "https://www.mdpi.com/1999-4907/13/11/1906/pdf?version=1668414647",
-      "citation_count": 13,
+      "citation_count": 14,
       "influential_citation_count": 0,
       "reference_count": 65,
       "references": [
@@ -43554,7 +43723,7 @@
       "url": "https://www.semanticscholar.org/paper/749ddfd02c4684a2a3149f47a7f2e9b3e17c4b67",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/749ddfd02c4684a2a3149f47a7f2e9b3e17c4b67",
       "pdf_url": "https://doi.org/10.1016/j.geoderma.2022.115846",
-      "citation_count": 258,
+      "citation_count": 259,
       "influential_citation_count": 4,
       "reference_count": 78,
       "references": [],
@@ -45657,7 +45826,7 @@
       "url": "https://www.semanticscholar.org/paper/560b4e9bcfc43b1a662d0b9e7505ebacd6afd1f2",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/560b4e9bcfc43b1a662d0b9e7505ebacd6afd1f2",
       "pdf_url": "",
-      "citation_count": 228,
+      "citation_count": 229,
       "influential_citation_count": 1,
       "reference_count": 57,
       "references": [],
@@ -52392,116 +52561,6 @@
       "edges_enriched_at": "2026-12-06T02:23:05.745870+00:00"
     },
     {
-      "id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "semantic_scholar_id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1002/lno.11243",
-      "title": "Non‐cyanobacterial diazotrophs dominate nitrogen‐fixing communities in permafrost thaw ponds",
-      "authors": [
-        "Leyden Fernández",
-        "S. Bertilsson",
-        "S. Peura"
-      ],
-      "journal": "Limnology and Oceanography",
-      "publication_date": "2020-01-01",
-      "abstract": "There is a growing concern about the implications of accelerated thawing of permafrost for regional biogeochemical cycling of carbon and other bioreactive elements. One such element of concern is nitrogen, and in this study, we investigated the diversity and biogeography of potential diazotrophs within a series of thaw ponds representing different ontogenetic stages in pond development. Using metagenomic sequence data from subarctic thaw ponds, we identified an array of nitrogenase genes across the ponds. The iron‐only nitrogenase gene (anfH) was positively correlated with sulfate, while there was no correlation with methane despite previous findings that organisms carrying anfH can simultaneously participate in nitrogen fixation and methanogenesis. Sulfate is known to inhibit microbial uptake of molybdate, an element essential for the activity of the nifH (molybdenum‐iron) nitrogenase and this may explain the high potential for nitrogen fixation utilizing anfH in sulfate‐rich ponds. NifH was particularly abundant in the hypolimnion of the deeper and older ponds, with Deltaproteobacteria and Chlorobi as the putative dominant diazotrophs. In the epilimnetic waters, nifH composition was more variable, with various Gammaproteobacteria as abundant representatives, while cyanobacterial diazotrophs were scarce. Interestingly, nifH gene abundance was significantly positively correlated with in situ methane concentration. Based on genome‐resolved metagenomics, we hypothesize that diazotrophs and methanogens engage in syntrophic interactions in anoxic waters, possibly via propionate oxidation or (in Geobacter) by interspecies electron transfer. Our results also suggest that nitrogen fixers may supply bioreactive nitrogen compounds to the thaw pond communities, thereby enhancing growth and activity of methanogens.",
-      "url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
-      "pdf_url": "https://aslopubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lno.11243",
-      "citation_count": 22,
-      "influential_citation_count": 1,
-      "reference_count": 75,
-      "references": [],
-      "similar_papers": [
-        {
-          "id": "dfe2e4229830798764bd0269ab87999debad78c2",
-          "title": "Northern palsa and peat ecosystem microbiomes are potentially supported by hydrogen and carbon monoxide metabolism",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "Nea Tuomela",
-            "David N. Thomas",
-            "H. Kaartokallio"
-          ],
-          "doi": "10.64898/2026.11.09.765253",
-          "url": "https://www.semanticscholar.org/paper/dfe2e4229830798764bd0269ab87999debad78c2",
-          "citation_count": 1
-        },
-        {
-          "id": "4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
-          "title": "A specialized microbiome enriched in nitrification and halogen cycling potential resolved from multi-omics investigation of a Caribbean suboxic and acidic marine sinkhole",
-          "year": 2026,
-          "journal": "Microbiome",
-          "authors": [
-            "M. Boer",
-            "Pilleriin Peets",
-            "A. L. van Eijnatten"
-          ],
-          "doi": "10.1186/s40168-026-02564-w",
-          "url": "https://www.semanticscholar.org/paper/4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
-          "citation_count": 0
-        },
-        {
-          "id": "05a4f7627bbdffcb04340066abd34a62bc52ff3c",
-          "title": "Functional Differentiation and Metabolic Interactions of Microbial Communities Associated with Submerged and Emergent Aquatic Macrophytes",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Zi-Yi Zhao",
-            "Xiu-Jun Wang",
-            "Hao Wu"
-          ],
-          "doi": "10.3390/microorganisms14112498",
-          "url": "https://www.semanticscholar.org/paper/05a4f7627bbdffcb04340066abd34a62bc52ff3c",
-          "citation_count": 0
-        },
-        {
-          "id": "30253fea045d4e5b64c3c39b7a8501022e521311",
-          "title": "Wetland microbiomes: diversity, biogeochemical functions, climate feedbacks, and emerging frontiers",
-          "year": 2026,
-          "journal": "World Journal of Microbiology & Biotechnology",
-          "authors": [
-            "Qi-Qi Cai",
-            "Hu-Ying Li",
-            "Zheng-Yuan Shen"
-          ],
-          "doi": "10.1007/s11274-026-05401-2",
-          "url": "https://www.semanticscholar.org/paper/30253fea045d4e5b64c3c39b7a8501022e521311",
-          "citation_count": 0
-        },
-        {
-          "id": "002e7a64bb26031b57c6343b74f707346459a53f",
-          "title": "Divergent methane production and microbial community responses to carbon enrichment in freshwater wetland sediments",
-          "year": 2026,
-          "journal": "bioRxiv",
-          "authors": [
-            "Julia Ghantous",
-            "Hassan Azaizah",
-            "Elad Levintal"
-          ],
-          "doi": "10.64898/2026.11.10.765651",
-          "url": "https://www.semanticscholar.org/paper/002e7a64bb26031b57c6343b74f707346459a53f",
-          "citation_count": 0
-        }
-      ],
-      "fields_of_study": [
-        "Environmental Science"
-      ],
-      "publication_types": [],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "functional_gene",
-        "metagenome",
-        "nitrogen",
-        "nitrogen_fixation",
-        "water"
-      ],
-      "detail_enriched_at": "2026-12-05T02:58:09.258943+00:00",
-      "edges_enriched_at": "2026-12-07T02:36:45.780007+00:00"
-    },
-    {
       "id": "f12b7564d448ec8d25fec68f23c7121fa3327cb1",
       "semantic_scholar_id": "f12b7564d448ec8d25fec68f23c7121fa3327cb1",
       "source": "Semantic Scholar",
@@ -52668,6 +52727,116 @@
         "water"
       ],
       "detail_enriched_at": "2026-12-03T21:03:46.260104+00:00",
+      "edges_enriched_at": "2026-12-07T02:36:45.780007+00:00"
+    },
+    {
+      "id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "semantic_scholar_id": "c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1002/lno.11243",
+      "title": "Non‐cyanobacterial diazotrophs dominate nitrogen‐fixing communities in permafrost thaw ponds",
+      "authors": [
+        "Leyden Fernández",
+        "S. Bertilsson",
+        "S. Peura"
+      ],
+      "journal": "Limnology and Oceanography",
+      "publication_date": "2020-01-01",
+      "abstract": "There is a growing concern about the implications of accelerated thawing of permafrost for regional biogeochemical cycling of carbon and other bioreactive elements. One such element of concern is nitrogen, and in this study, we investigated the diversity and biogeography of potential diazotrophs within a series of thaw ponds representing different ontogenetic stages in pond development. Using metagenomic sequence data from subarctic thaw ponds, we identified an array of nitrogenase genes across the ponds. The iron‐only nitrogenase gene (anfH) was positively correlated with sulfate, while there was no correlation with methane despite previous findings that organisms carrying anfH can simultaneously participate in nitrogen fixation and methanogenesis. Sulfate is known to inhibit microbial uptake of molybdate, an element essential for the activity of the nifH (molybdenum‐iron) nitrogenase and this may explain the high potential for nitrogen fixation utilizing anfH in sulfate‐rich ponds. NifH was particularly abundant in the hypolimnion of the deeper and older ponds, with Deltaproteobacteria and Chlorobi as the putative dominant diazotrophs. In the epilimnetic waters, nifH composition was more variable, with various Gammaproteobacteria as abundant representatives, while cyanobacterial diazotrophs were scarce. Interestingly, nifH gene abundance was significantly positively correlated with in situ methane concentration. Based on genome‐resolved metagenomics, we hypothesize that diazotrophs and methanogens engage in syntrophic interactions in anoxic waters, possibly via propionate oxidation or (in Geobacter) by interspecies electron transfer. Our results also suggest that nitrogen fixers may supply bioreactive nitrogen compounds to the thaw pond communities, thereby enhancing growth and activity of methanogens.",
+      "url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/c1654b75632c321c5e05daff5abaf6ffedf888ef",
+      "pdf_url": "https://aslopubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lno.11243",
+      "citation_count": 22,
+      "influential_citation_count": 1,
+      "reference_count": 75,
+      "references": [],
+      "similar_papers": [
+        {
+          "id": "dfe2e4229830798764bd0269ab87999debad78c2",
+          "title": "Northern palsa and peat ecosystem microbiomes are potentially supported by hydrogen and carbon monoxide metabolism",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "Nea Tuomela",
+            "David N. Thomas",
+            "H. Kaartokallio"
+          ],
+          "doi": "10.64898/2026.11.09.765253",
+          "url": "https://www.semanticscholar.org/paper/dfe2e4229830798764bd0269ab87999debad78c2",
+          "citation_count": 1
+        },
+        {
+          "id": "4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
+          "title": "A specialized microbiome enriched in nitrification and halogen cycling potential resolved from multi-omics investigation of a Caribbean suboxic and acidic marine sinkhole",
+          "year": 2026,
+          "journal": "Microbiome",
+          "authors": [
+            "M. Boer",
+            "Pilleriin Peets",
+            "A. L. van Eijnatten"
+          ],
+          "doi": "10.1186/s40168-026-02564-w",
+          "url": "https://www.semanticscholar.org/paper/4af625f48a5b1237277ff8385e5eb4b390f4ce5f",
+          "citation_count": 0
+        },
+        {
+          "id": "05a4f7627bbdffcb04340066abd34a62bc52ff3c",
+          "title": "Functional Differentiation and Metabolic Interactions of Microbial Communities Associated with Submerged and Emergent Aquatic Macrophytes",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Zi-Yi Zhao",
+            "Xiu-Jun Wang",
+            "Hao Wu"
+          ],
+          "doi": "10.3390/microorganisms14112498",
+          "url": "https://www.semanticscholar.org/paper/05a4f7627bbdffcb04340066abd34a62bc52ff3c",
+          "citation_count": 0
+        },
+        {
+          "id": "30253fea045d4e5b64c3c39b7a8501022e521311",
+          "title": "Wetland microbiomes: diversity, biogeochemical functions, climate feedbacks, and emerging frontiers",
+          "year": 2026,
+          "journal": "World Journal of Microbiology & Biotechnology",
+          "authors": [
+            "Qi-Qi Cai",
+            "Hu-Ying Li",
+            "Zheng-Yuan Shen"
+          ],
+          "doi": "10.1007/s11274-026-05401-2",
+          "url": "https://www.semanticscholar.org/paper/30253fea045d4e5b64c3c39b7a8501022e521311",
+          "citation_count": 0
+        },
+        {
+          "id": "002e7a64bb26031b57c6343b74f707346459a53f",
+          "title": "Divergent methane production and microbial community responses to carbon enrichment in freshwater wetland sediments",
+          "year": 2026,
+          "journal": "bioRxiv",
+          "authors": [
+            "Julia Ghantous",
+            "Hassan Azaizah",
+            "Elad Levintal"
+          ],
+          "doi": "10.64898/2026.11.10.765651",
+          "url": "https://www.semanticscholar.org/paper/002e7a64bb26031b57c6343b74f707346459a53f",
+          "citation_count": 0
+        }
+      ],
+      "fields_of_study": [
+        "Environmental Science"
+      ],
+      "publication_types": [],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "functional_gene",
+        "metagenome",
+        "nitrogen",
+        "nitrogen_fixation",
+        "water"
+      ],
+      "detail_enriched_at": "2026-12-05T02:58:09.258943+00:00",
       "edges_enriched_at": "2026-12-07T02:36:45.780007+00:00"
     },
     {
@@ -54735,8 +54904,8 @@
       "abstract": "Anthropogenic activities have significantly altered global biogeochemical nitrogen (N) cycling leading to major environmental problems such as freshwater eutrophication, biodiversity loss and enhanced greenhouse gas emissions. The soils in the riparian interface between terrestrial and aquatic ecosystems may prevent excess N from entering freshwaters (e.g. via plant uptake, microbial transformations and denitrification). Although these processes are well documented in intensively managed agroecosystems, our understanding of riparian N removal in semi-natural systems remains poor. Our aim was to assess the spatial zoning of soil microbial communities (PLFA), N cycling gene abundance (archaeal and bacterial amoA, nifH, nirK, nirS, nosZ), N processing rates and plant N uptake across an extensively sheep grazed riparian area. As expected, soil properties differed greatly across the riparian transect, with significant decreases in organic matter, NH4+, carbon (C) and N content closest to the river ( 10 m), while ammonia oxidising archaea (AOA) increased in abundance towards the river. N2O emissions rates were limited by C and to a lesser extent by N with greater emissions close to the river. Plant uptake of urea-derived 15N was high (ca. 55–70% of that added to the soil) but 30–65% of the N was potentially lost by denitrification or leaching. Percentage recovered also suggests that the spatial patterning of plant and microbial N removal processes are different across the riparian zone. Our study provides novel insights into the underlying mechanisms controlling the spatial variability of N cycling in semi-natural riparian ecosystems.",
       "url": "https://www.semanticscholar.org/paper/cb3f7a1c8c52629c097c4fa2cebe23d215856a88",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cb3f7a1c8c52629c097c4fa2cebe23d215856a88",
-      "pdf_url": "https://napier-repository.worktribe.com/file/1345407/1/Spatial%20Zoning%20Of%20Microbial%20Functions%20And%20Plant-soil%20Nitrogen%20Dynamics%20Across%20A%20Riparian%20Area%20In%20An%20Extensively%20Grazed%20Livestock%20System%20%28accepted%20version%29",
-      "citation_count": 26,
+      "pdf_url": "http://eprints.keele.ac.uk/4482/1/H%20Glanville%20-%20Spatial%20zoning%20of%20microbial%20functions%20and%20plant%20soil%20nitrogen%20dynamics....pdf",
+      "citation_count": 27,
       "influential_citation_count": 0,
       "reference_count": 85,
       "references": [],
@@ -54816,7 +54985,7 @@
         "Environmental Science"
       ],
       "publication_types": [],
-      "tldr": null,
+      "tldr": "",
       "metrics_source": "Semantic Scholar",
       "tags": [
         "denitrification",
@@ -56483,7 +56652,7 @@
       "url": "https://www.semanticscholar.org/paper/00f83ca58f7a0c52d103f9ae79d75da8b868d878",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/00f83ca58f7a0c52d103f9ae79d75da8b868d878",
       "pdf_url": "https://doi.org/10.1128/mbio.01193-14",
-      "citation_count": 191,
+      "citation_count": 192,
       "influential_citation_count": 3,
       "reference_count": 42,
       "references": [
