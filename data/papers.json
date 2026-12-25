@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:31:22.058722+00:00",
+  "updated_at": "2026-12-25T01:24:33.790765+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -1448,7 +1448,77 @@
           "doi": "10.1073/pnas.2104529118"
         }
       ],
-      "similar_papers": [],
+      "similar_papers": [
+        {
+          "id": "0440009aac92717c00b66ce0cfa517f44294ede9",
+          "title": "Microbially mediated groundwater ammonium dynamics across redox zonation: Hydrogeochemical and metabolic constraints.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Shuai Shen",
+            "Yi-Lin Zhao",
+            "Ying-Xue Ma"
+          ],
+          "doi": "10.1016/j.watres.2026.127398",
+          "url": "https://www.semanticscholar.org/paper/0440009aac92717c00b66ce0cfa517f44294ede9",
+          "citation_count": 0
+        },
+        {
+          "id": "2597314f1467b41cf64420bc36ab77dfc5cae99b",
+          "title": "Genome-resolved and kinetic insights into microaerobic nitrification, partial denitrification, and anammox-associated nitrogen removal in IFAS biofilms.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Zi-Jun Meng",
+            "Juliet Johnston",
+            "K. Bian"
+          ],
+          "doi": "10.1016/j.watres.2026.127415",
+          "url": "https://www.semanticscholar.org/paper/2597314f1467b41cf64420bc36ab77dfc5cae99b",
+          "citation_count": 0
+        },
+        {
+          "id": "51617109adf3233e5ba0acd587a632b5db0e9896",
+          "title": "Slow-release carbon source of zoned in-situ fermentation for enhancing advanced nitrogen removal in anammox system: microbial structure enhancement and carbon-nitrogen synergistic mechanism.",
+          "year": 2026,
+          "journal": "Bioresource Technology",
+          "authors": [
+            "Qi-Yue Wang",
+            "Hao-Sen Yang",
+            "Meng-Jun Yuan"
+          ],
+          "doi": "10.1016/j.biortech.2026.136330",
+          "url": "https://www.semanticscholar.org/paper/51617109adf3233e5ba0acd587a632b5db0e9896",
+          "citation_count": 0
+        },
+        {
+          "id": "08389c13492a8304602fc9ed9f90d6875efbe0d6",
+          "title": "Anaerobic Oxidation of Methane Couples Sulfide Generation Promotes Mercury Sequestration in Gas Hydrate Sediments",
+          "year": 2026,
+          "journal": "Journal of Geophysical Research - Oceans",
+          "authors": [
+            "Yao-Yao Lv",
+            "Li-Xue Zhang",
+            "Na Cui"
+          ],
+          "doi": "10.1029/2026jc024897",
+          "url": "https://www.semanticscholar.org/paper/08389c13492a8304602fc9ed9f90d6875efbe0d6",
+          "citation_count": 0
+        },
+        {
+          "id": "7154f21f1c7c27b501b69d45b8b229e2fa17a0ce",
+          "title": "Global high rates of anaerobic methane oxidation at marine cold seeps recorded by isotope bonding in seep carbonates.",
+          "year": 2026,
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "authors": [
+            "S. Wieman",
+            "Wei-Fu Guo"
+          ],
+          "doi": "10.1073/pnas.2533639123",
+          "url": "https://www.semanticscholar.org/paper/7154f21f1c7c27b501b69d45b8b229e2fa17a0ce",
+          "citation_count": 1
+        }
+      ],
       "fields_of_study": [],
       "publication_types": [
         "JournalArticle"
@@ -1466,7 +1536,8 @@
         "sediment",
         "water"
       ],
-      "detail_enriched_at": "2026-12-24T01:30:59.087984+00:00"
+      "detail_enriched_at": "2026-12-24T01:30:59.087984+00:00",
+      "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00"
     },
     {
       "id": "ad9b696c44c484a5bc31f52f1c5588f5600e55f1",
@@ -1541,44 +1612,45 @@
       ],
       "similar_papers": [
         {
-          "id": "47c3be8f946f3687adcb694529bb3a4cecad1db3",
-          "title": "Microbial community variation in rhizosphere and bulk soil of\n Hippophae rhamnoides\n across plantation ages",
+          "id": "cef5aab24a24519238505df1df41733fdf15353c",
+          "title": "Contrasting drought responses of rhizospheric and endophytic bacterial communities reveal distinct ecological assembly patterns in date palm",
           "year": 2026,
-          "journal": "Journal of Plant Ecology",
+          "journal": "bioRxiv",
           "authors": [
-            "Ming-Wang Zhou",
-            "Zhen'an Yang",
-            "Meng-Wen Peng"
+            "M. Yaish",
+            "Aala M. Aljabri",
+            "Aslia Asif"
           ],
-          "doi": "10.1093/jpe/rtag257",
-          "url": "https://www.semanticscholar.org/paper/47c3be8f946f3687adcb694529bb3a4cecad1db3",
+          "doi": "10.64898/2026.12.13.773762",
+          "url": "https://www.semanticscholar.org/paper/cef5aab24a24519238505df1df41733fdf15353c",
           "citation_count": 0
         },
         {
-          "id": "f876f40a069068d219d4cbffff78f92a68055fb1",
-          "title": "Rhizosphere Microbiome Dynamics of BNI-Enriched Wheat Genotypes Across Contrasting Nitrogen Levels",
+          "id": "48534e934b672dd4c72b1b90e11d2e904512ba12",
+          "title": "Reduced diversity and distinct composition of soybean endo-root bacterial communities: a 16S rRNA amplicon survey in field and greenhouse settings",
           "year": 2026,
-          "journal": "Environments",
+          "journal": "Frontiers in Plant Science",
           "authors": [
-            "C. N. Mishra",
-            "Swati Sharma",
-            "Sabhyata"
+            "Duyoung Lee",
+            "Taeho Jeong",
+            "Hajin Seo"
           ],
-          "doi": "10.3390/environments13110597",
-          "url": "https://www.semanticscholar.org/paper/f876f40a069068d219d4cbffff78f92a68055fb1",
+          "doi": "10.3389/fpls.2026.2034221",
+          "url": "https://www.semanticscholar.org/paper/48534e934b672dd4c72b1b90e11d2e904512ba12",
           "citation_count": 0
         },
         {
-          "id": "af0c18bf4c1294c76fa9c06639556acc51399f84",
-          "title": "Impact of Azoxystrobin and\n Rhizoctonia solani\n on Soil and Rhizosphere Microbiomes of Table Beet in New York",
+          "id": "90d8dbd75f2bed9189c44cbddc77eba907554fdd",
+          "title": "Diversity and potential function of bacteria from soil and cowpea root nodules across two agroecological zones in Tharaka Nithi, Kenya",
           "year": 2026,
-          "journal": "PhytoFrontiers™",
+          "journal": "Journal of Applied Biology &amp; Biotechnology",
           "authors": [
-            "Eric Branch",
-            "S. Pethybridge"
+            "Youstina Nasr Salib Habashy",
+            "Stephen Mwangi Githiri",
+            "E. Njeru"
           ],
-          "doi": "10.1094/phytofr-12-25-0146-r",
-          "url": "https://www.semanticscholar.org/paper/af0c18bf4c1294c76fa9c06639556acc51399f84",
+          "doi": "10.7324/jabb.2026.323367",
+          "url": "https://www.semanticscholar.org/paper/90d8dbd75f2bed9189c44cbddc77eba907554fdd",
           "citation_count": 0
         },
         {
@@ -1596,17 +1668,17 @@
           "citation_count": 0
         },
         {
-          "id": "5855015a9ddc9d9bc1807f42f7a5ff6a2a4edc0e",
-          "title": "Ecological influences of soil and irrigation management on lettuce phyllosphere microbiomes",
+          "id": "6be829a3b88ebc0f7bc2571a09d56d81a3984c67",
+          "title": "Compartment-associated filtering and environmental gradients shape fungal communities in arid Artemisia species",
           "year": 2026,
-          "journal": "Frontiers in Public Health",
+          "journal": "bioRxiv",
           "authors": [
-            "Agnes Kilonzo-Nthenge",
-            "Maureen Nzomo",
-            "Michael Netherland"
+            "Rezaul Karim",
+            "Rachid Elfermi",
+            "Ghita Amechatte"
           ],
-          "doi": "10.3389/fpubh.2026.1858861",
-          "url": "https://www.semanticscholar.org/paper/5855015a9ddc9d9bc1807f42f7a5ff6a2a4edc0e",
+          "doi": "10.64898/2026.11.16.766971",
+          "url": "https://www.semanticscholar.org/paper/6be829a3b88ebc0f7bc2571a09d56d81a3984c67",
           "citation_count": 0
         }
       ],
@@ -1628,7 +1700,7 @@
         "soil",
         "water"
       ],
-      "edges_enriched_at": "2026-11-24T05:21:51.063433+00:00",
+      "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00",
       "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00"
     },
     {
@@ -2072,31 +2144,17 @@
           "citation_count": 0
         },
         {
-          "id": "b66affaeb73381dc7eedae1970ee2ed2e35011b5",
-          "title": "Plant litter promotes nitrate-sulfate co-removal in constructed wetlands: DOM dynamics and metagenomic insights into carbon, nitrogen, and sulfur transformations.",
+          "id": "5f0b9b96abca9c40f82d5461f0c75054beb7104f",
+          "title": "Genome-resolved insights into metabolic repertoires of seagrass rhizosphere microbiomes under contrasting environmental conditions.",
           "year": 2026,
-          "journal": "Journal of Environmental Management",
+          "journal": "Microbiology Research",
           "authors": [
-            "Xin-Xin Zhang",
-            "Chun-Hui Zhang",
-            "Bin Ji"
+            "Wei-Guo Zhou",
+            "Jiang-Xing Dong",
+            "Jia-Wei Chen"
           ],
-          "doi": "10.1016/j.jenvman.2026.131111",
-          "url": "https://www.semanticscholar.org/paper/b66affaeb73381dc7eedae1970ee2ed2e35011b5",
-          "citation_count": 0
-        },
-        {
-          "id": "9322cda3f398c212eff8fe40720dea5b7e2bba27",
-          "title": "Linking microbial community reassembly to multi-element metabolic potential across community and genome scales in rivers impacted by ion-adsorption rare earth mining.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Wang Shu",
-            "Peng Wang",
-            "J. Yang"
-          ],
-          "doi": "10.1016/j.watres.2026.127131",
-          "url": "https://www.semanticscholar.org/paper/9322cda3f398c212eff8fe40720dea5b7e2bba27",
+          "doi": "10.1016/j.micres.2026.128884",
+          "url": "https://www.semanticscholar.org/paper/5f0b9b96abca9c40f82d5461f0c75054beb7104f",
           "citation_count": 0
         },
         {
@@ -2111,6 +2169,20 @@
           ],
           "doi": "10.1016/j.envres.2026.126159",
           "url": "https://www.semanticscholar.org/paper/e5aad859932f6e53bf080518f802a0898f3395fe",
+          "citation_count": 0
+        },
+        {
+          "id": "ab0d9a3ae20667c356ac6aef2eb2c279e4e923fe",
+          "title": "Seasonal thermal dynamics shape microbially mediated nitrogen cycling in a subtropical stratified reservoir.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Si-Ya Wang",
+            "Xu-Ming Xu",
+            "Jia-Wen Wang"
+          ],
+          "doi": "10.1016/j.watres.2026.127386",
+          "url": "https://www.semanticscholar.org/paper/ab0d9a3ae20667c356ac6aef2eb2c279e4e923fe",
           "citation_count": 0
         },
         {
@@ -2146,7 +2218,7 @@
         "water"
       ],
       "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00",
-      "edges_enriched_at": "2026-11-24T05:21:51.063433+00:00"
+      "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00"
     },
     {
       "id": "9b884025b83b6be8f3e3941719c27dba114111fe",
@@ -2812,20 +2884,6 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "2be04eb9147b1c95323c65dae817952575f0f850",
-          "title": "Dual-parameter aeration control improves post-anoxic denitrification by limiting aerobic depletion of biomass-associated carbon pools.",
-          "year": 2026,
-          "journal": "Bioresource Technology",
-          "authors": [
-            "Lisan Yao",
-            "Bai-Shuo Shao",
-            "Ling-Yan Gu"
-          ],
-          "doi": "10.1016/j.biortech.2026.136019",
-          "url": "https://www.semanticscholar.org/paper/2be04eb9147b1c95323c65dae817952575f0f850",
-          "citation_count": 0
-        },
-        {
           "id": "28faa1a82f87bc52849fbc8ee713abbf846290c7",
           "title": "New mechanistic insights into aeration-driven utilization of extracellular organic matter as carbon reservoir for simultaneous nitrogen and phosphorus removal in mainstream partial nitritation/anammox.",
           "year": 2026,
@@ -2840,45 +2898,59 @@
           "citation_count": 0
         },
         {
-          "id": "8773568d1313af46899e5cf44bfdc50ecaf60835",
-          "title": "Elemental sulfur reinforces storage-driven denitrification through complementary electron supply and mitigates N₂O in carbon-limited wastewater.",
+          "id": "1a39ea23215b38857e9fa2824325fd4c12263e7d",
+          "title": "In-situ sludge fermentation drives a carbon-sulfur-nitrogen metabolic relay for simultaneous sulfate and nitrate removal.",
           "year": 2026,
           "journal": "Water Research",
           "authors": [
-            "Han-Bin Wang",
-            "Yong-Zhen Peng",
-            "Hong-Bin Weng"
+            "Wen-Zhuo Jiang",
+            "Wei Zeng",
+            "Zhao-Yang Bi"
           ],
-          "doi": "10.1016/j.watres.2026.127233",
-          "url": "https://www.semanticscholar.org/paper/8773568d1313af46899e5cf44bfdc50ecaf60835",
+          "doi": "10.1016/j.watres.2026.127508",
+          "url": "https://www.semanticscholar.org/paper/1a39ea23215b38857e9fa2824325fd4c12263e7d",
           "citation_count": 0
         },
         {
-          "id": "60f205a07d960d9b7f5baf716b0b85952f09b303",
-          "title": "Macro-scale oxygen pulsing engineers dynamic microbial niches and endogenous carbon cycling for energy-efficient nitrogen removal from low C/N high-strength wastewater.",
-          "year": 2026,
-          "journal": "Water Research",
-          "authors": [
-            "Zi-Jing An",
-            "Wen-Jie Ma",
-            "Yong-Bo Hou"
-          ],
-          "doi": "10.1016/j.watres.2026.127163",
-          "url": "https://www.semanticscholar.org/paper/60f205a07d960d9b7f5baf716b0b85952f09b303",
-          "citation_count": 0
-        },
-        {
-          "id": "4366e5b6e2a056c17e1ca21137f4837e1bced458",
-          "title": "Enhanced nitrogen removal from aquaculture wastewater by biochar-assisted algal-bacterial bioaugmentation using direct ammonium-oxidizing and heterotrophic nitrification-aerobic denitrifying bacterial consortium.",
+          "id": "61587ababdebaae2d3ee0349f8030e744cf502bf",
+          "title": "Starvation-Induced Transformation of extracellular polymeric substances and endogenous denitrification in an Anaerobic/Anoxic/Oxic moving bed biofilm reactor Treating low Carbon-to-Nitrogen wastewater.",
           "year": 2026,
           "journal": "Bioresource Technology",
           "authors": [
-            "Yu-Wei Mi",
-            "Lin-Na Xie",
-            "Qi-Xing Hu"
+            "Lin-Yi Wang",
+            "Dong-Bo Wang",
+            "Ying-Hao Qin"
           ],
-          "doi": "10.1016/j.biortech.2026.136062",
-          "url": "https://www.semanticscholar.org/paper/4366e5b6e2a056c17e1ca21137f4837e1bced458",
+          "doi": "10.1016/j.biortech.2026.136430",
+          "url": "https://www.semanticscholar.org/paper/61587ababdebaae2d3ee0349f8030e744cf502bf",
+          "citation_count": 0
+        },
+        {
+          "id": "3a63f8b83268776647899ddeff38690a438a4067",
+          "title": "Nano-Fe2O3 Enhances Carbon Utilization for Nitrogen Removal in Modified Basalt Fiber Bio-Nests.",
+          "year": 2026,
+          "journal": "Biotechnology and Bioengineering",
+          "authors": [
+            "Xiang-Tong Zhou",
+            "Meng Xiao",
+            "Chao-Lin Quan"
+          ],
+          "doi": "10.1002/bit.70449",
+          "url": "https://www.semanticscholar.org/paper/3a63f8b83268776647899ddeff38690a438a4067",
+          "citation_count": 0
+        },
+        {
+          "id": "de194fe60979a0e8e11c9aa0d601c2b3bcc02b24",
+          "title": "Optimizing light/dark cycle drives microbial synergy and cofactor metabolism in filamentous algae-anammox granules for zero‑aeration nitrogen removal.",
+          "year": 2026,
+          "journal": "Bioresource Technology",
+          "authors": [
+            "Cui-Zhong Chen",
+            "Jin Wang",
+            "Hui-Min Fu"
+          ],
+          "doi": "10.1016/j.biortech.2026.136194",
+          "url": "https://www.semanticscholar.org/paper/de194fe60979a0e8e11c9aa0d601c2b3bcc02b24",
           "citation_count": 0
         }
       ],
@@ -2899,7 +2971,7 @@
         "water"
       ],
       "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00",
-      "edges_enriched_at": "2026-11-24T05:21:51.063433+00:00"
+      "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00"
     },
     {
       "id": "2bb7a3a80f451d2e82c47bcc3f5b29b69b7c38db",
@@ -3445,7 +3517,7 @@
       "url": "https://www.semanticscholar.org/paper/1f0300dcf1c66ba4c22c8e948af426c41248df3d",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/1f0300dcf1c66ba4c22c8e948af426c41248df3d",
       "pdf_url": "",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "reference_count": 38,
       "references": [],
@@ -8955,7 +9027,7 @@
       "url": "https://www.semanticscholar.org/paper/fb9d4c834ee41544533f6a2c5cf8ce325f3f4489",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/fb9d4c834ee41544533f6a2c5cf8ce325f3f4489",
       "pdf_url": "",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "reference_count": 81,
       "references": [],
@@ -10441,7 +10513,7 @@
       "url": "https://www.semanticscholar.org/paper/0d23f53ed26b35f929daa93a771c721d0af1bf05",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0d23f53ed26b35f929daa93a771c721d0af1bf05",
       "pdf_url": "",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "reference_count": 80,
       "references": [],
@@ -16889,7 +16961,7 @@
       "url": "https://www.semanticscholar.org/paper/d7dccfcb9d55cb0272163c4fca7b885bf4fce42f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d7dccfcb9d55cb0272163c4fca7b885bf4fce42f",
       "pdf_url": "",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "reference_count": 66,
       "references": [],
@@ -18482,7 +18554,7 @@
       "url": "https://www.semanticscholar.org/paper/5fe2bc458c2a4dfa6e2414db828f365890c85022",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/5fe2bc458c2a4dfa6e2414db828f365890c85022",
       "pdf_url": "https://www.mdpi.com/1424-2818/17/12/825/pdf?version=1764320455",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "reference_count": 41,
       "references": [
@@ -23303,7 +23375,7 @@
       "url": "https://www.semanticscholar.org/paper/0e95e944d7e6ba1fda387b04c967201929b91cf5",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/0e95e944d7e6ba1fda387b04c967201929b91cf5",
       "pdf_url": "",
-      "citation_count": 15,
+      "citation_count": 17,
       "influential_citation_count": 0,
       "reference_count": 109,
       "references": [],
@@ -28196,7 +28268,7 @@
       "url": "https://www.semanticscholar.org/paper/2abe620a4d2d2cf9eab3104677a0677341df16df",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/2abe620a4d2d2cf9eab3104677a0677341df16df",
       "pdf_url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-024-01952-4",
-      "citation_count": 56,
+      "citation_count": 57,
       "influential_citation_count": 0,
       "reference_count": 72,
       "references": [
@@ -28539,7 +28611,7 @@
       "url": "https://www.semanticscholar.org/paper/eac05f268c8cf1e624b2d86024df064bba9accaa",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/eac05f268c8cf1e624b2d86024df064bba9accaa",
       "pdf_url": "https://orbi.uliege.be/bitstream/2268/327696/1/SOTE5399-main.pdf",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "reference_count": 69,
       "references": [],
@@ -37970,7 +38042,7 @@
       "url": "https://www.semanticscholar.org/paper/3082ad83e4931fb631ea48facee04153f60a1a60",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3082ad83e4931fb631ea48facee04153f60a1a60",
       "pdf_url": "https://doi.org/10.3389/fmicb.2023.1205088",
-      "citation_count": 39,
+      "citation_count": 40,
       "influential_citation_count": 1,
       "reference_count": 77,
       "references": [
@@ -40482,7 +40554,7 @@
       "url": "https://www.semanticscholar.org/paper/8efd6941e50af76a73b74d88d87ae56de4a2170c",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/8efd6941e50af76a73b74d88d87ae56de4a2170c",
       "pdf_url": "",
-      "citation_count": 208,
+      "citation_count": 209,
       "influential_citation_count": 3,
       "reference_count": 68,
       "references": [],
@@ -46107,7 +46179,7 @@
       "url": "https://www.semanticscholar.org/paper/ad79c7d42cee4f4ad346e223f835aa6364980c8b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/ad79c7d42cee4f4ad346e223f835aa6364980c8b",
       "pdf_url": "",
-      "citation_count": 65,
+      "citation_count": 66,
       "influential_citation_count": 1,
       "reference_count": 71,
       "references": [],
@@ -47189,6 +47261,48 @@
       ],
       "similar_papers": [
         {
+          "id": "c711eb9151ea72830e1669078e57fde60ed60e77",
+          "title": "Soil N2O Emissions and Functional Genes in Response to Nitrogen Fertilizer Under Plastic Greenhouse Cultivation Systems",
+          "year": 2026,
+          "journal": "Atmosphere",
+          "authors": [
+            "Di Wu",
+            "Xiao-Ping Chen",
+            "Xing-Yu Zhang"
+          ],
+          "doi": "10.3390/atmos17121275",
+          "url": "https://www.semanticscholar.org/paper/c711eb9151ea72830e1669078e57fde60ed60e77",
+          "citation_count": 0
+        },
+        {
+          "id": "ffe3ee05fca34275973d59575d0fffbf86b9ac7b",
+          "title": "Zn-modified biochar coupled with biological nitrification inhibitors mitigates nitrous oxide emissions from alkaline soil through modulation of ammonia-oxidizing microorganisms.",
+          "year": 2026,
+          "journal": "Journal of Environmental Management",
+          "authors": [
+            "Ume Laila",
+            "Yu Zeng",
+            "Che Tan"
+          ],
+          "doi": "10.1016/j.jenvman.2026.131238",
+          "url": "https://www.semanticscholar.org/paper/ffe3ee05fca34275973d59575d0fffbf86b9ac7b",
+          "citation_count": 0
+        },
+        {
+          "id": "bd53262bd3e1d53ac3df8298a2f80962e859d8dd",
+          "title": "Long-Term Fertilization Management Shapes Post-Fertilization N2O Emissions and N-Cycling Gene Dynamics in an Acidic Subtropical Vegetable Soil",
+          "year": 2026,
+          "journal": "Biology",
+          "authors": [
+            "Zhao-Ying Song",
+            "Mohammad Jawad Alami",
+            "Bing Gao"
+          ],
+          "doi": "10.3390/biology15242300",
+          "url": "https://www.semanticscholar.org/paper/bd53262bd3e1d53ac3df8298a2f80962e859d8dd",
+          "citation_count": 0
+        },
+        {
           "id": "4b21d8c4972b0a9e4cfd92fb0804810f9beba371",
           "title": "Effects of Ferric Nitrate-Modified Biochar on N2O Emissions from an Acidic Moso Bamboo Forest Soil",
           "year": 2026,
@@ -47202,59 +47316,17 @@
           "citation_count": 0
         },
         {
-          "id": "d0dbc5216c8fef7cb2d737479bc04c6f48ca1e6b",
-          "title": "Nitrogen addition alters soil microbial community structure and decrease nitrogen cycling gene abundance in acidic macadamia orchard soils",
+          "id": "24f92b480ca3da7697bf0ace5da29b964a2a5305",
+          "title": "Improved maize growth is more important for maize N recovery efficiency than reduced N leaching loss in China: 15N-labeled soil column experiments with eight soils",
           "year": 2026,
-          "journal": "Frontiers in Microbiology",
+          "journal": "Journal of Soils and Sediments",
           "authors": [
-            "Lin-Yu Qu",
-            "Ting-Hong Ye",
-            "Xi-Yong He"
+            "Xun Xiao",
+            "Yue-Kai Wang",
+            "Kai-Li Qiu"
           ],
-          "doi": "10.3389/fmicb.2026.1878175",
-          "url": "https://www.semanticscholar.org/paper/d0dbc5216c8fef7cb2d737479bc04c6f48ca1e6b",
-          "citation_count": 0
-        },
-        {
-          "id": "f7dcf7de260dcd73934d35831db3916d3a9db4c1",
-          "title": "Microbial mechanisms underlying the shift of net global warming potential in a maize field under organic amendments",
-          "year": 2026,
-          "journal": "Frontiers in Microbiology",
-          "authors": [
-            "Dai-Jia Fan",
-            "Wen-Tao Xue",
-            "Ling Zhang"
-          ],
-          "doi": "10.3389/fmicb.2026.1966738",
-          "url": "https://www.semanticscholar.org/paper/f7dcf7de260dcd73934d35831db3916d3a9db4c1",
-          "citation_count": 0
-        },
-        {
-          "id": "be78e67c46a50583c92cc960eea15a7c102186e6",
-          "title": "Short-Term Simulated NH4+/NO3− Inputs Reorganize Soil Microbial Communities and Modify N-Cycling Functional Potential in Temperate Forests",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Yun-Zhe Hu",
-            "Shu-lan Cheng",
-            "Hua-Jun Fang"
-          ],
-          "doi": "10.3390/microorganisms14102323",
-          "url": "https://www.semanticscholar.org/paper/be78e67c46a50583c92cc960eea15a7c102186e6",
-          "citation_count": 0
-        },
-        {
-          "id": "b322b1a0584ced13565e66eea13905e98ff7896a",
-          "title": "Nitrogen addition regulates post-drought N2O emissions by reshaping the resilience of canonical and complete ammonia oxidizers in subtropical red soil.",
-          "year": 2026,
-          "journal": "Environmental Research",
-          "authors": [
-            "Zhen Liang",
-            "Shuo-Shuo Wu",
-            "Yue-Han Zhu"
-          ],
-          "doi": "10.1016/j.envres.2026.125784",
-          "url": "https://www.semanticscholar.org/paper/b322b1a0584ced13565e66eea13905e98ff7896a",
+          "doi": "10.1007/s11368-026-04614-0",
+          "url": "https://www.semanticscholar.org/paper/24f92b480ca3da7697bf0ace5da29b964a2a5305",
           "citation_count": 0
         }
       ],
@@ -47274,7 +47346,7 @@
         "soil"
       ],
       "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00",
-      "edges_enriched_at": "2026-11-24T05:21:51.063433+00:00"
+      "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00"
     },
     {
       "id": "fe05f16b4a1be18324b70d58691093f23c14f050",
@@ -47421,7 +47493,7 @@
       "url": "https://www.semanticscholar.org/paper/f2f427209626c1db1d7d10974228714b0e54d19f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f2f427209626c1db1d7d10974228714b0e54d19f",
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0160412021001471/pdf",
-      "citation_count": 207,
+      "citation_count": 208,
       "influential_citation_count": 6,
       "reference_count": 64,
       "references": [
@@ -47583,7 +47655,7 @@
       "url": "https://www.semanticscholar.org/paper/46c3c2571948f81631e23bc221c901d5f57ab135",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/46c3c2571948f81631e23bc221c901d5f57ab135",
       "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0038071721000985",
-      "citation_count": 82,
+      "citation_count": 83,
       "influential_citation_count": 0,
       "reference_count": 72,
       "references": [],
@@ -48990,7 +49062,7 @@
       "url": "https://www.semanticscholar.org/paper/a8ae4f1fb61d2b0eb93ce63da783935342ef9447",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/a8ae4f1fb61d2b0eb93ce63da783935342ef9447",
       "pdf_url": "",
-      "citation_count": 61,
+      "citation_count": 62,
       "influential_citation_count": 4,
       "reference_count": 51,
       "references": [],
@@ -50130,7 +50202,7 @@
       "url": "https://www.semanticscholar.org/paper/da105134328325f911f362c9db411eab412dc33d",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/da105134328325f911f362c9db411eab412dc33d",
       "pdf_url": "",
-      "citation_count": 158,
+      "citation_count": 159,
       "influential_citation_count": 4,
       "reference_count": 70,
       "references": [],
@@ -53993,7 +54065,7 @@
       "url": "https://www.semanticscholar.org/paper/d6b90efe36228772bf71f73b77a86324d19ee18b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d6b90efe36228772bf71f73b77a86324d19ee18b",
       "pdf_url": "",
-      "citation_count": 32,
+      "citation_count": 33,
       "influential_citation_count": 0,
       "reference_count": 42,
       "references": [],
