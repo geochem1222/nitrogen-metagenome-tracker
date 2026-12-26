@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:24:33.790765+00:00",
+  "updated_at": "2026-12-26T01:15:20.100477+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -1701,7 +1701,7 @@
         "water"
       ],
       "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00",
-      "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00"
+      "detail_enriched_at": "2026-12-26T01:14:48.781911+00:00"
     },
     {
       "id": "5b9dbdc879e09e972510a8bf92e4623425b58919",
@@ -2217,7 +2217,7 @@
         "sediment",
         "water"
       ],
-      "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00",
+      "detail_enriched_at": "2026-12-26T01:14:48.781911+00:00",
       "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00"
     },
     {
@@ -2970,7 +2970,7 @@
         "nitrogen",
         "water"
       ],
-      "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00",
+      "detail_enriched_at": "2026-12-26T01:14:48.781911+00:00",
       "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00"
     },
     {
@@ -6227,45 +6227,6 @@
       "edges_enriched_at": "2026-12-11T10:58:54.505246+00:00"
     },
     {
-      "id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
-      "semantic_scholar_id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
-      "source": "Semantic Scholar",
-      "pmid": "",
-      "doi": "10.1016/j.pedsph.2026.09.008",
-      "title": "Microbial metagenomics of nitrogen cycle in the eutrophic lake Kasumigaura (Kitaura) sediments under summer hypoxic conditions",
-      "authors": [
-        "Takeshi Shoda",
-        "Miku Hayakawa",
-        "R. Nakazato",
-        "T. Nishizawa"
-      ],
-      "journal": "Pedosphere",
-      "publication_date": "2026-09-01",
-      "abstract": "",
-      "url": "https://www.semanticscholar.org/paper/38a351d37a00a39831f2e5a27b0afa2c38d66b50",
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/38a351d37a00a39831f2e5a27b0afa2c38d66b50",
-      "pdf_url": "",
-      "citation_count": 0,
-      "influential_citation_count": 0,
-      "reference_count": 59,
-      "references": [],
-      "similar_papers": [],
-      "fields_of_study": [],
-      "publication_types": [
-        "JournalArticle"
-      ],
-      "tldr": "",
-      "metrics_source": "Semantic Scholar",
-      "tags": [
-        "metagenome",
-        "nitrogen",
-        "sediment",
-        "water"
-      ],
-      "detail_enriched_at": "2026-11-29T02:07:06.219720+00:00",
-      "edges_enriched_at": "2026-11-29T02:07:27.049150+00:00"
-    },
-    {
       "id": "c43b98c543d6791fc085323e35785ad124d7c947",
       "semantic_scholar_id": "c43b98c543d6791fc085323e35785ad124d7c947",
       "source": "Semantic Scholar",
@@ -6381,6 +6342,45 @@
       ],
       "detail_enriched_at": "2026-12-19T00:32:19.940859+00:00",
       "edges_enriched_at": "2026-12-19T00:32:20.567186+00:00"
+    },
+    {
+      "id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
+      "semantic_scholar_id": "38a351d37a00a39831f2e5a27b0afa2c38d66b50",
+      "source": "Semantic Scholar",
+      "pmid": "",
+      "doi": "10.1016/j.pedsph.2026.09.008",
+      "title": "Microbial metagenomics of nitrogen cycle in the eutrophic lake Kasumigaura (Kitaura) sediments under summer hypoxic conditions",
+      "authors": [
+        "Takeshi Shoda",
+        "Miku Hayakawa",
+        "R. Nakazato",
+        "T. Nishizawa"
+      ],
+      "journal": "Pedosphere",
+      "publication_date": "2026-09-01",
+      "abstract": "",
+      "url": "https://www.semanticscholar.org/paper/38a351d37a00a39831f2e5a27b0afa2c38d66b50",
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/38a351d37a00a39831f2e5a27b0afa2c38d66b50",
+      "pdf_url": "",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "reference_count": 59,
+      "references": [],
+      "similar_papers": [],
+      "fields_of_study": [],
+      "publication_types": [
+        "JournalArticle"
+      ],
+      "tldr": "",
+      "metrics_source": "Semantic Scholar",
+      "tags": [
+        "metagenome",
+        "nitrogen",
+        "sediment",
+        "water"
+      ],
+      "detail_enriched_at": "2026-11-29T02:07:06.219720+00:00",
+      "edges_enriched_at": "2026-11-29T02:07:27.049150+00:00"
     },
     {
       "id": "b40feb38ac7c1140c133ef434cf1423ea8e6cece",
@@ -15291,6 +15291,19 @@
       ],
       "similar_papers": [
         {
+          "id": "a4d6a729b24d26e27a63bf99414e14ff565f3239",
+          "title": "Whole-soil microbial inoculation accelerates post-fire soil recovery in a mixed conifer forest",
+          "year": 2026,
+          "journal": "The ISME Journal",
+          "authors": [
+            "Elliot L. Weiss",
+            "J. Banfield"
+          ],
+          "doi": "10.1093/ismejo/wrag277",
+          "url": "https://www.semanticscholar.org/paper/a4d6a729b24d26e27a63bf99414e14ff565f3239",
+          "citation_count": 0
+        },
+        {
           "id": "a7f2875a4bc2d8d93f69fc3288f38e0a685ece74",
           "title": "Microbially mediated soil carbon and nitrogen cycling after prescribed pile burning",
           "year": 2026,
@@ -15305,31 +15318,17 @@
           "citation_count": 0
         },
         {
-          "id": "8e19a10e3b30ea07c311f034c935ecffb3c91fef",
-          "title": "Soil Microbial Community Patterns after a Large Forest Fire in Temperate Central Europe",
+          "id": "8ecce4c5f2f34a3562f96f92248b3272334f39a8",
+          "title": "Post-fire soil viral communities follow trait-based recovery trajectories with consequences for nitrogen cycling",
           "year": 2026,
-          "journal": "Ecosystems",
+          "journal": "bioRxiv",
           "authors": [
-            "V. Lanta",
-            "A. Ruka",
-            "P. Kohout"
+            "Luke S. Hillary",
+            "B. B. Zhilik",
+            "K. Czapla"
           ],
-          "doi": "10.1007/s10021-026-01121-8",
-          "url": "https://www.semanticscholar.org/paper/8e19a10e3b30ea07c311f034c935ecffb3c91fef",
-          "citation_count": 0
-        },
-        {
-          "id": "be78e67c46a50583c92cc960eea15a7c102186e6",
-          "title": "Short-Term Simulated NH4+/NO3− Inputs Reorganize Soil Microbial Communities and Modify N-Cycling Functional Potential in Temperate Forests",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Yun-Zhe Hu",
-            "Shu-lan Cheng",
-            "Hua-Jun Fang"
-          ],
-          "doi": "10.3390/microorganisms14102323",
-          "url": "https://www.semanticscholar.org/paper/be78e67c46a50583c92cc960eea15a7c102186e6",
+          "doi": "10.64898/2026.11.29.770030",
+          "url": "https://www.semanticscholar.org/paper/8ecce4c5f2f34a3562f96f92248b3272334f39a8",
           "citation_count": 0
         },
         {
@@ -15347,17 +15346,17 @@
           "citation_count": 0
         },
         {
-          "id": "c5874d54853104fa1589289fb8c5e6f6848f7978",
-          "title": "Divergent successional responses and environmental drivers of soil bacterial and fungal communities in subalpine forests of the Eastern Qilian Mountains",
+          "id": "fc09592396b6192f2ea26babfce30096ace343e5",
+          "title": "Burn intensity regulates post-fire effects on soil N2O emissions: A grassland soil pyrocosm study",
           "year": 2026,
-          "journal": "Frontiers in Microbiology",
+          "journal": "bioRxiv",
           "authors": [
-            "Zheng-Ni Chen",
-            "Wen-Zheng Zong",
-            "Lei Ling"
+            "K. Czapla",
+            "Elizah Z. Stephens",
+            "Alexander H. Krichels"
           ],
-          "doi": "10.3389/fmicb.2026.1968766",
-          "url": "https://www.semanticscholar.org/paper/c5874d54853104fa1589289fb8c5e6f6848f7978",
+          "doi": "10.64898/2026.10.27.761429",
+          "url": "https://www.semanticscholar.org/paper/fc09592396b6192f2ea26babfce30096ace343e5",
           "citation_count": 0
         }
       ],
@@ -15381,7 +15380,7 @@
         "urban"
       ],
       "detail_enriched_at": "2026-12-24T01:30:59.087984+00:00",
-      "edges_enriched_at": "2026-11-25T04:16:31.953847+00:00"
+      "edges_enriched_at": "2026-12-26T01:14:49.453330+00:00"
     },
     {
       "id": "00a648e1ba906b4d4e00bceada9268b5c79dbffe",
@@ -16846,7 +16845,7 @@
       "url": "https://www.semanticscholar.org/paper/f77bba242c96c6452f4d04e06f36e8905a07aeff",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f77bba242c96c6452f4d04e06f36e8905a07aeff",
       "pdf_url": "",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "reference_count": 60,
       "references": [],
@@ -18315,7 +18314,7 @@
       "url": "https://www.semanticscholar.org/paper/81cc54a3fdc89de0d52bfea45548d82d1fc020bb",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/81cc54a3fdc89de0d52bfea45548d82d1fc020bb",
       "pdf_url": "https://hdl.handle.net/10072/440764",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "reference_count": 68,
       "references": [],
@@ -19121,7 +19120,7 @@
       "url": "https://www.semanticscholar.org/paper/9d34e68f8823081293cdb89ff03e43230ec3a801",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9d34e68f8823081293cdb89ff03e43230ec3a801",
       "pdf_url": "",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "reference_count": 78,
       "references": [],
@@ -25951,7 +25950,7 @@
       "url": "https://www.semanticscholar.org/paper/3a9df04504c2f423f9694c0297bb89d6609a1e47",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/3a9df04504c2f423f9694c0297bb89d6609a1e47",
       "pdf_url": "",
-      "citation_count": 38,
+      "citation_count": 39,
       "influential_citation_count": 1,
       "reference_count": 57,
       "references": [],
@@ -26305,7 +26304,7 @@
       "url": "https://www.semanticscholar.org/paper/cabe386806f906693fdabb7951513cbf91557348",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/cabe386806f906693fdabb7951513cbf91557348",
       "pdf_url": "",
-      "citation_count": 80,
+      "citation_count": 81,
       "influential_citation_count": 2,
       "reference_count": 63,
       "references": [],
@@ -35192,7 +35191,7 @@
       "url": "https://www.semanticscholar.org/paper/c195ff6be2b6f4a4657953374b0dda2218d0cb35",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/c195ff6be2b6f4a4657953374b0dda2218d0cb35",
       "pdf_url": "https://academic.oup.com/ismecommun/article-pdf/4/1/ycae110/59757812/ycae110.pdf",
-      "citation_count": 21,
+      "citation_count": 22,
       "influential_citation_count": 0,
       "reference_count": 69,
       "references": [
@@ -40276,7 +40275,7 @@
       "url": "https://www.semanticscholar.org/paper/d413a7883886e2a143674ac55d810285dfcf9c0f",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/d413a7883886e2a143674ac55d810285dfcf9c0f",
       "pdf_url": "https://www.nature.com/articles/s43247-023-00718-4.pdf",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 1,
       "reference_count": 87,
       "references": [
@@ -47193,7 +47192,7 @@
       "title": "The effects of soil incorporation depth of Biodiesel Co-Product (BCP) additions on N leaching losses and on genes involved in soil nitrogen cycling in an acidic Chinese tea soil",
       "authors": [
         "Qunli Shen",
-        "Jiuwei Song",
+        "Jiu-Wei Song",
         "Kaile Zhang",
         "P. Voroney",
         "Jiangye Li",
@@ -47345,7 +47344,7 @@
         "nitrogen_fixation",
         "soil"
       ],
-      "detail_enriched_at": "2026-11-25T04:16:31.067106+00:00",
+      "detail_enriched_at": "2026-12-26T01:14:48.781911+00:00",
       "edges_enriched_at": "2026-12-25T01:24:07.126096+00:00"
     },
     {
@@ -49868,7 +49867,7 @@
       "url": "https://www.semanticscholar.org/paper/f9e4fc283ab824e06d5bebb2c3a1e62d2f8c5122",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f9e4fc283ab824e06d5bebb2c3a1e62d2f8c5122",
       "pdf_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2020.560942/pdf",
-      "citation_count": 13,
+      "citation_count": 14,
       "influential_citation_count": 1,
       "reference_count": 50,
       "references": [
@@ -51441,7 +51440,7 @@
       "doi": "10.1128/AEM.00546-21",
       "title": "Metagenomic Characterization of Soil Microbial Communities in the Luquillo Experimental Forest (Puerto Rico) and Implications for Nitrogen Cycling",
       "authors": [
-        "S. Karthikeyan",
+        "Smruthi Karthikeyan",
         "L. Orellana",
         "E. Johnston",
         "J. Hatt",
@@ -52657,7 +52656,7 @@
       "url": "https://www.semanticscholar.org/paper/f12b7564d448ec8d25fec68f23c7121fa3327cb1",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/f12b7564d448ec8d25fec68f23c7121fa3327cb1",
       "pdf_url": "https://aslopubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lno.11356",
-      "citation_count": 81,
+      "citation_count": 82,
       "influential_citation_count": 1,
       "reference_count": 92,
       "references": [
@@ -55096,7 +55095,7 @@
       "url": "https://www.semanticscholar.org/paper/e1aa367a4f8a5c2830dfcf684c545a0fe5804eac",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/e1aa367a4f8a5c2830dfcf684c545a0fe5804eac",
       "pdf_url": "https://www.nature.com/articles/s41598-018-23032-y.pdf",
-      "citation_count": 92,
+      "citation_count": 93,
       "influential_citation_count": 2,
       "reference_count": 108,
       "references": [
@@ -55599,7 +55598,7 @@
       "url": "https://www.semanticscholar.org/paper/514612bd1093cceb16e08e0fd014c34b4b6f0f12",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/514612bd1093cceb16e08e0fd014c34b4b6f0f12",
       "pdf_url": "http://microbiology.publish.csiro.au/?act=view_file&file_id=MA18007",
-      "citation_count": 19,
+      "citation_count": 20,
       "influential_citation_count": 0,
       "reference_count": 23,
       "references": [],
