@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:57:08.439356+00:00",
+  "updated_at": "2027-01-02T02:00:58.964931+00:00",
   "sources": [
     "Semantic Scholar"
   ],
@@ -981,7 +981,7 @@
       "source": "Semantic Scholar",
       "pmid": "43255749",
       "doi": "10.3389/fmicb.2026.2012748",
-      "title": "Elevational variation in soil microbial traits and functional genes involved in carbon, nitrogen, and phosphorus cycling in montane Betula platyphylla forests.",
+      "title": "Elevational variation in soil microbial traits and functional genes involved in carbon, nitrogen, and phosphorus cycling in montane Betula platyphylla forests",
       "authors": [
         "Xue-Ting Wu",
         "Long-Fei Hao",
@@ -994,7 +994,7 @@
       ],
       "journal": "Frontiers in Microbiology",
       "publication_date": "2026-12-15",
-      "abstract": "Introduction\nElevational patterns in nutrient cycling gene abundance and their associations with microbial communities and resource limitation can inform assessments of how nutrient cycling in semiarid montane forests responds to climate change.\n\n\nMethods\nWe sampled Betula platyphylla forest soils at low (1,225 ± 50 m), middle (1,375 ± 50 m), and high (1,525 ± 50 m) elevations in Han Mountain National Nature Reserve, Inner Mongolia. We combined metagenomic sequencing, ecoenzymatic stoichiometry, and multivariate analyses to compare carbon (C), nitrogen (N), and phosphorus (P) cycling gene abundances across elevations and examine their associations with microbial community composition and indicators of resource limitation.\n\n\nResults\nSoil pH and soil water content (SWC) decreased with elevation, whereas total soil P (TP) increased. Soil variables explained more variation in bacterial than fungal community composition (adjusted R 2 = 0.41 vs. 0.19). With increasing elevation, vector angle (VA) decreased (54.28° to 47.96°) and vector length (VL) increased (0.26 to 0.39), consistent with weaker relative microbial P limitation and stronger relative C limitation. At mid-elevation, microbial C use efficiency (CUE) was highest (0.50), N use efficiency (NUE) was lowest (0.11), and most nutrient-cycling genes were least abundant. The C-cycling gene tktA increased in abundance with elevation. The N-cycling gene nrfA and P-cycling gene ugpC were most abundant at low and high elevations, respectively. In Mantel tests, CUE, VA, and NUE each correlated with genes from every cycle, whereas microbial biomass P (MBP) correlated primarily with P-cycling genes. Only bacterial community composition showed significant negative direct associations with gene abundance across all three path models (Benjamini-Hochberg [BH]-adjusted P < 0.001). Its standardized total effects for C (-0.89), N (-0.83), and P (-0.94) were largest in magnitude. Significant co-occurrence network associations increased in number with elevation. Associations of Verrucomicrobiota and Acidobacteriota with functional genes were predominantly negative. At high elevation, all significant Pseudomonadota-gene associations were positive (BH-adjusted P < 0.05).\n\n\nDiscussion\nHigher TP coincided with weaker relative microbial P limitation at higher elevations. The three gene groups showed distinct elevational patterns, and all were associated with bacterial community composition. Microbial community composition and resource demand can inform assessments of nutrient cycling under climate change.",
+      "abstract": "Introduction Elevational patterns in nutrient cycling gene abundance and their associations with microbial communities and resource limitation can inform assessments of how nutrient cycling in semiarid montane forests responds to climate change. Methods We sampled Betula platyphylla forest soils at low (1,225 ± 50 m), middle (1,375 ± 50 m), and high (1,525 ± 50 m) elevations in Han Mountain National Nature Reserve, Inner Mongolia. We combined metagenomic sequencing, ecoenzymatic stoichiometry, and multivariate analyses to compare carbon (C), nitrogen (N), and phosphorus (P) cycling gene abundances across elevations and examine their associations with microbial community composition and indicators of resource limitation. Results Soil pH and soil water content (SWC) decreased with elevation, whereas total soil P (TP) increased. Soil variables explained more variation in bacterial than fungal community composition (adjusted R2 = 0.41 vs. 0.19). With increasing elevation, vector angle (VA) decreased (54.28° to 47.96°) and vector length (VL) increased (0.26 to 0.39), consistent with weaker relative microbial P limitation and stronger relative C limitation. At mid-elevation, microbial C use efficiency (CUE) was highest (0.50), N use efficiency (NUE) was lowest (0.11), and most nutrient-cycling genes were least abundant. The C-cycling gene tktA increased in abundance with elevation. The N-cycling gene nrfA and P-cycling gene ugpC were most abundant at low and high elevations, respectively. In Mantel tests, CUE, VA, and NUE each correlated with genes from every cycle, whereas microbial biomass P (MBP) correlated primarily with P-cycling genes. Only bacterial community composition showed significant negative direct associations with gene abundance across all three path models (Benjamini–Hochberg [BH]-adjusted P < 0.001). Its standardized total effects for C (−0.89), N (−0.83), and P (−0.94) were largest in magnitude. Significant co-occurrence network associations increased in number with elevation. Associations of Verrucomicrobiota and Acidobacteriota with functional genes were predominantly negative. At high elevation, all significant Pseudomonadota–gene associations were positive (BH-adjusted P < 0.05). Discussion Higher TP coincided with weaker relative microbial P limitation at higher elevations. The three gene groups showed distinct elevational patterns, and all were associated with bacterial community composition. Microbial community composition and resource demand can inform assessments of nutrient cycling under climate change.",
       "url": "https://www.semanticscholar.org/paper/9138abe1e832356ef2185a66ccbb8544ee572b79",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/9138abe1e832356ef2185a66ccbb8544ee572b79",
       "pdf_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2012748/pdf",
@@ -3101,59 +3101,31 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "12d4537e9a61dcf5ae57dd9b9360734373fd398e",
-          "title": "Metagenomic insights into nitrogen-sulfur cycle and their coupling mechanisms in the East China Sea sediments.",
+          "id": "8c6eb899d8846f6afd5f6bec16fcbc5f570aeabb",
+          "title": "Mineral-microbe interactions in stratified dam reservoirs.",
           "year": 2026,
-          "journal": "Marine Pollution Bulletin",
+          "journal": "Journal of Environmental Management",
           "authors": [
-            "Qian-Ru Fu",
-            "Hao Dong",
-            "Yan Li"
+            "Su-Qin Wang",
+            "Wen-Long Zhang",
+            "Xiao-Xiao Li"
           ],
-          "doi": "10.1016/j.marpolbul.2026.120574",
-          "url": "https://www.semanticscholar.org/paper/12d4537e9a61dcf5ae57dd9b9360734373fd398e",
+          "doi": "10.1016/j.jenvman.2026.131404",
+          "url": "https://www.semanticscholar.org/paper/8c6eb899d8846f6afd5f6bec16fcbc5f570aeabb",
           "citation_count": 0
         },
         {
-          "id": "82c100b2ebc8c3a017cf836ed43cab60551b20f8",
-          "title": "Seasonal variation in the spatial distribution, community assembly, and associated factors of antibiotic resistance genes in tropical drinking water reservoirs of Hainan, China.",
-          "year": 2026,
-          "journal": "Journal of Hazardous Materials",
-          "authors": [
-            "Lu Huang",
-            "Bo Chen",
-            "Xiao-Jin Liu"
-          ],
-          "doi": "10.1016/j.jhazmat.2026.144123",
-          "url": "https://www.semanticscholar.org/paper/82c100b2ebc8c3a017cf836ed43cab60551b20f8",
-          "citation_count": 0
-        },
-        {
-          "id": "eddd1401bcd384295d4c43ae1d12320a9b0475e1",
-          "title": "Roots through time: dynamics of the rhizosphere microbiome and its nutrient-cycling potential in Zostera marina meadows with implications for microbiome-based restoration.",
+          "id": "504353622728ef9065436917ae94fce342699c48",
+          "title": "Monsoon-driven dynamics of viral community structure and auxiliary metabolic gene distribution in the Eastern Arabian Sea: A seasonal metagenomic perspective.",
           "year": 2026,
           "journal": "Marine Environmental Research",
           "authors": [
-            "Jie Sun",
-            "Xiang Zhao",
-            "Wen-Jie Yan"
+            "P. K. Shruthi",
+            "A. Parvathi",
+            "P. M. Muhammed Iqbal"
           ],
-          "doi": "10.1016/j.marenvres.2026.108529",
-          "url": "https://www.semanticscholar.org/paper/eddd1401bcd384295d4c43ae1d12320a9b0475e1",
-          "citation_count": 0
-        },
-        {
-          "id": "bd64a50d291c867d4f1edac03e68d5d9006468c5",
-          "title": "Intermittent cyanobacterial accumulation reshapes water column sulfur cycling and favors sulfur-oxidizing denitrifiers in freshwater lake mesocosms.",
-          "year": 2026,
-          "journal": "Ecotoxicology and Environmental Safety",
-          "authors": [
-            "Mo Chen",
-            "Zhuo Chen",
-            "Tian-Ran Ye"
-          ],
-          "doi": "10.1016/j.ecoenv.2026.120894",
-          "url": "https://www.semanticscholar.org/paper/bd64a50d291c867d4f1edac03e68d5d9006468c5",
+          "doi": "10.1016/j.marenvres.2026.108640",
+          "url": "https://www.semanticscholar.org/paper/504353622728ef9065436917ae94fce342699c48",
           "citation_count": 0
         },
         {
@@ -3168,6 +3140,34 @@
           ],
           "doi": "10.1016/j.envres.2026.126159",
           "url": "https://www.semanticscholar.org/paper/e5aad859932f6e53bf080518f802a0898f3395fe",
+          "citation_count": 0
+        },
+        {
+          "id": "76c6e896979e3466ce4bc6709182d5f886d74284",
+          "title": "Temporal and spatial distribution of functional nitrogen genes associated with thermal stratification in the subtropical reservoir",
+          "year": 2022,
+          "journal": "Research Square",
+          "authors": [
+            "Zhi-Hong Yang",
+            "Ming Yang",
+            "Chuan-Zhu Bai"
+          ],
+          "doi": "10.21203/rs.3.rs-1929642/v1",
+          "url": "https://www.semanticscholar.org/paper/76c6e896979e3466ce4bc6709182d5f886d74284",
+          "citation_count": 0
+        },
+        {
+          "id": "0440009aac92717c00b66ce0cfa517f44294ede9",
+          "title": "Microbially mediated groundwater ammonium dynamics across redox zonation: Hydrogeochemical and metabolic constraints.",
+          "year": 2026,
+          "journal": "Water Research",
+          "authors": [
+            "Shuai Shen",
+            "Yi-Lin Zhao",
+            "Ying-Xue Ma"
+          ],
+          "doi": "10.1016/j.watres.2026.127398",
+          "url": "https://www.semanticscholar.org/paper/0440009aac92717c00b66ce0cfa517f44294ede9",
           "citation_count": 0
         }
       ],
@@ -3187,8 +3187,8 @@
         "nitrogen",
         "water"
       ],
-      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
-      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
+      "detail_enriched_at": "2027-01-02T02:00:19.644279+00:00",
+      "edges_enriched_at": "2027-01-02T02:00:20.523193+00:00"
     },
     {
       "id": "94d9db5304ff5a92ba72ce566a8b3cdaaff981ae",
@@ -4612,17 +4612,45 @@
           "citation_count": 0
         },
         {
-          "id": "84019fd5b4c234cc2c63108b46b7a5447093bb21",
-          "title": "Nitrogen Supply and Host Genotype Shape Root-Zone Soil and Endosphere Bacterial Communities in Maize",
+          "id": "e652eac7804145ea7f4440e44e68f05aed85c818",
+          "title": "Effects of Fertilization Regimes on Soil Microbial Communities and the Genetic Potential for Microbial CO2 Fixation in Tea Plantations",
           "year": 2026,
-          "journal": "Phyton",
+          "journal": "Agronomy",
           "authors": [
-            "Yuan Ren",
-            "Qi-Jia Tian",
-            "Jin Zhang"
+            "Qi-Qi Jiang",
+            "Xian-Zhen Ou",
+            "Xin-Zheng Luo"
           ],
-          "doi": "10.32604/phyton.2026.090808",
-          "url": "https://www.semanticscholar.org/paper/84019fd5b4c234cc2c63108b46b7a5447093bb21",
+          "doi": "10.3390/agronomy16242574",
+          "url": "https://www.semanticscholar.org/paper/e652eac7804145ea7f4440e44e68f05aed85c818",
+          "citation_count": 0
+        },
+        {
+          "id": "a6ab474591e2a2580b102be0a8966cc541790ce7",
+          "title": "Contrasting decomposed organic amendments are associated with soil nutrient, maize root-metabolome, and rhizosphere bacterial shifts",
+          "year": 2026,
+          "journal": "Plant and Soil",
+          "authors": [
+            "Ya-Xin Liu",
+            "Jia-Qi Kang",
+            "Ying-Di Li"
+          ],
+          "doi": "10.1007/s11104-026-09484-6",
+          "url": "https://www.semanticscholar.org/paper/a6ab474591e2a2580b102be0a8966cc541790ce7",
+          "citation_count": 0
+        },
+        {
+          "id": "664dd3a9092ef63f8a7fc8a959e541d1700ac4d4",
+          "title": "Contrasting One-Season Responses of Soybean Yield and Rhizosphere Bacterial Communities to Tillage and Straw Management in a Salt-Affected Farmland in Southern Xinjiang",
+          "year": 2026,
+          "journal": "Agronomy",
+          "authors": [
+            "Bing-Bing Lei",
+            "Sun-Lei Ding",
+            "Rui Tian"
+          ],
+          "doi": "10.3390/agronomy16212247",
+          "url": "https://www.semanticscholar.org/paper/664dd3a9092ef63f8a7fc8a959e541d1700ac4d4",
           "citation_count": 0
         },
         {
@@ -4637,34 +4665,6 @@
           ],
           "doi": "10.3390/microorganisms14112584",
           "url": "https://www.semanticscholar.org/paper/1bb5ed4c3e2933953c90692a84dd97df0f2f28fe",
-          "citation_count": 0
-        },
-        {
-          "id": "c50b007495eec349210ce0b4303135c40ea109b7",
-          "title": "Rapeseed Biofumigation Combined with Biochar Mitigates Continuous-Cropping Obstacles in Chrysanthemum via Soil Improvement, Rhizosphere Microbial-Community Modification, and Wilt Disease Reduction",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Zhong Yao",
-            "Gao-Chuang Shi",
-            "Kai-Peng Xi"
-          ],
-          "doi": "10.3390/microorganisms14102383",
-          "url": "https://www.semanticscholar.org/paper/c50b007495eec349210ce0b4303135c40ea109b7",
-          "citation_count": 0
-        },
-        {
-          "id": "9402b72e80366dc7574eb3ff638312b2b20e59ac",
-          "title": "Arbuscular Mycorrhizal Fungi Inoculation Promotes Growth and Alleviates Fusarium tricinctum-Induced Growth Inhibition in Quercus variabilis Seedlings",
-          "year": 2026,
-          "journal": "Journal of Fungi",
-          "authors": [
-            "He-Yu Wang",
-            "Yu-Ying Che",
-            "Hui-Xin Liu"
-          ],
-          "doi": "10.3390/jof12100776",
-          "url": "https://www.semanticscholar.org/paper/9402b72e80366dc7574eb3ff638312b2b20e59ac",
           "citation_count": 0
         }
       ],
@@ -4684,7 +4684,7 @@
         "soil"
       ],
       "detail_enriched_at": "2026-12-31T01:45:34.413584+00:00",
-      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
+      "edges_enriched_at": "2027-01-02T02:00:20.523193+00:00"
     },
     {
       "id": "eb0e7d46d10d265a24eefc08026f4771dfcaad50",
@@ -6913,17 +6913,31 @@
       "references": [],
       "similar_papers": [
         {
-          "id": "c5874d54853104fa1589289fb8c5e6f6848f7978",
-          "title": "Divergent successional responses and environmental drivers of soil bacterial and fungal communities in subalpine forests of the Eastern Qilian Mountains",
-          "year": 2026,
-          "journal": "Frontiers in Microbiology",
+          "id": "e8c072f7875437bdcbe142a09ade47f08d77160e",
+          "title": "Consistent responses in soil microbial community structure and assembly to nitrogen addition at different successional stages in a salt marsh",
+          "year": 2025,
+          "journal": "",
           "authors": [
-            "Zheng-Ni Chen",
-            "Wen-Zheng Zong",
-            "Lei Ling"
+            "Lu-Yu Qi",
+            "Lu-Yao Gong",
+            "Chen-Yu Jiang"
           ],
-          "doi": "10.3389/fmicb.2026.1968766",
-          "url": "https://www.semanticscholar.org/paper/c5874d54853104fa1589289fb8c5e6f6848f7978",
+          "doi": "10.22541/au.175269079.95601110/v1",
+          "url": "https://www.semanticscholar.org/paper/e8c072f7875437bdcbe142a09ade47f08d77160e",
+          "citation_count": 0
+        },
+        {
+          "id": "3ea08e4413e11abdc125b027751ab44f556823fc",
+          "title": "Urbanization and edge effects alter the composition and co-occurrence networks of functional genes involved in soil carbon and nitrogen cycling in karst urban remnant mountains",
+          "year": 2026,
+          "journal": "Plant and Soil",
+          "authors": [
+            "Xin-Tong Chen",
+            "Yu Bao",
+            "Xun Lin"
+          ],
+          "doi": "10.1007/s11104-026-09419-1",
+          "url": "https://www.semanticscholar.org/paper/3ea08e4413e11abdc125b027751ab44f556823fc",
           "citation_count": 0
         },
         {
@@ -6941,45 +6955,31 @@
           "citation_count": 0
         },
         {
-          "id": "be78e67c46a50583c92cc960eea15a7c102186e6",
-          "title": "Short-Term Simulated NH4+/NO3− Inputs Reorganize Soil Microbial Communities and Modify N-Cycling Functional Potential in Temperate Forests",
-          "year": 2026,
-          "journal": "Microorganisms",
-          "authors": [
-            "Yun-Zhe Hu",
-            "Shu-Lan Cheng",
-            "Hua-Jun Fang"
-          ],
-          "doi": "10.3390/microorganisms14102323",
-          "url": "https://www.semanticscholar.org/paper/be78e67c46a50583c92cc960eea15a7c102186e6",
-          "citation_count": 0
-        },
-        {
-          "id": "a9b1eaa5d46d1d268d049555ef1914ef768e8550",
-          "title": "Rotation system reshapes soil profile environmental gradients to reorganize bacterial communities and decouple potential nitrogen cycling functions",
+          "id": "9138abe1e832356ef2185a66ccbb8544ee572b79",
+          "title": "Elevational variation in soil microbial traits and functional genes involved in carbon, nitrogen, and phosphorus cycling in montane Betula platyphylla forests",
           "year": 2026,
           "journal": "Frontiers in Microbiology",
           "authors": [
-            "Wen-Ping Zhang",
-            "Qin-Yue Chen",
-            "Yun-Guo Li"
+            "Xue-Ting Wu",
+            "Long-Fei Hao",
+            "Ting Liu"
           ],
-          "doi": "10.3389/fmicb.2026.1979930",
-          "url": "https://www.semanticscholar.org/paper/a9b1eaa5d46d1d268d049555ef1914ef768e8550",
+          "doi": "10.3389/fmicb.2026.2012748",
+          "url": "https://www.semanticscholar.org/paper/9138abe1e832356ef2185a66ccbb8544ee572b79",
           "citation_count": 0
         },
         {
-          "id": "13763b3bdf0551f69181c9d47e3cfffec2a135f4",
-          "title": "Biological soil crusts and slope gradient synergistically regulate the community structure and functional differentiation of nitrogen-cycling microorganisms in alpine meadow soils",
+          "id": "1f382a59a9e46dec48ed196e0f1de8535d7d8b67",
+          "title": "Soil bacterial and fungal communities respond differently to climatic and biotic drivers in natural forests along the Tropic of Cancer",
           "year": 2026,
-          "journal": "Research Square",
+          "journal": "Plant and Soil",
           "authors": [
-            "Qian Liu",
-            "Chi Lu",
-            "Wen-Quan Yang"
+            "Yi-Fan Liu",
+            "Liu-Qi Feng",
+            "Zhen-Hai Deng"
           ],
-          "doi": "10.21203/rs.3.rs-10601870/v1",
-          "url": "https://www.semanticscholar.org/paper/13763b3bdf0551f69181c9d47e3cfffec2a135f4",
+          "doi": "10.1007/s11104-026-09427-1",
+          "url": "https://www.semanticscholar.org/paper/1f382a59a9e46dec48ed196e0f1de8535d7d8b67",
           "citation_count": 0
         }
       ],
@@ -6998,8 +6998,8 @@
         "nitrogen",
         "soil"
       ],
-      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
-      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
+      "detail_enriched_at": "2027-01-02T02:00:19.644279+00:00",
+      "edges_enriched_at": "2027-01-02T02:00:20.523193+00:00"
     },
     {
       "id": "a8b752533a76c660f83af7f9fadd44e5dbf6b7bb",
@@ -7116,7 +7116,7 @@
         "urban",
         "water"
       ],
-      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
+      "detail_enriched_at": "2027-01-02T02:00:19.644279+00:00",
       "edges_enriched_at": "2026-12-03T21:04:19.029462+00:00"
     },
     {
@@ -7196,45 +7196,45 @@
       ],
       "similar_papers": [
         {
-          "id": "7f92dbf4f80f948213df1db9150b0945c755567b",
-          "title": "Three‐Phase Mobilization of Organic Phosphorus Sustains Phosphorus Bioavailability Under Long‐Term Nitrogen Addition in a Subtropical Plantation",
-          "year": 2026,
-          "journal": "Global Change Biology",
-          "authors": [
-            "Quan-Xin Zeng",
-            "Yue-Xin Fan",
-            "Benjamin L. Turner"
-          ],
-          "doi": "10.1111/gcb.71201",
-          "url": "https://www.semanticscholar.org/paper/7f92dbf4f80f948213df1db9150b0945c755567b",
-          "citation_count": 0
-        },
-        {
-          "id": "28944f9ea9c4e8c6911d51eaa5be56fb3ca140b5",
-          "title": "A 5-YEAR CONTINUOUS NUTRIENT ENRICHMENT RESHAPES ECOENZYMATIC STOICHIOMETRY AND MICROBIAL METABOLIC STRATEGIES IN AN ALPINE GRASSLAND",
-          "year": 2026,
-          "journal": "Applied Ecology and Environmental Research",
-          "authors": [
-            "S.-B. Zhang",
-            "Y.-H. Ye",
-            "Zhong-Wen Cui"
-          ],
-          "doi": "10.15666/aeer/2404_88338846",
-          "url": "https://www.semanticscholar.org/paper/28944f9ea9c4e8c6911d51eaa5be56fb3ca140b5",
-          "citation_count": 0
-        },
-        {
-          "id": "d0dbc5216c8fef7cb2d737479bc04c6f48ca1e6b",
-          "title": "Nitrogen addition alters soil microbial community structure and decrease nitrogen cycling gene abundance in acidic macadamia orchard soils",
+          "id": "9138abe1e832356ef2185a66ccbb8544ee572b79",
+          "title": "Elevational variation in soil microbial traits and functional genes involved in carbon, nitrogen, and phosphorus cycling in montane Betula platyphylla forests",
           "year": 2026,
           "journal": "Frontiers in Microbiology",
           "authors": [
-            "Lin-Yu Qu",
-            "Ting-Hong Ye",
-            "Xi-Yong He"
+            "Xue-Ting Wu",
+            "Long-Fei Hao",
+            "Ting Liu"
           ],
-          "doi": "10.3389/fmicb.2026.1878175",
-          "url": "https://www.semanticscholar.org/paper/d0dbc5216c8fef7cb2d737479bc04c6f48ca1e6b",
+          "doi": "10.3389/fmicb.2026.2012748",
+          "url": "https://www.semanticscholar.org/paper/9138abe1e832356ef2185a66ccbb8544ee572b79",
+          "citation_count": 0
+        },
+        {
+          "id": "285257e000a5886e57bb954318b718fc8292a771",
+          "title": "Straw Return Enhances Surface Labile and Subsurface Microbial Phosphorus Through Phosphatase Activity and Phosphatase-Functional Microbial Communities in Meadow Soils",
+          "year": 2026,
+          "journal": "Microorganisms",
+          "authors": [
+            "Mu-Yu Tian",
+            "Yi-Wen Huang",
+            "Shi-Jiang Sui"
+          ],
+          "doi": "10.3390/microorganisms14122724",
+          "url": "https://www.semanticscholar.org/paper/285257e000a5886e57bb954318b718fc8292a771",
+          "citation_count": 0
+        },
+        {
+          "id": "074aac62c558269614d0f29fb25941b7aa8b6952",
+          "title": "Organic amendments carbon-to-nitrogen ratios and microbial metabolic regulation are key determinants of nitrogen transformation in black soil",
+          "year": 2026,
+          "journal": "Environmental Technology &amp; Innovation",
+          "authors": [
+            "Xin-Hong Liu",
+            "Chang Zhang",
+            "Yan Qu"
+          ],
+          "doi": "10.1016/j.eti.2026.105395",
+          "url": "https://www.semanticscholar.org/paper/074aac62c558269614d0f29fb25941b7aa8b6952",
           "citation_count": 0
         },
         {
@@ -7280,8 +7280,8 @@
         "soil",
         "urban"
       ],
-      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
-      "edges_enriched_at": "2026-12-02T16:50:54.226830+00:00"
+      "detail_enriched_at": "2027-01-02T02:00:19.644279+00:00",
+      "edges_enriched_at": "2027-01-02T02:00:20.523193+00:00"
     },
     {
       "id": "b3e714ac652b6324cd2a89a372764cd3623fa3d9",
@@ -10100,7 +10100,7 @@
         "nitrogen_fixation",
         "soil"
       ],
-      "detail_enriched_at": "2026-12-02T16:50:45.363626+00:00",
+      "detail_enriched_at": "2027-01-02T02:00:19.644279+00:00",
       "edges_enriched_at": "2026-12-05T02:58:22.305916+00:00"
     },
     {
@@ -29789,7 +29789,7 @@
         "Ruiqiang You",
         "Yang Yu",
         "Min Shen",
-        "Yanzhou Zhang",
+        "Yan-Zhou Zhang",
         "Jian Hong",
         "Yi-Jun Kang"
       ],
@@ -30538,7 +30538,7 @@
       "url": "https://www.semanticscholar.org/paper/05b3009cce40795010f42ad8009fb98cda0d9431",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/05b3009cce40795010f42ad8009fb98cda0d9431",
       "pdf_url": "",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "reference_count": 51,
       "references": [],
@@ -30768,7 +30768,7 @@
       "url": "https://www.semanticscholar.org/paper/17dfbfe60f32937aaf74bee5bbf5e32133c8820b",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/17dfbfe60f32937aaf74bee5bbf5e32133c8820b",
       "pdf_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1411073/pdf",
-      "citation_count": 62,
+      "citation_count": 63,
       "influential_citation_count": 1,
       "reference_count": 72,
       "references": [
@@ -38990,7 +38990,7 @@
       "url": "https://www.semanticscholar.org/paper/09b78f2d48f8f865cc30fb8093ae9691618a3a13",
       "semantic_scholar_url": "https://www.semanticscholar.org/paper/09b78f2d48f8f865cc30fb8093ae9691618a3a13",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/plb.13554",
-      "citation_count": 20,
+      "citation_count": 21,
       "influential_citation_count": 0,
       "reference_count": 0,
       "references": [],
